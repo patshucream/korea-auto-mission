@@ -8692,5 +8692,657 @@
       "noindex": false,
       "view_count": 0
     }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224481005765",
+      "url": "https://blog.naver.com/koreaautolife/224481005765",
+      "title": "쏘렌토R 오토미션수리 / 주행중 변속충격과 2,3단에서 심한슬립",
+      "publishedAt": "2026-11-17T20:35:00+09:00",
+      "editorNote": "원문에 명시된 클러치 교환과 시운전 결과만 반영. 파손 부품의 세부 명칭·변속기 단수·연식은 확정하지 않음. 발행시각은 RSS 원문 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTdfMjQx/MDAxNzk0OTEwNjkxMzA5.eDFKlWqSXNNYZAXZ8mpELNmKP0DfpuHP7xSye-zhFKcg.yPYrSEM5B1V3JAB5GwTNr95oaHAMxTqzdSpNYEb8Pp8g.JPEG/SE-1bd8cde4-6f0f-4cbe-8603-dc47ca0bd1eb.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTdfMjQx/MDAxNzk0OTEwNjkxMzA5.eDFKlWqSXNNYZAXZ8mpELNmKP0DfpuHP7xSye-zhFKcg.yPYrSEM5B1V3JAB5GwTNr95oaHAMxTqzdSpNYEb8Pp8g.JPEG/SE-1bd8cde4-6f0f-4cbe-8603-dc47ca0bd1eb.jpg?type=w966",
+          "localPath": "/blog-imports/224481005765/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTdfMTc3/MDAxNzk0OTEwNjE0Mjg5.EFhKat3Wzg0uhQc37NDoSiViRlJjBoAXNT0MxUIDIOEg.l4CIdI94eQcoUOAOfol83m-MWyOEPr6H5K-dPafpg48g.JPEG/1793254068546.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTdfMTc3/MDAxNzk0OTEwNjE0Mjg5.EFhKat3Wzg0uhQc37NDoSiViRlJjBoAXNT0MxUIDIOEg.l4CIdI94eQcoUOAOfol83m-MWyOEPr6H5K-dPafpg48g.JPEG/1793254068546.jpg?type=w966",
+          "localPath": "/blog-imports/224481005765/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTdfMTA1/MDAxNzk0OTEwNjE1MzA1.avxu9kV_a93EAxEXG2vT1uDC488e7VreZkX1SLPSNP4g.yJvZOFQ7Un2rdVPZhGqArTY1clPWAV5EIRPwivUDc6Qg.JPEG/1793254068660.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTdfMTA1/MDAxNzk0OTEwNjE1MzA1.avxu9kV_a93EAxEXG2vT1uDC488e7VreZkX1SLPSNP4g.yJvZOFQ7Un2rdVPZhGqArTY1clPWAV5EIRPwivUDc6Qg.JPEG/1793254068660.jpg?type=w966",
+          "localPath": "/blog-imports/224481005765/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTdfMjAz/MDAxNzk0OTEwNjE1NzA2.6_tGBm1ragjaMYHjCvU81WTfK9dO5UkqkFQ9FhPIiiYg.0hASI-eWzA2bsz3V0WS76LjFjlTNGz5kXCIcBM5Xgu0g.JPEG/1793254068730.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTdfMjAz/MDAxNzk0OTEwNjE1NzA2.6_tGBm1ragjaMYHjCvU81WTfK9dO5UkqkFQ9FhPIiiYg.0hASI-eWzA2bsz3V0WS76LjFjlTNGz5kXCIcBM5Xgu0g.JPEG/1793254068730.jpg?type=w966",
+          "localPath": "/blog-imports/224481005765/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTdfMTA2/MDAxNzk0OTEwNjEyNjMz.GGXrI_wLggn58hJg3sPH6BSwqg9RLzYeuleuQ5P_SOMg.mrbp8e6Y69KYKgUIV6sdXvR-91zggo1hTui0cwbKl-Ig.JPEG/1793254069137.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTdfMTA2/MDAxNzk0OTEwNjEyNjMz.GGXrI_wLggn58hJg3sPH6BSwqg9RLzYeuleuQ5P_SOMg.mrbp8e6Y69KYKgUIV6sdXvR-91zggo1hTui0cwbKl-Ig.JPEG/1793254069137.jpg?type=w966",
+          "localPath": "/blog-imports/224481005765/13.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTdfMTU1/MDAxNzk0OTEwNjE0MjY1.Kc9ASQZKwdLluFGE78m05AfLCgDoUTQbp5Bp9QEAnlcg.d9X0Ir-F4q4CXWrYig2iOLmKy90jhjSLpuQwzL18NSEg.JPEG/1793254069235.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTdfMTU1/MDAxNzk0OTEwNjE0MjY1.Kc9ASQZKwdLluFGE78m05AfLCgDoUTQbp5Bp9QEAnlcg.d9X0Ir-F4q4CXWrYig2iOLmKy90jhjSLpuQwzL18NSEg.JPEG/1793254069235.jpg?type=w966",
+          "localPath": "/blog-imports/224481005765/15.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTdfMjY5/MDAxNzk0OTEwNjE0NTIx.qA3rlIrT8YcYKsQ5IU3oWUbDh7GRGZsc7UcR9qMchQMg.XfV6yEdZ6wPScjO_nCRWmgtDt_DVN4AMs3do6a8qBcIg.JPEG/1793254069308.jpg",
+          "width": 3024,
+          "height": 4032,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTdfMjY5/MDAxNzk0OTEwNjE0NTIx.qA3rlIrT8YcYKsQ5IU3oWUbDh7GRGZsc7UcR9qMchQMg.XfV6yEdZ6wPScjO_nCRWmgtDt_DVN4AMs3do6a8qBcIg.JPEG/1793254069308.jpg?type=w966",
+          "localPath": "/blog-imports/224481005765/16.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "100ecbd8-b677-4723-b505-399ee5e0589a",
+      "slug": "naver-224481005765",
+      "title": "쏘렌토R 오토미션 수리·변속충격과 2·3단 슬립",
+      "subtitle": "199,187km를 주행한 기아 쏘렌토R이 주행 중 변속충격과 2·3단의 심한 슬립으로 입고됐습니다. 기어가 바뀌는 순간 차가 울컥했고, 가속할 때 엔진 회전수가 올라가도 차량 속도가 따라오지 못하는 증상이 함께 있었습니다. 특히 출발 후 저단으로 이어지는 구간에서 불편이 나타났습니다.",
+      "excerpt": "199,187km를 주행한 기아 쏘렌토R이 주행 중 변속충격과 2·3단의 심한 슬립으로 입고됐습니다. 기어가 바뀌는 순간 차가 울컥했고, 가속할 때 엔진 회전수가 올라가도 차량 속도가 따라오지 못하는 증상이 함께 있었습니다. 특히 출발 후 저단으로 이어지는 구간에서 불편이 나타났습니다.",
+      "vehicle_brand": "기아",
+      "manufacturer": "기아",
+      "vehicle_model": "쏘렌토R",
+      "model_year": "",
+      "mileage": "199,187km",
+      "fuel_type": "",
+      "transmission_type": "자동변속기",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "199,187km를 주행한 기아 쏘렌토R이 주행 중 변속충격과 2·3단의 심한 슬립으로 입고됐습니다. 기어가 바뀌는 순간 차가 울컥했고, 가속할 때 엔진 회전수가 올라가도 차량 속도가 따라오지 못하는 증상이 함께 있었습니다. 특히 출발 후 저단으로 이어지는 구간에서 불편이 나타났습니다.",
+      "diagnosis": "리프트에서 미션오일을 배출하고 변속기를 차체에서 분리했습니다. 작업대에서 케이스를 열어 클러치 팩과 내부 부품을 순서대로 확인했습니다. 분해 과정에서 내부 금속 부품의 가장자리가 깨진 부분을 확인했고, 맞물리는 부품과 클러치 판의 상태를 함께 살폈습니다.",
+      "cause": "",
+      "repair_process": "이 차량은 클러치를 교환했습니다. 자동변속기 내부의 클러치 팩은 여러 장의 마찰판과 철판으로 구성되며, 유압으로 밀착돼 각 변속단의 동력을 전달합니다. 분해한 순서와 장착 위치를 확인하며 새 클러치를 조립하고 변속기를 다시 장착했습니다.",
+      "replaced_parts": "클러치, 미션오일",
+      "work_summary": "조립 후 미션오일을 주입하고 레벨링을 진행했습니다. 시운전에서 입고 당시의 변속충격과 슬립 증상이 사라진 것을 확인한 뒤 출고했습니다. 비슷한 증상으로 상담하실 때는 출발 직후인지, 주행 중 변속 순간인지와 함께 가속할 때 RPM만 오르는지 알려주시면 점검에 도움이 됩니다.",
+      "detailed_content": "입고 증상과 차량 정보\n199,187km를 주행한 기아 쏘렌토R이 주행 중 변속충격과 2·3단의 심한 슬립으로 입고됐습니다. 기어가 바뀌는 순간 차가 울컥했고, 가속할 때 엔진 회전수가 올라가도 차량 속도가 따라오지 못하는 증상이 함께 있었습니다. 특히 출발 후 저단으로 이어지는 구간에서 불편이 나타났습니다.\n\n미션 탈착과 내부 점검\n리프트에서 미션오일을 배출하고 변속기를 차체에서 분리했습니다. 작업대에서 케이스를 열어 클러치 팩과 내부 부품을 순서대로 확인했습니다. 분해 과정에서 내부 금속 부품의 가장자리가 깨진 부분을 확인했고, 맞물리는 부품과 클러치 판의 상태를 함께 살폈습니다.\n\n클러치 교환과 조립\n이 차량은 클러치를 교환했습니다. 자동변속기 내부의 클러치 팩은 여러 장의 마찰판과 철판으로 구성되며, 유압으로 밀착돼 각 변속단의 동력을 전달합니다. 분해한 순서와 장착 위치를 확인하며 새 클러치를 조립하고 변속기를 다시 장착했습니다.\n\n오일 레벨링과 시운전 확인\n조립 후 미션오일을 주입하고 레벨링을 진행했습니다. 시운전에서 입고 당시의 변속충격과 슬립 증상이 사라진 것을 확인한 뒤 출고했습니다. 비슷한 증상으로 상담하실 때는 출발 직후인지, 주행 중 변속 순간인지와 함께 가속할 때 RPM만 오르는지 알려주시면 점검에 도움이 됩니다.",
+      "content_html": "<h2>입고 증상과 차량 정보</h2><p>199,187km를 주행한 기아 쏘렌토R이 주행 중 변속충격과 2·3단의 심한 슬립으로 입고됐습니다. 기어가 바뀌는 순간 차가 울컥했고, 가속할 때 엔진 회전수가 올라가도 차량 속도가 따라오지 못하는 증상이 함께 있었습니다. 특히 출발 후 저단으로 이어지는 구간에서 불편이 나타났습니다.</p><figure><img src=\"/blog-imports/224481005765/02.jpg\" alt=\"쏘렌토R 입고 당시 계기판과 주행거리\" loading=\"lazy\" /><figcaption>쏘렌토R 입고 당시 계기판과 주행거리</figcaption></figure><h2>미션 탈착과 내부 점검</h2><p>리프트에서 미션오일을 배출하고 변속기를 차체에서 분리했습니다. 작업대에서 케이스를 열어 클러치 팩과 내부 부품을 순서대로 확인했습니다. 분해 과정에서 내부 금속 부품의 가장자리가 깨진 부분을 확인했고, 맞물리는 부품과 클러치 판의 상태를 함께 살폈습니다.</p><figure><img src=\"/blog-imports/224481005765/05.jpg\" alt=\"차량에서 분리한 쏘렌토R 변속기\" loading=\"lazy\" /><figcaption>차량에서 분리한 쏘렌토R 변속기</figcaption></figure><figure><img src=\"/blog-imports/224481005765/07.jpg\" alt=\"케이스를 열어 내부 부품을 분리한 모습\" loading=\"lazy\" /><figcaption>케이스를 열어 내부 부품을 분리한 모습</figcaption></figure><figure><img src=\"/blog-imports/224481005765/13.jpg\" alt=\"분해 점검 중 확인한 내부 부품 파손\" loading=\"lazy\" /><figcaption>분해 점검 중 확인한 내부 부품 파손</figcaption></figure><h2>클러치 교환과 조립</h2><p>이 차량은 클러치를 교환했습니다. 자동변속기 내부의 클러치 팩은 여러 장의 마찰판과 철판으로 구성되며, 유압으로 밀착돼 각 변속단의 동력을 전달합니다. 분해한 순서와 장착 위치를 확인하며 새 클러치를 조립하고 변속기를 다시 장착했습니다.</p><figure><img src=\"/blog-imports/224481005765/15.jpg\" alt=\"작업대에 펼쳐 놓은 클러치 판\" loading=\"lazy\" /><figcaption>작업대에 펼쳐 놓은 클러치 판</figcaption></figure><figure><img src=\"/blog-imports/224481005765/16.jpg\" alt=\"클러치 조립 위치를 확인하는 작업\" loading=\"lazy\" /><figcaption>클러치 조립 위치를 확인하는 작업</figcaption></figure><h2>오일 레벨링과 시운전 확인</h2><p>조립 후 미션오일을 주입하고 레벨링을 진행했습니다. 시운전에서 입고 당시의 변속충격과 슬립 증상이 사라진 것을 확인한 뒤 출고했습니다. 비슷한 증상으로 상담하실 때는 출발 직후인지, 주행 중 변속 순간인지와 함께 가속할 때 RPM만 오르는지 알려주시면 점검에 도움이 됩니다.</p><p><a href=\"https://blog.naver.com/koreaautolife/224481005765\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224481005765/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "기아",
+        "쏘렌토R"
+      ],
+      "symptom_tags": [
+        "변속충격",
+        "2단 슬립",
+        "3단 슬립"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224481005765",
+      "created_at": "2026-11-17T20:35:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "쏘렌토R 오토미션 수리·변속충격과 2·3단 슬립",
+      "seo_description": "쏘렌토R 오토미션 수리·변속충격과 2·3단 슬립. 입고 증상부터 분해 점검, 교환 작업과 수리 후 확인까지 실제 정비 사진으로 소개합니다.",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224477712215",
+      "url": "https://blog.naver.com/koreaautolife/224477712215",
+      "title": "BMW520d 디젤 dpf,인젝터,흡기클리닝 및 냉각수 누수작업",
+      "publishedAt": "2026-11-15T11:45:00+09:00",
+      "editorNote": "427,795km는 원문 명시. 냉각수 누수 관련 교환 부품·클리닝 범위를 구분. 연비·출력 개선 수치나 출고 시운전 결과는 추가하지 않음.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfOTAg/MDAxNzk0NjI1ODMxNjEw.B6GSgfjTBFunU2wL5QixNDnLhTyDgFo5NhRPao5iT4Ag.lDA7VUyJK_hSh9ert647YM-tjG-cpkc07gtfdiZ_6tQg.JPEG/SE-e2874a0d-8d77-46b6-8988-68a3d6e13bec.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfOTAg/MDAxNzk0NjI1ODMxNjEw.B6GSgfjTBFunU2wL5QixNDnLhTyDgFo5NhRPao5iT4Ag.lDA7VUyJK_hSh9ert647YM-tjG-cpkc07gtfdiZ_6tQg.JPEG/SE-e2874a0d-8d77-46b6-8988-68a3d6e13bec.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMjUy/MDAxNzk0NjI1NjE2MzA4.Js_WeNykGOVEy1hLYVsHBznes7HiCQEeuh_ZbP7v6wcg.UddzfU1cfuokyPa-kivrADUZ8Xys3gNKc8SPqGM0ylIg.JPEG/1794474883358.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMjUy/MDAxNzk0NjI1NjE2MzA4.Js_WeNykGOVEy1hLYVsHBznes7HiCQEeuh_ZbP7v6wcg.UddzfU1cfuokyPa-kivrADUZ8Xys3gNKc8SPqGM0ylIg.JPEG/1794474883358.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMzcg/MDAxNzk0NjI1NjE0Njcx.BHur0eumx2mx3lQifbNNnEP_HsiVLuVgN3q_T1UeZvwg.PDHmxorTM5yWjZDI_OSJpJ2XQG3hofesCYjpYm_p4s0g.JPEG/1794474883764.jpg",
+          "width": 4032,
+          "height": 3025,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMzcg/MDAxNzk0NjI1NjE0Njcx.BHur0eumx2mx3lQifbNNnEP_HsiVLuVgN3q_T1UeZvwg.PDHmxorTM5yWjZDI_OSJpJ2XQG3hofesCYjpYm_p4s0g.JPEG/1794474883764.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMjgw/MDAxNzk0NjI1NjExNTYz.HscI1i4Ztk3ho3KfJxMDm-UICtSdGRc3GtMAaiypYRcg.DVRnRih_L5UvVDnG5rOQx3n8xts5nAYuedMqHMFKkfEg.JPEG/1794474884463.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMjgw/MDAxNzk0NjI1NjExNTYz.HscI1i4Ztk3ho3KfJxMDm-UICtSdGRc3GtMAaiypYRcg.DVRnRih_L5UvVDnG5rOQx3n8xts5nAYuedMqHMFKkfEg.JPEG/1794474884463.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfOTAg/MDAxNzk0NjI1NjEzNzY1.PIklYi319R3h8kANGo9h4lus3v9TgHY3Eet-KtZmNHEg.ss4s4vvs4mJeUWGwlAhcfKaRbk2klLcvJVm2mfMTOTMg.JPEG/1794474883460.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfOTAg/MDAxNzk0NjI1NjEzNzY1.PIklYi319R3h8kANGo9h4lus3v9TgHY3Eet-KtZmNHEg.ss4s4vvs4mJeUWGwlAhcfKaRbk2klLcvJVm2mfMTOTMg.JPEG/1794474883460.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/14.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMzIg/MDAxNzk0NjI1NjE1NTg0.BloITDH67CPkCWs-_oF-TbemGS7XhL0LzGCTwLZ8CAYg.TkDq6KbmZDOW3L8kpvY_hdTnH30p9UBGm4QOmh9yrZog.JPEG/1794474884270.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMzIg/MDAxNzk0NjI1NjE1NTg0.BloITDH67CPkCWs-_oF-TbemGS7XhL0LzGCTwLZ8CAYg.TkDq6KbmZDOW3L8kpvY_hdTnH30p9UBGm4QOmh9yrZog.JPEG/1794474884270.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/18.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMjU4/MDAxNzk0NjI1NjE2MDEz.I9cxgjsRzX5besQ50mxquKFUJ2V7xlx8K8vdW5b9KaYg.OG75xucgA74GGdzwfCISiRUf-sRnpjxM4ACnP8ELqs0g.JPEG/1794474884327.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMjU4/MDAxNzk0NjI1NjE2MDEz.I9cxgjsRzX5besQ50mxquKFUJ2V7xlx8K8vdW5b9KaYg.OG75xucgA74GGdzwfCISiRUf-sRnpjxM4ACnP8ELqs0g.JPEG/1794474884327.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/19.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMjY5/MDAxNzk0NjI1NjEyNjc3.GgAssIaDopbmex-lnzz93P4rvNlxILdjgM9HaDlGzeIg.7_i0V1ZkGdg6c6t9VFsVyUXQqiwVOehg2G47OVqli6Eg.JPEG/1794474884793.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMjY5/MDAxNzk0NjI1NjEyNjc3.GgAssIaDopbmex-lnzz93P4rvNlxILdjgM9HaDlGzeIg.7_i0V1ZkGdg6c6t9VFsVyUXQqiwVOehg2G47OVqli6Eg.JPEG/1794474884793.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/22.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMjg1/MDAxNzk0NjI1NjEyOTc4.FlzDszLBF3467H3pNF9mLUomAO8d6anKhDcATPJ-Rtsg.5_MloM1o9BlZWriNZKUuO2CgfuMpZ_KnXkF6j9hb_-Ig.JPEG/1794474884931.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMjg1/MDAxNzk0NjI1NjEyOTc4.FlzDszLBF3467H3pNF9mLUomAO8d6anKhDcATPJ-Rtsg.5_MloM1o9BlZWriNZKUuO2CgfuMpZ_KnXkF6j9hb_-Ig.JPEG/1794474884931.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/24.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTRfMjc4/MDAxNzk0NjI1NjEzNTU4.mDev4Hi2R5HirM93TId3in1ZLqLmwsXQmiJhaNsqkukg.OMyt3hH3NjaOJpSQZ6aTdF8R3VBqtIPGAiIudKeFf_Ag.JPEG/1794474885021.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTRfMjc4/MDAxNzk0NjI1NjEzNTU4.mDev4Hi2R5HirM93TId3in1ZLqLmwsXQmiJhaNsqkukg.OMyt3hH3NjaOJpSQZ6aTdF8R3VBqtIPGAiIudKeFf_Ag.JPEG/1794474885021.jpg?type=w966",
+          "localPath": "/blog-imports/224477712215/26.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "0149a77b-89b1-480b-b949-fd6cdeb0f99f",
+      "slug": "naver-224477712215",
+      "title": "BMW 520d 42만 km 디젤클리닝·흡기·인젝터·DPF와 냉각수 누수 정비",
+      "subtitle": "427,795km를 주행한 BMW 520d입니다. 차주분은 이전에도 클리닝 작업을 받은 이력이 있다고 말씀하셨습니다. 이번에는 흡기·인젝터·DPF 클리닝과 냉각수 누수 정비를 함께 진행했습니다. 주행거리가 많은 차량인 만큼 분리한 부품의 오염과 연결부 상태를 확인하며 작업했습니다.",
+      "excerpt": "427,795km를 주행한 BMW 520d입니다. 차주분은 이전에도 클리닝 작업을 받은 이력이 있다고 말씀하셨습니다. 이번에는 흡기·인젝터·DPF 클리닝과 냉각수 누수 정비를 함께 진행했습니다. 주행거리가 많은 차량인 만큼 분리한 부품의 오염과 연결부 상태를 확인하며 작업했습니다.",
+      "vehicle_brand": "BMW",
+      "manufacturer": "BMW",
+      "vehicle_model": "520d",
+      "model_year": "",
+      "mileage": "427,795km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "48e02a71-0e47-43c3-803f-dadf181d7cd1",
+      "service_category": "흡기 클리닝",
+      "symptoms": "427,795km를 주행한 BMW 520d입니다. 차주분은 이전에도 클리닝 작업을 받은 이력이 있다고 말씀하셨습니다. 이번에는 흡기·인젝터·DPF 클리닝과 냉각수 누수 정비를 함께 진행했습니다. 주행거리가 많은 차량인 만큼 분리한 부품의 오염과 연결부 상태를 확인하며 작업했습니다.",
+      "diagnosis": "흡기 매니폴드를 탈거해 통로 안쪽과 플랩 주변에 쌓인 카본을 세척했습니다. 인젝터 4개도 분리해 노즐 주변 오염을 클리닝하고 동와셔를 신품으로 교체했습니다. 흡기 통로와 연료 분사 부품을 각각 분리해 작업한 기록입니다.",
+      "cause": "",
+      "repair_process": "냉각수가 지나는 워터커넥터와 상부 호스를 교환하고 냉각수도 교환했습니다. 오일필터 하우징 교환과 엔진오일 교환도 함께 진행했습니다. 필터를 담는 하우징과 냉각수 연결 부품을 분리해 확인한 작업 사진을 남겼습니다.",
+      "replaced_parts": "인젝터 동와셔, 워터커넥터, 냉각수 상부 호스, 오일필터 하우징, DPF 클램프, 냉각수, 엔진오일",
+      "work_summary": "배기 쪽에서는 DPF를 차량에서 분리해 세척 장비에 연결했습니다. DPF 내부 클리닝과 함께 재장착에 쓰는 클램프도 교환했습니다. 이 사례의 작업 범위는 흡기·인젝터·DPF 세척, 냉각수 누수 관련 부품과 오일필터 하우징 교환입니다. 같은 520d라도 차량 상태와 작업 범위를 확인한 뒤 견적을 안내합니다.",
+      "detailed_content": "입고 차량과 작업 범위\n427,795km를 주행한 BMW 520d입니다. 차주분은 이전에도 클리닝 작업을 받은 이력이 있다고 말씀하셨습니다. 이번에는 흡기·인젝터·DPF 클리닝과 냉각수 누수 정비를 함께 진행했습니다. 주행거리가 많은 차량인 만큼 분리한 부품의 오염과 연결부 상태를 확인하며 작업했습니다.\n\n흡기 매니폴드와 인젝터 세척\n흡기 매니폴드를 탈거해 통로 안쪽과 플랩 주변에 쌓인 카본을 세척했습니다. 인젝터 4개도 분리해 노즐 주변 오염을 클리닝하고 동와셔를 신품으로 교체했습니다. 흡기 통로와 연료 분사 부품을 각각 분리해 작업한 기록입니다.\n\n냉각수 누수 관련 부품 교환\n냉각수가 지나는 워터커넥터와 상부 호스를 교환하고 냉각수도 교환했습니다. 오일필터 하우징 교환과 엔진오일 교환도 함께 진행했습니다. 필터를 담는 하우징과 냉각수 연결 부품을 분리해 확인한 작업 사진을 남겼습니다.\n\nDPF 탈거 클리닝과 배기 연결부 정비\n배기 쪽에서는 DPF를 차량에서 분리해 세척 장비에 연결했습니다. DPF 내부 클리닝과 함께 재장착에 쓰는 클램프도 교환했습니다. 이 사례의 작업 범위는 흡기·인젝터·DPF 세척, 냉각수 누수 관련 부품과 오일필터 하우징 교환입니다. 같은 520d라도 차량 상태와 작업 범위를 확인한 뒤 견적을 안내합니다.",
+      "content_html": "<h2>입고 차량과 작업 범위</h2><p>427,795km를 주행한 BMW 520d입니다. 차주분은 이전에도 클리닝 작업을 받은 이력이 있다고 말씀하셨습니다. 이번에는 흡기·인젝터·DPF 클리닝과 냉각수 누수 정비를 함께 진행했습니다. 주행거리가 많은 차량인 만큼 분리한 부품의 오염과 연결부 상태를 확인하며 작업했습니다.</p><figure><img src=\"/blog-imports/224477712215/02.jpg\" alt=\"BMW 520d 입고 계기판의 주행거리\" loading=\"lazy\" /><figcaption>BMW 520d 입고 계기판의 주행거리</figcaption></figure><h2>흡기 매니폴드와 인젝터 세척</h2><p>흡기 매니폴드를 탈거해 통로 안쪽과 플랩 주변에 쌓인 카본을 세척했습니다. 인젝터 4개도 분리해 노즐 주변 오염을 클리닝하고 동와셔를 신품으로 교체했습니다. 흡기 통로와 연료 분사 부품을 각각 분리해 작업한 기록입니다.</p><figure><img src=\"/blog-imports/224477712215/03.jpg\" alt=\"탈거한 BMW 520d 흡기 매니폴드\" loading=\"lazy\" /><figcaption>탈거한 BMW 520d 흡기 매니폴드</figcaption></figure><figure><img src=\"/blog-imports/224477712215/08.jpg\" alt=\"통로 세척을 마친 흡기 매니폴드\" loading=\"lazy\" /><figcaption>통로 세척을 마친 흡기 매니폴드</figcaption></figure><figure><img src=\"/blog-imports/224477712215/14.jpg\" alt=\"클리닝한 인젝터와 교환용 동와셔\" loading=\"lazy\" /><figcaption>클리닝한 인젝터와 교환용 동와셔</figcaption></figure><h2>냉각수 누수 관련 부품 교환</h2><p>냉각수가 지나는 워터커넥터와 상부 호스를 교환하고 냉각수도 교환했습니다. 오일필터 하우징 교환과 엔진오일 교환도 함께 진행했습니다. 필터를 담는 하우징과 냉각수 연결 부품을 분리해 확인한 작업 사진을 남겼습니다.</p><figure><img src=\"/blog-imports/224477712215/18.jpg\" alt=\"오일필터 하우징 교환 작업 부품\" loading=\"lazy\" /><figcaption>오일필터 하우징 교환 작업 부품</figcaption></figure><figure><img src=\"/blog-imports/224477712215/19.jpg\" alt=\"냉각수 호스와 연결 부품 교환 기록\" loading=\"lazy\" /><figcaption>냉각수 호스와 연결 부품 교환 기록</figcaption></figure><h2>DPF 탈거 클리닝과 배기 연결부 정비</h2><p>배기 쪽에서는 DPF를 차량에서 분리해 세척 장비에 연결했습니다. DPF 내부 클리닝과 함께 재장착에 쓰는 클램프도 교환했습니다. 이 사례의 작업 범위는 흡기·인젝터·DPF 세척, 냉각수 누수 관련 부품과 오일필터 하우징 교환입니다. 같은 520d라도 차량 상태와 작업 범위를 확인한 뒤 견적을 안내합니다.</p><figure><img src=\"/blog-imports/224477712215/22.jpg\" alt=\"차량에서 탈거한 DPF\" loading=\"lazy\" /><figcaption>차량에서 탈거한 DPF</figcaption></figure><figure><img src=\"/blog-imports/224477712215/24.jpg\" alt=\"장비에 연결한 DPF 클리닝 작업\" loading=\"lazy\" /><figcaption>장비에 연결한 DPF 클리닝 작업</figcaption></figure><figure><img src=\"/blog-imports/224477712215/26.jpg\" alt=\"DPF 연결부 교환용 클램프\" loading=\"lazy\" /><figcaption>DPF 연결부 교환용 클램프</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224477712215\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224477712215/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "BMW",
+        "520d"
+      ],
+      "symptom_tags": [
+        "냉각수 누수",
+        "흡기 카본",
+        "디젤클리닝"
+      ],
+      "general_tags": [
+        "흡기 클리닝",
+        "블로그 정비 기록",
+        "인젝터 클리닝",
+        "DPF 클리닝"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224477712215",
+      "created_at": "2026-11-15T11:45:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "BMW 520d 42만 km 디젤클리닝·흡기·인젝터·DPF와 냉각수 누수 정비",
+      "seo_description": "BMW 520d 42만 km 디젤클리닝·흡기·인젝터·DPF와 냉각수 누수 정비. 전용 장비를 이용한 탈거 세척과 실제 작업 사진을 확인하세요.",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224475733526",
+      "url": "https://blog.naver.com/koreaautolife/224475733526",
+      "title": "스팅어 오토미션수리 / 후진불능 / 3단5단 심한 슬립",
+      "publishedAt": "2026-11-13T15:15:00+09:00",
+      "editorNote": "3/5/R 클러치·밸브바디 수리·토크컨버터·마운트 교환은 원문 명시. 연식·배기량은 미기재.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMTgg/MDAxNzk0NTUwNDEzMDQ4.w-z8jGmLplXVhw7j4nX9LhUFE9GUTVTyV0PXxU93puog.fmCMHxy2TVJDe7rOjxStoaUEOGsLti_xSkx9ID0WG1Eg.JPEG/SE-f9b3a1e3-fa34-4ca6-b698-e330d1d75c6a.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMTgg/MDAxNzk0NTUwNDEzMDQ4.w-z8jGmLplXVhw7j4nX9LhUFE9GUTVTyV0PXxU93puog.fmCMHxy2TVJDe7rOjxStoaUEOGsLti_xSkx9ID0WG1Eg.JPEG/SE-f9b3a1e3-fa34-4ca6-b698-e330d1d75c6a.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfNDgg/MDAxNzk0NTQ1ODM5Mzg2.gcBqFQcAPVWEwPXkO10ZSo3KAjA3h--WcwG81sU9Xykg.Yer-2H5s5QFyhxAYme6NlkPGc8ffPs0jVc7YNHapauYg.JPEG/1794299498889.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfNDgg/MDAxNzk0NTQ1ODM5Mzg2.gcBqFQcAPVWEwPXkO10ZSo3KAjA3h--WcwG81sU9Xykg.Yer-2H5s5QFyhxAYme6NlkPGc8ffPs0jVc7YNHapauYg.JPEG/1794299498889.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMTk5/MDAxNzk0NTQ1ODQxMDkw.iO14dNewtRjVucVKIK7099i3uM4bZ__8X1vcfe7Jsmog.M-WyXucpXUb0BE2gAY82EigyA2_UbbsKFsNhW10NPnAg.JPEG/1794299499033.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMTk5/MDAxNzk0NTQ1ODQxMDkw.iO14dNewtRjVucVKIK7099i3uM4bZ__8X1vcfe7Jsmog.M-WyXucpXUb0BE2gAY82EigyA2_UbbsKFsNhW10NPnAg.JPEG/1794299499033.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMTc5/MDAxNzk0NTQ1ODQyOTQ1.zVd28OJMSnrCXQlYIQK80TzW89pk28Y4ho3nNioZR4sg.jMYBrQTCPBxpuDqvAPVhl9iCXpwkQG_gGKPXzBgyop0g.JPEG/20261105_155904.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMTc5/MDAxNzk0NTQ1ODQyOTQ1.zVd28OJMSnrCXQlYIQK80TzW89pk28Y4ho3nNioZR4sg.jMYBrQTCPBxpuDqvAPVhl9iCXpwkQG_gGKPXzBgyop0g.JPEG/20261105_155904.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMTIz/MDAxNzk0NTQ1ODM5ODY1.GsKrFpNtN30y4mrfmH0T8qW9e61EYcsysJRnHeMRR5Qg.K1CN7e4bektCH3cbj88pQXRMsBU4xeNbqYFdwOgI1Uog.JPEG/20261108_152827.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMTIz/MDAxNzk0NTQ1ODM5ODY1.GsKrFpNtN30y4mrfmH0T8qW9e61EYcsysJRnHeMRR5Qg.K1CN7e4bektCH3cbj88pQXRMsBU4xeNbqYFdwOgI1Uog.JPEG/20261108_152827.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMjc4/MDAxNzk0NTQ1ODM5OTAx.BMVpAmAmQitnmeSyNzy6FTvtpZE-SzoKRTeH1uxNL34g.7zxMTfJ5NlF5RrV4-Jb2r6jMVn5vn7pmXSPynmRah10g.JPEG/20261108_155746.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMjc4/MDAxNzk0NTQ1ODM5OTAx.BMVpAmAmQitnmeSyNzy6FTvtpZE-SzoKRTeH1uxNL34g.7zxMTfJ5NlF5RrV4-Jb2r6jMVn5vn7pmXSPynmRah10g.JPEG/20261108_155746.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/11.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMjQ0/MDAxNzk0NTQ1ODM5ODQ0.Z22SnuVB45rJctnmfsVsBJJlX-nxntUSn4gf9kr7nakg.djZFBIQHL2cXOA8curtH4JYkX0XWhRymheEksROJKD4g.JPEG/20261108_162554.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMjQ0/MDAxNzk0NTQ1ODM5ODQ0.Z22SnuVB45rJctnmfsVsBJJlX-nxntUSn4gf9kr7nakg.djZFBIQHL2cXOA8curtH4JYkX0XWhRymheEksROJKD4g.JPEG/20261108_162554.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/12.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMTgw/MDAxNzk0NTQ1ODQzMTk5.E661KvPygrKQB2GSKOzX0F1oLPBliRdqo_47wuw_bwgg.9jGDbZvt0tTHKRGkCaSUcY_UisBFsAQfCI3M5YEZxNMg.JPEG/20261105_160142.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMTgw/MDAxNzk0NTQ1ODQzMTk5.E661KvPygrKQB2GSKOzX0F1oLPBliRdqo_47wuw_bwgg.9jGDbZvt0tTHKRGkCaSUcY_UisBFsAQfCI3M5YEZxNMg.JPEG/20261105_160142.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/13.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTNfMTc4/MDAxNzk0NTQ1ODQxNzA1.o3RMqmuDLRNATtDL15XMLuY1xqEDKxIUB_sEskaTEG0g.vDZLV7LtA3ia6U0rVs4QopIqkikw83cbmlt95rxslAAg.JPEG/1794299499096.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTNfMTc4/MDAxNzk0NTQ1ODQxNzA1.o3RMqmuDLRNATtDL15XMLuY1xqEDKxIUB_sEskaTEG0g.vDZLV7LtA3ia6U0rVs4QopIqkikw83cbmlt95rxslAAg.JPEG/1794299499096.jpg?type=w966",
+          "localPath": "/blog-imports/224475733526/16.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "1b365ae6-1c06-4168-b76f-d541c375f110",
+      "slug": "naver-224475733526",
+      "title": "스팅어 8단 오토미션 수리·후진 불능과 3·5단 슬립",
+      "subtitle": "129,713km를 주행한 기아 스팅어가 후진 기어를 넣어도 움직이지 않는 증상으로 입고됐습니다. 전진 주행에서도 3단과 5단의 슬립이 심했습니다. 이 차량에는 현대 8단 자동변속기가 장착돼 있으며, 3단·5단·후진에서 사용하는 3/5/R 클러치를 중심으로 내부 상태를 확인했습니다.",
+      "excerpt": "129,713km를 주행한 기아 스팅어가 후진 기어를 넣어도 움직이지 않는 증상으로 입고됐습니다. 전진 주행에서도 3단과 5단의 슬립이 심했습니다. 이 차량에는 현대 8단 자동변속기가 장착돼 있으며, 3단·5단·후진에서 사용하는 3/5/R 클러치를 중심으로 내부 상태를 확인했습니다.",
+      "vehicle_brand": "기아",
+      "manufacturer": "기아",
+      "vehicle_model": "스팅어",
+      "model_year": "",
+      "mileage": "129,713km",
+      "fuel_type": "",
+      "transmission_type": "8단 자동변속기",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "129,713km를 주행한 기아 스팅어가 후진 기어를 넣어도 움직이지 않는 증상으로 입고됐습니다. 전진 주행에서도 3단과 5단의 슬립이 심했습니다. 이 차량에는 현대 8단 자동변속기가 장착돼 있으며, 3단·5단·후진에서 사용하는 3/5/R 클러치를 중심으로 내부 상태를 확인했습니다.",
+      "diagnosis": "변속기를 탈착하고 오일팬을 열었을 때 바닥에 많은 쇳가루가 남아 있었습니다. 케이스를 분해해 클러치와 내부 부품을 살폈습니다. 입고 당시 어느 방향으로 움직이지 않았는지, 어느 단에서 슬립이 발생했는지를 함께 확인하며 작업을 진행했습니다.",
+      "cause": "",
+      "repair_process": "3단·5단·후진에 사용하는 3/5/R 클러치를 교환했습니다. 내부 쇳가루가 유압 제어 부품에 영향을 줄 수 있어 밸브바디도 분해 수리했습니다. 엔진과 변속기 사이에서 동력을 전달하는 토크컨버터를 함께 교환하고 미션오일을 새로 주입했습니다.",
+      "replaced_parts": "3/5/R 클러치, 토크컨버터, 엔진 마운트, 미션 마운트, 미션오일",
+      "work_summary": "엔진 마운트와 미션 마운트도 교환했습니다. 작업을 마친 뒤 시운전에서 입고 당시의 후진 불능과 슬립 증상이 해소되고 정상 운행되는 것을 확인했습니다. 상담하실 때 후진을 넣는 순간의 반응, 가속 중 RPM 변화, 변속할 때의 충격을 알려주시면 차량 상태를 파악하는 데 도움이 됩니다.",
+      "detailed_content": "후진 불능과 특정 변속단의 슬립\n129,713km를 주행한 기아 스팅어가 후진 기어를 넣어도 움직이지 않는 증상으로 입고됐습니다. 전진 주행에서도 3단과 5단의 슬립이 심했습니다. 이 차량에는 현대 8단 자동변속기가 장착돼 있으며, 3단·5단·후진에서 사용하는 3/5/R 클러치를 중심으로 내부 상태를 확인했습니다.\n\n오일팬과 변속기 분해 점검\n변속기를 탈착하고 오일팬을 열었을 때 바닥에 많은 쇳가루가 남아 있었습니다. 케이스를 분해해 클러치와 내부 부품을 살폈습니다. 입고 당시 어느 방향으로 움직이지 않았는지, 어느 단에서 슬립이 발생했는지를 함께 확인하며 작업을 진행했습니다.\n\n클러치·밸브바디·토크컨버터 작업\n3단·5단·후진에 사용하는 3/5/R 클러치를 교환했습니다. 내부 쇳가루가 유압 제어 부품에 영향을 줄 수 있어 밸브바디도 분해 수리했습니다. 엔진과 변속기 사이에서 동력을 전달하는 토크컨버터를 함께 교환하고 미션오일을 새로 주입했습니다.\n\n마운트 교환과 출고 점검\n엔진 마운트와 미션 마운트도 교환했습니다. 작업을 마친 뒤 시운전에서 입고 당시의 후진 불능과 슬립 증상이 해소되고 정상 운행되는 것을 확인했습니다. 상담하실 때 후진을 넣는 순간의 반응, 가속 중 RPM 변화, 변속할 때의 충격을 알려주시면 차량 상태를 파악하는 데 도움이 됩니다.",
+      "content_html": "<h2>후진 불능과 특정 변속단의 슬립</h2><p>129,713km를 주행한 기아 스팅어가 후진 기어를 넣어도 움직이지 않는 증상으로 입고됐습니다. 전진 주행에서도 3단과 5단의 슬립이 심했습니다. 이 차량에는 현대 8단 자동변속기가 장착돼 있으며, 3단·5단·후진에서 사용하는 3/5/R 클러치를 중심으로 내부 상태를 확인했습니다.</p><figure><img src=\"/blog-imports/224475733526/02.jpg\" alt=\"스팅어 입고 당시 계기판\" loading=\"lazy\" /><figcaption>스팅어 입고 당시 계기판</figcaption></figure><h2>오일팬과 변속기 분해 점검</h2><p>변속기를 탈착하고 오일팬을 열었을 때 바닥에 많은 쇳가루가 남아 있었습니다. 케이스를 분해해 클러치와 내부 부품을 살폈습니다. 입고 당시 어느 방향으로 움직이지 않았는지, 어느 단에서 슬립이 발생했는지를 함께 확인하며 작업을 진행했습니다.</p><figure><img src=\"/blog-imports/224475733526/03.jpg\" alt=\"스팅어에서 탈거한 변속기와 토크컨버터\" loading=\"lazy\" /><figcaption>스팅어에서 탈거한 변속기와 토크컨버터</figcaption></figure><figure><img src=\"/blog-imports/224475733526/07.jpg\" alt=\"분리한 변속기 오일팬\" loading=\"lazy\" /><figcaption>분리한 변속기 오일팬</figcaption></figure><figure><img src=\"/blog-imports/224475733526/08.jpg\" alt=\"분해해 확인한 클러치 부품\" loading=\"lazy\" /><figcaption>분해해 확인한 클러치 부품</figcaption></figure><h2>클러치·밸브바디·토크컨버터 작업</h2><p>3단·5단·후진에 사용하는 3/5/R 클러치를 교환했습니다. 내부 쇳가루가 유압 제어 부품에 영향을 줄 수 있어 밸브바디도 분해 수리했습니다. 엔진과 변속기 사이에서 동력을 전달하는 토크컨버터를 함께 교환하고 미션오일을 새로 주입했습니다.</p><figure><img src=\"/blog-imports/224475733526/11.jpg\" alt=\"3/5/R 클러치 교환 작업\" loading=\"lazy\" /><figcaption>3/5/R 클러치 교환 작업</figcaption></figure><figure><img src=\"/blog-imports/224475733526/12.jpg\" alt=\"분해 수리한 밸브바디\" loading=\"lazy\" /><figcaption>분해 수리한 밸브바디</figcaption></figure><figure><img src=\"/blog-imports/224475733526/13.jpg\" alt=\"교환 작업 중 촬영한 토크컨버터\" loading=\"lazy\" /><figcaption>교환 작업 중 촬영한 토크컨버터</figcaption></figure><h2>마운트 교환과 출고 점검</h2><p>엔진 마운트와 미션 마운트도 교환했습니다. 작업을 마친 뒤 시운전에서 입고 당시의 후진 불능과 슬립 증상이 해소되고 정상 운행되는 것을 확인했습니다. 상담하실 때 후진을 넣는 순간의 반응, 가속 중 RPM 변화, 변속할 때의 충격을 알려주시면 차량 상태를 파악하는 데 도움이 됩니다.</p><figure><img src=\"/blog-imports/224475733526/16.jpg\" alt=\"스팅어 엔진 마운트 교환 기록\" loading=\"lazy\" /><figcaption>스팅어 엔진 마운트 교환 기록</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224475733526\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224475733526/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "기아",
+        "스팅어"
+      ],
+      "symptom_tags": [
+        "후진 불능",
+        "3단 슬립",
+        "5단 슬립"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224475733526",
+      "created_at": "2026-11-13T15:15:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "스팅어 8단 오토미션 수리·후진 불능과 3·5단 슬립",
+      "seo_description": "스팅어 8단 오토미션 수리·후진 불능과 3·5단 슬립. 입고 증상부터 분해 점검, 교환 작업과 수리 후 확인까지 실제 정비 사진으로 소개합니다.",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224198473457",
+      "url": "https://blog.naver.com/koreaautolife/224198473457",
+      "title": "폭스바겐골프 오토미션수리 / 건식7단 / 스패너경고등",
+      "publishedAt": "2026-02-27T20:40:00+09:00",
+      "editorNote": "원문 분해 사진 누락을 본문에 명시. 후진기어 치합 오류 확인과 듀얼클러치 교환·메카트로닉스 수리 기록 보존. 슬리브·기어·베어링은 의심 항목이므로 파손 확정이나 교환으로 작성하지 않음.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAyMjdfMjE5/MDAxNzcyMTkxNDAzMzM3.d_4mhaHIXP_d6bblujJCf-Tf1bPyHX3YpWeTRFTzCjIg.flhX9XzlnTdo-bSXezMQreqHLx8RoHR-QAVz8lhQhZIg.JPEG/SE-66cfb7ee-df6c-473c-b6a3-db882f3d0572.jpg",
+          "width": 1440,
+          "height": 1080,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAyMjdfMjE5/MDAxNzcyMTkxNDAzMzM3.d_4mhaHIXP_d6bblujJCf-Tf1bPyHX3YpWeTRFTzCjIg.flhX9XzlnTdo-bSXezMQreqHLx8RoHR-QAVz8lhQhZIg.JPEG/SE-66cfb7ee-df6c-473c-b6a3-db882f3d0572.jpg?type=w966",
+          "localPath": "/blog-imports/224198473457/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAyMjdfMjEg/MDAxNzcyMTkxMTI3ODY1.QLCJoWgzh1Infh5Zn-C-9pV6JNaT0ZQ1YiNvIEZmGUog.Gu8bkK0rdT6IRX1KrMvfMgovXb85qEsqC_ZBuMgxzrkg.JPEG/1581569247165-2.jpg",
+          "width": 1440,
+          "height": 1080,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAyMjdfMjEg/MDAxNzcyMTkxMTI3ODY1.QLCJoWgzh1Infh5Zn-C-9pV6JNaT0ZQ1YiNvIEZmGUog.Gu8bkK0rdT6IRX1KrMvfMgovXb85qEsqC_ZBuMgxzrkg.JPEG/1581569247165-2.jpg?type=w966",
+          "localPath": "/blog-imports/224198473457/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAyMjdfMTUx/MDAxNzcyMTkxMTI4MzM4.HClzioiZsgb-GEx0aJbf2EZSGkkPIYZ3mm4rdkxg5d4g.F1hH_2xJ6-49HOHTbXHUmacG8OHCgEQ_sxJDj4P-yJsg.JPEG/1581569247165-4.jpg",
+          "width": 1440,
+          "height": 1080,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAyMjdfMTUx/MDAxNzcyMTkxMTI4MzM4.HClzioiZsgb-GEx0aJbf2EZSGkkPIYZ3mm4rdkxg5d4g.F1hH_2xJ6-49HOHTbXHUmacG8OHCgEQ_sxJDj4P-yJsg.JPEG/1581569247165-4.jpg?type=w966",
+          "localPath": "/blog-imports/224198473457/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAyMjdfODUg/MDAxNzcyMTkxMTI3NDQx.Rf2atY0EK1cOu8kpJxaVHXi06bwLKSHQmF42xAS1uxsg.i70QyfjcSWquWaxBe92xM0f5mkd7zvoTlMlmqybYGAgg.JPEG/1581569208838.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAyMjdfODUg/MDAxNzcyMTkxMTI3NDQx.Rf2atY0EK1cOu8kpJxaVHXi06bwLKSHQmF42xAS1uxsg.i70QyfjcSWquWaxBe92xM0f5mkd7zvoTlMlmqybYGAgg.JPEG/1581569208838.jpg?type=w966",
+          "localPath": "/blog-imports/224198473457/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAyMjdfMTcz/MDAxNzcyMTkxMTI3ODk3.ca_9-5POpxL-f5ogJkRrtPhbZC1iGEyljGcRx-ilZqkg.ztKpb5St_B7N2i8etHucFyk7A1j7b9FXb9CxQnxkuMsg.JPEG/1581569207152.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAyMjdfMTcz/MDAxNzcyMTkxMTI3ODk3.ca_9-5POpxL-f5ogJkRrtPhbZC1iGEyljGcRx-ilZqkg.ztKpb5St_B7N2i8etHucFyk7A1j7b9FXb9CxQnxkuMsg.JPEG/1581569207152.jpg?type=w966",
+          "localPath": "/blog-imports/224198473457/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAyMjdfNTMg/MDAxNzcyMTkxMTI3OTA0.s6N0kQbQnLTX5YnoBb5gHii00gOLBKa2Q6NED7CL35Yg.SbQ_izRh4NIuaL3wS_od9aufvKNT_3R9M5cTU63dZA0g.JPEG/1581569217818.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAyMjdfNTMg/MDAxNzcyMTkxMTI3OTA0.s6N0kQbQnLTX5YnoBb5gHii00gOLBKa2Q6NED7CL35Yg.SbQ_izRh4NIuaL3wS_od9aufvKNT_3R9M5cTU63dZA0g.JPEG/1581569217818.jpg?type=w966",
+          "localPath": "/blog-imports/224198473457/08.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "2d5e66c2-acfc-4575-8780-38b35b63213c",
+      "slug": "naver-224198473457",
+      "title": "폭스바겐 골프 7단 DSG 미션수리·스패너 경고등과 후진 불량",
+      "subtitle": "약 151,000km를 주행한 폭스바겐 골프입니다. 계기판에 스패너 표시가 뜨면 후진이 되지 않았고, 시동을 껐다 켜면 잠시 후진이 가능하다가 다시 메시지와 함께 같은 증상이 나타났습니다. 건식 7단 DSG 변속기를 탈착해 수리한 사례입니다.",
+      "excerpt": "약 151,000km를 주행한 폭스바겐 골프입니다. 계기판에 스패너 표시가 뜨면 후진이 되지 않았고, 시동을 껐다 켜면 잠시 후진이 가능하다가 다시 메시지와 함께 같은 증상이 나타났습니다. 건식 7단 DSG 변속기를 탈착해 수리한 사례입니다.",
+      "vehicle_brand": "폭스바겐",
+      "manufacturer": "폭스바겐",
+      "vehicle_model": "골프",
+      "model_year": "",
+      "mileage": "약 151,000km",
+      "fuel_type": "",
+      "transmission_type": "건식 7단 DSG",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "약 151,000km를 주행한 폭스바겐 골프입니다. 계기판에 스패너 표시가 뜨면 후진이 되지 않았고, 시동을 껐다 켜면 잠시 후진이 가능하다가 다시 메시지와 함께 같은 증상이 나타났습니다. 건식 7단 DSG 변속기를 탈착해 수리한 사례입니다.",
+      "diagnosis": "폭스바겐 전용 진단기로 후진기어 치합과 관련된 오류를 확인했습니다. 내부 기어 계통과 메카트로닉스 상태를 확인하기 위해 상부 작업부터 진행하고 변속기를 차량에서 분리했습니다. 원문에는 내부 분해 사진이 남아 있지 않아 차량 상부·하부와 탈착 사진을 중심으로 작업 과정을 소개합니다.",
+      "cause": "",
+      "repair_process": "듀얼클러치를 교환하고 메카트로닉스를 수리했습니다. 탈착 과정에서 플라이휠 상태도 확인했습니다. 당시 플라이휠 소음은 없었지만 상태를 차주분과 상의한 뒤 교환 작업에 포함했습니다. 원문에 기록된 실제 교환·수리 항목을 기준으로 정리했습니다.",
+      "replaced_parts": "듀얼클러치, 플라이휠, 변속기 전용오일",
+      "work_summary": "수리한 변속기를 차량에 장착한 뒤 전용오일을 주입하고 폭스바겐 전용 진단기로 세팅했습니다. 시운전 테스트와 마무리 점검을 거쳐 출고했습니다. 스패너 표시와 후진 불량이 함께 나타난다면 시동을 다시 켰을 때 변화가 있는지, 메시지가 언제 반복되는지도 상담 시 알려주세요.",
+      "detailed_content": "스패너 표시와 반복되는 후진 불량\n약 151,000km를 주행한 폭스바겐 골프입니다. 계기판에 스패너 표시가 뜨면 후진이 되지 않았고, 시동을 껐다 켜면 잠시 후진이 가능하다가 다시 메시지와 함께 같은 증상이 나타났습니다. 건식 7단 DSG 변속기를 탈착해 수리한 사례입니다.\n\n전용 진단기 확인과 변속기 탈착\n폭스바겐 전용 진단기로 후진기어 치합과 관련된 오류를 확인했습니다. 내부 기어 계통과 메카트로닉스 상태를 확인하기 위해 상부 작업부터 진행하고 변속기를 차량에서 분리했습니다. 원문에는 내부 분해 사진이 남아 있지 않아 차량 상부·하부와 탈착 사진을 중심으로 작업 과정을 소개합니다.\n\n듀얼클러치 교환과 메카트로닉스 수리\n듀얼클러치를 교환하고 메카트로닉스를 수리했습니다. 탈착 과정에서 플라이휠 상태도 확인했습니다. 당시 플라이휠 소음은 없었지만 상태를 차주분과 상의한 뒤 교환 작업에 포함했습니다. 원문에 기록된 실제 교환·수리 항목을 기준으로 정리했습니다.\n\n전용 진단기 세팅과 시운전\n수리한 변속기를 차량에 장착한 뒤 전용오일을 주입하고 폭스바겐 전용 진단기로 세팅했습니다. 시운전 테스트와 마무리 점검을 거쳐 출고했습니다. 스패너 표시와 후진 불량이 함께 나타난다면 시동을 다시 켰을 때 변화가 있는지, 메시지가 언제 반복되는지도 상담 시 알려주세요.",
+      "content_html": "<h2>스패너 표시와 반복되는 후진 불량</h2><p>약 151,000km를 주행한 폭스바겐 골프입니다. 계기판에 스패너 표시가 뜨면 후진이 되지 않았고, 시동을 껐다 켜면 잠시 후진이 가능하다가 다시 메시지와 함께 같은 증상이 나타났습니다. 건식 7단 DSG 변속기를 탈착해 수리한 사례입니다.</p><figure><img src=\"/blog-imports/224198473457/02.jpg\" alt=\"골프 입고 당시 계기판\" loading=\"lazy\" /><figcaption>골프 입고 당시 계기판</figcaption></figure><h2>전용 진단기 확인과 변속기 탈착</h2><p>폭스바겐 전용 진단기로 후진기어 치합과 관련된 오류를 확인했습니다. 내부 기어 계통과 메카트로닉스 상태를 확인하기 위해 상부 작업부터 진행하고 변속기를 차량에서 분리했습니다. 원문에는 내부 분해 사진이 남아 있지 않아 차량 상부·하부와 탈착 사진을 중심으로 작업 과정을 소개합니다.</p><figure><img src=\"/blog-imports/224198473457/03.jpg\" alt=\"변속기 탈착을 위한 골프 엔진룸 작업\" loading=\"lazy\" /><figcaption>변속기 탈착을 위한 골프 엔진룸 작업</figcaption></figure><figure><img src=\"/blog-imports/224198473457/07.jpg\" alt=\"차량에서 분리한 건식 7단 변속기\" loading=\"lazy\" /><figcaption>차량에서 분리한 건식 7단 변속기</figcaption></figure><h2>듀얼클러치 교환과 메카트로닉스 수리</h2><p>듀얼클러치를 교환하고 메카트로닉스를 수리했습니다. 탈착 과정에서 플라이휠 상태도 확인했습니다. 당시 플라이휠 소음은 없었지만 상태를 차주분과 상의한 뒤 교환 작업에 포함했습니다. 원문에 기록된 실제 교환·수리 항목을 기준으로 정리했습니다.</p><figure><img src=\"/blog-imports/224198473457/06.jpg\" alt=\"변속기 탈착 후 확인한 플라이휠\" loading=\"lazy\" /><figcaption>변속기 탈착 후 확인한 플라이휠</figcaption></figure><h2>전용 진단기 세팅과 시운전</h2><p>수리한 변속기를 차량에 장착한 뒤 전용오일을 주입하고 폭스바겐 전용 진단기로 세팅했습니다. 시운전 테스트와 마무리 점검을 거쳐 출고했습니다. 스패너 표시와 후진 불량이 함께 나타난다면 시동을 다시 켰을 때 변화가 있는지, 메시지가 언제 반복되는지도 상담 시 알려주세요.</p><figure><img src=\"/blog-imports/224198473457/08.jpg\" alt=\"변속기를 재장착한 차량 하부\" loading=\"lazy\" /><figcaption>변속기를 재장착한 차량 하부</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224198473457\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224198473457/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "폭스바겐",
+        "골프"
+      ],
+      "symptom_tags": [
+        "스패너 경고등",
+        "후진 불량",
+        "DSG"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224198473457",
+      "created_at": "2026-02-27T20:40:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "폭스바겐 골프 7단 DSG 미션수리·스패너 경고등과 후진 불량",
+      "seo_description": "폭스바겐 골프 7단 DSG 미션수리·스패너 경고등과 후진 불량. 입고 증상부터 분해 점검, 교환 작업과 수리 후 확인까지 실제 정비 사진으로 소개합니다.",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224214473103",
+      "url": "https://blog.naver.com/koreaautolife/224214473103",
+      "title": "아우디A6 인젝터교환과 흡기클리닝 , EGR쿨러까지 세척해 보았습니다.",
+      "publishedAt": "2026-03-12T23:56:00+09:00",
+      "editorNote": "과거 DPF 작업 이력과 이번 작업을 구분. 이번 인젝터는 분사량 검사 후 수리된 부품으로 교환했으므로 신품교환·단순클리닝으로 표기하지 않음. 교환 수량 및 연식 미확정.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfMzgg/MDAxNzczMzIwMjcwMTc2.6vwzV4Rx7wG4ZHnubZXoULD4BcHK80t0C3p0_hH8xv4g.HM9ePraoIiyyhW4vpysDZil4xoLifw1ybKV0DaYMWfog.JPEG/SE-bb963a76-8deb-4fde-b7c4-388ffc23af18.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfMzgg/MDAxNzczMzIwMjcwMTc2.6vwzV4Rx7wG4ZHnubZXoULD4BcHK80t0C3p0_hH8xv4g.HM9ePraoIiyyhW4vpysDZil4xoLifw1ybKV0DaYMWfog.JPEG/SE-bb963a76-8deb-4fde-b7c4-388ffc23af18.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfNTUg/MDAxNzczMzIwMTM3Njc4.Tk4I4bmklJZWwpd_buKZ6YfXQHt6CfI5b-ocPMk29Iog.OZEON0RtqpMPkaqskrWJlA9kkwH3hF5pJ-Is8kU5RtYg.JPEG/20260211_162513.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfNTUg/MDAxNzczMzIwMTM3Njc4.Tk4I4bmklJZWwpd_buKZ6YfXQHt6CfI5b-ocPMk29Iog.OZEON0RtqpMPkaqskrWJlA9kkwH3hF5pJ-Is8kU5RtYg.JPEG/20260211_162513.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfMjEz/MDAxNzczMzIwMTM2NTc1.CmpfaI9ubKmexqMStRcE5dCQHh4wolmFRJQWmI8i0j4g.wgkhYNA7NMxF2dW7vIujQQDpN1ldH66WreFLE2twJUkg.JPEG/20260209_163831.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfMjEz/MDAxNzczMzIwMTM2NTc1.CmpfaI9ubKmexqMStRcE5dCQHh4wolmFRJQWmI8i0j4g.wgkhYNA7NMxF2dW7vIujQQDpN1ldH66WreFLE2twJUkg.JPEG/20260209_163831.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfMTkz/MDAxNzczMzIwMTM1Mjk4.ACWUkEHrloMp1gb333gl3YeXchpCaWxlDYUqqF06Z-cg.RWRSC3j97Bq_V6vUJ9cF4H-r5_X0eLTGsOMhpEZ6CRQg.JPEG/20260209_163915.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfMTkz/MDAxNzczMzIwMTM1Mjk4.ACWUkEHrloMp1gb333gl3YeXchpCaWxlDYUqqF06Z-cg.RWRSC3j97Bq_V6vUJ9cF4H-r5_X0eLTGsOMhpEZ6CRQg.JPEG/20260209_163915.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfODIg/MDAxNzczMzIwMzY2NTgz.yx6WpFFLrRjpjlQV9F3JxguVTXEyk9t6h_VG8OQCIwog.1oPcCObweFJpEGoomKRBvHXs5iP-fKAz5ohM37WjYPcg.JPEG/SE-ef68d0aa-6ad1-4c00-860c-83f577fb429a.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfODIg/MDAxNzczMzIwMzY2NTgz.yx6WpFFLrRjpjlQV9F3JxguVTXEyk9t6h_VG8OQCIwog.1oPcCObweFJpEGoomKRBvHXs5iP-fKAz5ohM37WjYPcg.JPEG/SE-ef68d0aa-6ad1-4c00-860c-83f577fb429a.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/10.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfNzcg/MDAxNzczMzIwMzY4OTg0.MljOHyJE3_w4CmwshJiBl-ied4eJgGE8zLDpIHlleKYg.2l1d9fBmi5BovMn8bGZYSOHUbq2GzehalzmIyS-Xsycg.JPEG/SE-c2bfcd57-e55b-4a27-a8e0-2bfc40b94e49.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfNzcg/MDAxNzczMzIwMzY4OTg0.MljOHyJE3_w4CmwshJiBl-ied4eJgGE8zLDpIHlleKYg.2l1d9fBmi5BovMn8bGZYSOHUbq2GzehalzmIyS-Xsycg.JPEG/SE-c2bfcd57-e55b-4a27-a8e0-2bfc40b94e49.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/13.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfMTQg/MDAxNzczMzIwMzcxNjM1.-AfcquszfAlhQR0Q6RydGc0OXWg8UyJIx-YW-YLzcNog.w2_lvscSvg9segJy-f5KmzdC5FYCAdNX6zmvzJQ-AAYg.JPEG/SE-b7493008-bc06-4f12-adad-cfd330472417.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfMTQg/MDAxNzczMzIwMzcxNjM1.-AfcquszfAlhQR0Q6RydGc0OXWg8UyJIx-YW-YLzcNog.w2_lvscSvg9segJy-f5KmzdC5FYCAdNX6zmvzJQ-AAYg.JPEG/SE-b7493008-bc06-4f12-adad-cfd330472417.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/14.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMTJfMTg5/MDAxNzczMzIwMTM3MTAx.wqoEb10YLT9wuOoNUw4Jlhk62I5X7bs9xu9TcLbztScg.wIlMWR4jBrKVO6qyUFIXpCkJXm3_Fp1rIhBdn5yWn_wg.JPEG/20260211_123256.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMTJfMTg5/MDAxNzczMzIwMTM3MTAx.wqoEb10YLT9wuOoNUw4Jlhk62I5X7bs9xu9TcLbztScg.wIlMWR4jBrKVO6qyUFIXpCkJXm3_Fp1rIhBdn5yWn_wg.JPEG/20260211_123256.jpg?type=w966",
+          "localPath": "/blog-imports/224214473103/12.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "c2042af0-9c05-40ec-a85f-87821c3422be",
+      "slug": "naver-224214473103",
+      "title": "아우디 A6 인젝터 교환·흡기 매니폴드와 EGR 쿨러 클리닝",
+      "subtitle": "약 211,000km를 주행한 아우디 A6 디젤 차량입니다. 과거 이 매장에서 DPF 클리닝을 받은 이력이 있고, 이번에는 흡기 매니폴드와 EGR 쿨러 세척, 인젝터 점검을 위해 방문했습니다. 인젝터 분사량 검사에서 일부의 분사량이 낮게 확인돼 수리해 준비한 인젝터로 교환했습니다.",
+      "excerpt": "약 211,000km를 주행한 아우디 A6 디젤 차량입니다. 과거 이 매장에서 DPF 클리닝을 받은 이력이 있고, 이번에는 흡기 매니폴드와 EGR 쿨러 세척, 인젝터 점검을 위해 방문했습니다. 인젝터 분사량 검사에서 일부의 분사량이 낮게 확인돼 수리해 준비한 인젝터로 교환했습니다.",
+      "vehicle_brand": "아우디",
+      "manufacturer": "아우디",
+      "vehicle_model": "A6",
+      "model_year": "",
+      "mileage": "약 211,000km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "48e02a71-0e47-43c3-803f-dadf181d7cd1",
+      "service_category": "흡기 클리닝",
+      "symptoms": "약 211,000km를 주행한 아우디 A6 디젤 차량입니다. 과거 이 매장에서 DPF 클리닝을 받은 이력이 있고, 이번에는 흡기 매니폴드와 EGR 쿨러 세척, 인젝터 점검을 위해 방문했습니다. 인젝터 분사량 검사에서 일부의 분사량이 낮게 확인돼 수리해 준비한 인젝터로 교환했습니다.",
+      "diagnosis": "엔진 양쪽에 인젝터가 3개씩 배치돼 있고 파이프·호스·배선이 흡기 매니폴드 위를 지나 작업 공간을 확보하며 탈거했습니다. 매니폴드 내부의 슬러지와 EGR 연결 통로를 확인했습니다. 차주분이 요청한 EGR 쿨러도 분리해 함께 세척했습니다.",
+      "cause": "",
+      "repair_process": "흡기 매니폴드, EGR 쿨러, 스로틀바디를 전용 장비로 세척했습니다. EGR 관련 고무씰을 교환하고 세척한 부품을 재장착했습니다. 인젝터는 엔진 양쪽에서 총 6개를 탈거해 점검했으며, 분사량 검사 결과에 따라 준비해 둔 수리 인젝터로 교환 작업을 진행했습니다.",
+      "replaced_parts": "수리된 교환용 인젝터, EGR 관련 고무씰",
+      "work_summary": "인젝터를 조립하기 전 엔진의 장착 홀을 전용 장비로 세척했습니다. 재조립 후 시동을 걸어 에어빼기를 진행하고 마무리 점검 후 출고했습니다. 이번 기록의 핵심 작업은 흡기·EGR 계통 세척과 검사 결과에 따른 인젝터 교환입니다. 인젝터는 분사 상태를 확인한 뒤 작업 범위를 안내합니다.",
+      "detailed_content": "21만 km 디젤 차량의 재방문 정비\n약 211,000km를 주행한 아우디 A6 디젤 차량입니다. 과거 이 매장에서 DPF 클리닝을 받은 이력이 있고, 이번에는 흡기 매니폴드와 EGR 쿨러 세척, 인젝터 점검을 위해 방문했습니다. 인젝터 분사량 검사에서 일부의 분사량이 낮게 확인돼 수리해 준비한 인젝터로 교환했습니다.\n\n흡기 매니폴드와 EGR 쿨러 탈거\n엔진 양쪽에 인젝터가 3개씩 배치돼 있고 파이프·호스·배선이 흡기 매니폴드 위를 지나 작업 공간을 확보하며 탈거했습니다. 매니폴드 내부의 슬러지와 EGR 연결 통로를 확인했습니다. 차주분이 요청한 EGR 쿨러도 분리해 함께 세척했습니다.\n\n흡기·EGR 세척과 인젝터 교환\n흡기 매니폴드, EGR 쿨러, 스로틀바디를 전용 장비로 세척했습니다. EGR 관련 고무씰을 교환하고 세척한 부품을 재장착했습니다. 인젝터는 엔진 양쪽에서 총 6개를 탈거해 점검했으며, 분사량 검사 결과에 따라 준비해 둔 수리 인젝터로 교환 작업을 진행했습니다.\n\n장착면 세척과 시동 후 확인\n인젝터를 조립하기 전 엔진의 장착 홀을 전용 장비로 세척했습니다. 재조립 후 시동을 걸어 에어빼기를 진행하고 마무리 점검 후 출고했습니다. 이번 기록의 핵심 작업은 흡기·EGR 계통 세척과 검사 결과에 따른 인젝터 교환입니다. 인젝터는 분사 상태를 확인한 뒤 작업 범위를 안내합니다.",
+      "content_html": "<h2>21만 km 디젤 차량의 재방문 정비</h2><p>약 211,000km를 주행한 아우디 A6 디젤 차량입니다. 과거 이 매장에서 DPF 클리닝을 받은 이력이 있고, 이번에는 흡기 매니폴드와 EGR 쿨러 세척, 인젝터 점검을 위해 방문했습니다. 인젝터 분사량 검사에서 일부의 분사량이 낮게 확인돼 수리해 준비한 인젝터로 교환했습니다.</p><figure><img src=\"/blog-imports/224214473103/02.jpg\" alt=\"아우디 A6 입고 당시 계기판\" loading=\"lazy\" /><figcaption>아우디 A6 입고 당시 계기판</figcaption></figure><h2>흡기 매니폴드와 EGR 쿨러 탈거</h2><p>엔진 양쪽에 인젝터가 3개씩 배치돼 있고 파이프·호스·배선이 흡기 매니폴드 위를 지나 작업 공간을 확보하며 탈거했습니다. 매니폴드 내부의 슬러지와 EGR 연결 통로를 확인했습니다. 차주분이 요청한 EGR 쿨러도 분리해 함께 세척했습니다.</p><figure><img src=\"/blog-imports/224214473103/03.jpg\" alt=\"흡기 매니폴드를 분리한 엔진 상부\" loading=\"lazy\" /><figcaption>흡기 매니폴드를 분리한 엔진 상부</figcaption></figure><figure><img src=\"/blog-imports/224214473103/04.jpg\" alt=\"탈거한 흡기 매니폴드\" loading=\"lazy\" /><figcaption>탈거한 흡기 매니폴드</figcaption></figure><h2>흡기·EGR 세척과 인젝터 교환</h2><p>흡기 매니폴드, EGR 쿨러, 스로틀바디를 전용 장비로 세척했습니다. EGR 관련 고무씰을 교환하고 세척한 부품을 재장착했습니다. 인젝터는 엔진 양쪽에서 총 6개를 탈거해 점검했으며, 분사량 검사 결과에 따라 준비해 둔 수리 인젝터로 교환 작업을 진행했습니다.</p><figure><img src=\"/blog-imports/224214473103/10.jpg\" alt=\"세척을 마친 EGR 쿨러\" loading=\"lazy\" /><figcaption>세척을 마친 EGR 쿨러</figcaption></figure><figure><img src=\"/blog-imports/224214473103/13.jpg\" alt=\"엔진에서 탈거한 인젝터 6개\" loading=\"lazy\" /><figcaption>엔진에서 탈거한 인젝터 6개</figcaption></figure><figure><img src=\"/blog-imports/224214473103/14.jpg\" alt=\"재조립을 위해 준비한 교환용 인젝터\" loading=\"lazy\" /><figcaption>재조립을 위해 준비한 교환용 인젝터</figcaption></figure><h2>장착면 세척과 시동 후 확인</h2><p>인젝터를 조립하기 전 엔진의 장착 홀을 전용 장비로 세척했습니다. 재조립 후 시동을 걸어 에어빼기를 진행하고 마무리 점검 후 출고했습니다. 이번 기록의 핵심 작업은 흡기·EGR 계통 세척과 검사 결과에 따른 인젝터 교환입니다. 인젝터는 분사 상태를 확인한 뒤 작업 범위를 안내합니다.</p><figure><img src=\"/blog-imports/224214473103/12.jpg\" alt=\"인젝터 작업을 진행한 엔진 상부\" loading=\"lazy\" /><figcaption>인젝터 작업을 진행한 엔진 상부</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224214473103\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224214473103/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "아우디",
+        "A6"
+      ],
+      "symptom_tags": [
+        "인젝터 분사량 저하",
+        "흡기 클리닝",
+        "EGR 쿨러"
+      ],
+      "general_tags": [
+        "흡기 클리닝",
+        "블로그 정비 기록"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224214473103",
+      "created_at": "2026-03-12T23:56:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "아우디 A6 인젝터 교환·흡기 매니폴드와 EGR 쿨러 클리닝",
+      "seo_description": "아우디 A6 인젝터 교환·흡기 매니폴드와 EGR 쿨러 클리닝. 전용 장비를 이용한 탈거 세척과 실제 작업 사진을 확인하세요.",
+      "noindex": false,
+      "view_count": 0
+    }
   }
 ]
