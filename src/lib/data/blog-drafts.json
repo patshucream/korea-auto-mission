@@ -9344,5 +9344,658 @@
       "noindex": false,
       "view_count": 0
     }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224484794873",
+      "url": "https://blog.naver.com/koreaautolife/224484794873",
+      "title": "투싼 7단 DCT 건식 오토미션수리 / 슬립현상",
+      "publishedAt": "2026-11-20T15:03:00+09:00",
+      "editorNote": "원문과 사진 확인. 연식·연료 미확정. 학습 완료까지만 기록하며 시운전 결과나 고장률은 추가하지 않음.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMThfMjEx/MDAxNzk0OTg3ODU1MjQx.aOejXy1I3rQV_FlJc4Cz5npD7kWRKGa_AoE1em2HVLUg.E-OsSFRRH8E0yT210B0ZpzSgxQ92_VTC8c7G4gNcWOsg.JPEG/SE-d832afa3-d743-4c79-8b75-eb09929a6b9c.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMThfMjEx/MDAxNzk0OTg3ODU1MjQx.aOejXy1I3rQV_FlJc4Cz5npD7kWRKGa_AoE1em2HVLUg.E-OsSFRRH8E0yT210B0ZpzSgxQ92_VTC8c7G4gNcWOsg.JPEG/SE-d832afa3-d743-4c79-8b75-eb09929a6b9c.jpg?type=w966",
+          "localPath": "/blog-imports/224484794873/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMThfNjcg/MDAxNzk0OTg3NzUyNzYz.J6lHzjjh-cvrIw5aFaQ3W6ekQRTkHi3QTbmZdwCdvzwg.thdg6lDQtiLFphttSq6apGP8utZGIXxOEmfRCpzPPaEg.JPEG/1794546556916.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMThfNjcg/MDAxNzk0OTg3NzUyNzYz.J6lHzjjh-cvrIw5aFaQ3W6ekQRTkHi3QTbmZdwCdvzwg.thdg6lDQtiLFphttSq6apGP8utZGIXxOEmfRCpzPPaEg.JPEG/1794546556916.jpg?type=w966",
+          "localPath": "/blog-imports/224484794873/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMThfNTAg/MDAxNzk0OTg3NzUyODMz.ZC4DJf4sFdS-ejqIqK7GcvIm1z7rFXmG9y0jSqB9f_0g.gP5upvoCHlRqfXB6ERj3DgA16WwZqnPVHgGEFnX_ylkg.JPEG/1794546556975.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMThfNTAg/MDAxNzk0OTg3NzUyODMz.ZC4DJf4sFdS-ejqIqK7GcvIm1z7rFXmG9y0jSqB9f_0g.gP5upvoCHlRqfXB6ERj3DgA16WwZqnPVHgGEFnX_ylkg.JPEG/1794546556975.jpg?type=w966",
+          "localPath": "/blog-imports/224484794873/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMThfMTgz/MDAxNzk0OTg3NzUwMTk4.n_rsuWYtPYDAm3a7eBB01McAio8HVkySzV3eLP76Dpgg.Uc3JCrODM6T_gffvEAE-RGqRn3Bf-ouban3PFaQZs7gg.JPEG/1794546557187.jpg",
+          "width": 4032,
+          "height": 3025,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMThfMTgz/MDAxNzk0OTg3NzUwMTk4.n_rsuWYtPYDAm3a7eBB01McAio8HVkySzV3eLP76Dpgg.Uc3JCrODM6T_gffvEAE-RGqRn3Bf-ouban3PFaQZs7gg.JPEG/1794546557187.jpg?type=w966",
+          "localPath": "/blog-imports/224484794873/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMThfMjU3/MDAxNzk0OTg3NzUwMzkx.Mttvk0TACgiwd5acznQQCywnGTFp_OMXr2Ve-7J1uU4g.8KVMnuJIfpQ0GC7O5fhVbFtQIthmz_OfCrIYwzc5k1Ag.JPEG/1794546557421.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMThfMjU3/MDAxNzk0OTg3NzUwMzkx.Mttvk0TACgiwd5acznQQCywnGTFp_OMXr2Ve-7J1uU4g.8KVMnuJIfpQ0GC7O5fhVbFtQIthmz_OfCrIYwzc5k1Ag.JPEG/1794546557421.jpg?type=w966",
+          "localPath": "/blog-imports/224484794873/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMThfMjcg/MDAxNzk0OTg3NzUxODIw.J6_y488x2fryGqX48SqMLgRAWzKpyVHkSBgQ3v1kFhsg.dULHWA92FCazWpElPa_wnFjWptCRzfTXler32w48JtUg.JPEG/1794546557625.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMThfMjcg/MDAxNzk0OTg3NzUxODIw.J6_y488x2fryGqX48SqMLgRAWzKpyVHkSBgQ3v1kFhsg.dULHWA92FCazWpElPa_wnFjWptCRzfTXler32w48JtUg.JPEG/1794546557625.jpg?type=w966",
+          "localPath": "/blog-imports/224484794873/13.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMThfMTMw/MDAxNzk0OTg3NzUxOTQx.GEcV6soM4i69oKYRYwBLXu8Jea6XSRRiaurhIVdU3v4g.oUgiI3WsGrDLDAHu08XWPg8fQvAqiBlsaNlp35zOE9gg.JPEG/1794546564949.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMThfMTMw/MDAxNzk0OTg3NzUxOTQx.GEcV6soM4i69oKYRYwBLXu8Jea6XSRRiaurhIVdU3v4g.oUgiI3WsGrDLDAHu08XWPg8fQvAqiBlsaNlp35zOE9gg.JPEG/1794546564949.jpg?type=w966",
+          "localPath": "/blog-imports/224484794873/14.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "e1e4fd21-07a4-41d5-8ee4-002fc2894908",
+      "slug": "naver-224484794873",
+      "title": "투싼 7단 DCT 미션수리·3단과 5단 슬립, 듀얼클러치·포크 교환",
+      "subtitle": "135,453km를 주행한 현대 투싼이 주행 중 3단과 5단에서 슬립이 발생해 입고됐습니다. 가속할 때 엔진 회전수는 올라가지만 차가 그만큼 나가지 않는 증상이었습니다. 이번 차량은 건식 7단 DCT가 장착돼 있으며, 포크와 듀얼클러치 교환을 진행했습니다.",
+      "excerpt": "135,453km를 주행한 현대 투싼이 주행 중 3단과 5단에서 슬립이 발생해 입고됐습니다. 가속할 때 엔진 회전수는 올라가지만 차가 그만큼 나가지 않는 증상이었습니다. 이번 차량은 건식 7단 DCT가 장착돼 있으며, 포크와 듀얼클러치 교환을 진행했습니다.",
+      "vehicle_brand": "현대",
+      "manufacturer": "현대",
+      "vehicle_model": "투싼",
+      "model_year": "",
+      "mileage": "135,453km",
+      "fuel_type": "",
+      "transmission_type": "건식 7단 DCT",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "135,453km를 주행한 현대 투싼이 주행 중 3단과 5단에서 슬립이 발생해 입고됐습니다. 가속할 때 엔진 회전수는 올라가지만 차가 그만큼 나가지 않는 증상이었습니다. 이번 차량은 건식 7단 DCT가 장착돼 있으며, 포크와 듀얼클러치 교환을 진행했습니다.",
+      "diagnosis": "변속기를 차량에서 내려 클러치가 장착된 면과 작동부를 확인했습니다. 클러치를 분리해 작업 공간을 확보하고 입고 당시 슬립이 나타난 단수를 참고해 수리 작업을 진행했습니다. 이번 글은 해당 차량의 작업 기록이며, 같은 증상이 있는 모든 차량에 동일한 부품 교환이 필요하다는 뜻은 아닙니다.",
+      "cause": "",
+      "repair_process": "동력을 전달하는 듀얼클러치와 클러치 작동을 돕는 포크를 교환했습니다. 준비한 부품을 장착하고 변속기를 조립했습니다. 이번 투싼은 듀얼클러치와 포크를 교환한 뒤 진단기를 이용한 학습 작업까지 진행했습니다.",
+      "replaced_parts": "듀얼클러치, 포크",
+      "work_summary": "부품 교환 후 진단기를 연결해 DCT 학습을 진행했고, 화면에서 기능 완료 메시지를 확인했습니다. 상담 시에는 출발할 때인지, 주행 중 특정 단수에서인지와 함께 회전수 상승이나 가속 지연이 나타나는 상황을 알려주세요. 작업 범위와 비용은 차량 상태를 확인한 뒤 안내합니다.",
+      "detailed_content": "3단과 5단에서 힘이 빠진 투싼\n135,453km를 주행한 현대 투싼이 주행 중 3단과 5단에서 슬립이 발생해 입고됐습니다. 가속할 때 엔진 회전수는 올라가지만 차가 그만큼 나가지 않는 증상이었습니다. 이번 차량은 건식 7단 DCT가 장착돼 있으며, 포크와 듀얼클러치 교환을 진행했습니다.\n\n변속기 탈착과 클러치 분리\n변속기를 차량에서 내려 클러치가 장착된 면과 작동부를 확인했습니다. 클러치를 분리해 작업 공간을 확보하고 입고 당시 슬립이 나타난 단수를 참고해 수리 작업을 진행했습니다. 이번 글은 해당 차량의 작업 기록이며, 같은 증상이 있는 모든 차량에 동일한 부품 교환이 필요하다는 뜻은 아닙니다.\n\n듀얼클러치와 포크 교환\n동력을 전달하는 듀얼클러치와 클러치 작동을 돕는 포크를 교환했습니다. 준비한 부품을 장착하고 변속기를 조립했습니다. 이번 투싼은 듀얼클러치와 포크를 교환한 뒤 진단기를 이용한 학습 작업까지 진행했습니다.\n\n진단기를 이용한 DCT 학습\n부품 교환 후 진단기를 연결해 DCT 학습을 진행했고, 화면에서 기능 완료 메시지를 확인했습니다. 상담 시에는 출발할 때인지, 주행 중 특정 단수에서인지와 함께 회전수 상승이나 가속 지연이 나타나는 상황을 알려주세요. 작업 범위와 비용은 차량 상태를 확인한 뒤 안내합니다.",
+      "content_html": "<h2>3단과 5단에서 힘이 빠진 투싼</h2><p>135,453km를 주행한 현대 투싼이 주행 중 3단과 5단에서 슬립이 발생해 입고됐습니다. 가속할 때 엔진 회전수는 올라가지만 차가 그만큼 나가지 않는 증상이었습니다. 이번 차량은 건식 7단 DCT가 장착돼 있으며, 포크와 듀얼클러치 교환을 진행했습니다.</p><figure><img src=\"/blog-imports/224484794873/02.jpg\" alt=\"투싼 입고 당시 주행거리\" loading=\"lazy\" /><figcaption>투싼 입고 당시 주행거리</figcaption></figure><h2>변속기 탈착과 클러치 분리</h2><p>변속기를 차량에서 내려 클러치가 장착된 면과 작동부를 확인했습니다. 클러치를 분리해 작업 공간을 확보하고 입고 당시 슬립이 나타난 단수를 참고해 수리 작업을 진행했습니다. 이번 글은 해당 차량의 작업 기록이며, 같은 증상이 있는 모든 차량에 동일한 부품 교환이 필요하다는 뜻은 아닙니다.</p><figure><img src=\"/blog-imports/224484794873/03.jpg\" alt=\"차량에서 탈착한 투싼 7단 DCT\" loading=\"lazy\" /><figcaption>차량에서 탈착한 투싼 7단 DCT</figcaption></figure><figure><img src=\"/blog-imports/224484794873/06.jpg\" alt=\"클러치를 분리해 놓은 작업대\" loading=\"lazy\" /><figcaption>클러치를 분리해 놓은 작업대</figcaption></figure><h2>듀얼클러치와 포크 교환</h2><p>동력을 전달하는 듀얼클러치와 클러치 작동을 돕는 포크를 교환했습니다. 준비한 부품을 장착하고 변속기를 조립했습니다. 이번 투싼은 듀얼클러치와 포크를 교환한 뒤 진단기를 이용한 학습 작업까지 진행했습니다.</p><figure><img src=\"/blog-imports/224484794873/09.jpg\" alt=\"교환 작업에 사용한 포크\" loading=\"lazy\" /><figcaption>교환 작업에 사용한 포크</figcaption></figure><figure><img src=\"/blog-imports/224484794873/13.jpg\" alt=\"듀얼클러치 조립을 마친 변속기\" loading=\"lazy\" /><figcaption>듀얼클러치 조립을 마친 변속기</figcaption></figure><h2>진단기를 이용한 DCT 학습</h2><p>부품 교환 후 진단기를 연결해 DCT 학습을 진행했고, 화면에서 기능 완료 메시지를 확인했습니다. 상담 시에는 출발할 때인지, 주행 중 특정 단수에서인지와 함께 회전수 상승이나 가속 지연이 나타나는 상황을 알려주세요. 작업 범위와 비용은 차량 상태를 확인한 뒤 안내합니다.</p><figure><img src=\"/blog-imports/224484794873/14.jpg\" alt=\"DCT 학습 기능 완료를 확인한 진단기 화면\" loading=\"lazy\" /><figcaption>DCT 학습 기능 완료를 확인한 진단기 화면</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224484794873\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224484794873/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "현대",
+        "투싼"
+      ],
+      "symptom_tags": [
+        "3단 슬립",
+        "5단 슬립",
+        "가속 불량"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224484794873",
+      "created_at": "2026-11-20T15:03:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "투싼 7단 DCT 미션수리·3단과 5단 슬립, 듀얼클러치·포크 교환",
+      "seo_description": "투싼 7단 DCT 미션수리·3단과 5단 슬립, 듀얼클러치·포크 교환. 135,453km를 주행한 현대 투싼이 주행 중 3단과 5단에서 슬립이 발생해 입고됐습니다. 가속할 때 엔진 회전수는 올라가지만 차가 그만큼 나가지 않는 증상이었습니다. 이번 차량은 건식 ",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224470320950",
+      "url": "https://blog.naver.com/koreaautolife/224470320950",
+      "title": "싼타페DM DPF 및 각종 센서류 교환/ EGR 밸브 교체",
+      "publishedAt": "2026-11-09T14:42:00+09:00",
+      "editorNote": "DPF 클리닝 분류 내 교환 사례임을 제목·본문에 명시. 이전 클리닝과 이번 교환 구별. 고장코드만으로 교환을 일반화하지 않음. 원문 연식2015 유지. 차량번호·차대번호 사진 제외.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMDlfMTc4/MDAxNzk0MTg1ODc5NzE3.12-Dud76EZxE-cIcqVdOBuHKnEGdNrnC5RjuB5L1cyUg.-AhCEQDdS0grPqZIAb8Qp_KcJAr1Z9YOY7bli-kLriog.JPEG/SE-5c80999c-f580-497b-9d28-2d9b482957c0.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMDlfMTc4/MDAxNzk0MTg1ODc5NzE3.12-Dud76EZxE-cIcqVdOBuHKnEGdNrnC5RjuB5L1cyUg.-AhCEQDdS0grPqZIAb8Qp_KcJAr1Z9YOY7bli-kLriog.JPEG/SE-5c80999c-f580-497b-9d28-2d9b482957c0.jpg?type=w966",
+          "localPath": "/blog-imports/224470320950/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMDlfOTUg/MDAxNzk0MTg1NjgxNjgw.1qqOyVRARSLqouSh8EvVp0sAymWSWKhuuBuUxKni8MUg.ehT-mNBZXd6zADdC-UXhuBkdNkVsS-isU7ylHysazEcg.JPEG/20261102_120431.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMDlfOTUg/MDAxNzk0MTg1NjgxNjgw.1qqOyVRARSLqouSh8EvVp0sAymWSWKhuuBuUxKni8MUg.ehT-mNBZXd6zADdC-UXhuBkdNkVsS-isU7ylHysazEcg.JPEG/20261102_120431.jpg?type=w966",
+          "localPath": "/blog-imports/224470320950/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMDlfMjIg/MDAxNzk0MTg1NjgzMjk0.2vRV8IdvWRW8fnzg5tQGDV9w3PLrF-Y4YCpi05Jh3T4g.5ZU8yPOAdiZzVB6e6jCo3rXTg2BWAZ-lCVPLAvceJmQg.JPEG/20261102_154342.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMDlfMjIg/MDAxNzk0MTg1NjgzMjk0.2vRV8IdvWRW8fnzg5tQGDV9w3PLrF-Y4YCpi05Jh3T4g.5ZU8yPOAdiZzVB6e6jCo3rXTg2BWAZ-lCVPLAvceJmQg.JPEG/20261102_154342.jpg?type=w966",
+          "localPath": "/blog-imports/224470320950/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMDlfMjMw/MDAxNzk0MTg1NjgxNTcy.LQZ8juGhS5na4GrFdguCmUrTWXUagZ6ddiBZPNsztNEg.R3rYJwmOUdDQBkdxMNUlpK01dd0st9rr6F2ab0akD-cg.JPEG/1794185071729.jpg",
+          "width": 3547,
+          "height": 4729,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMDlfMjMw/MDAxNzk0MTg1NjgxNTcy.LQZ8juGhS5na4GrFdguCmUrTWXUagZ6ddiBZPNsztNEg.R3rYJwmOUdDQBkdxMNUlpK01dd0st9rr6F2ab0akD-cg.JPEG/1794185071729.jpg?type=w966",
+          "localPath": "/blog-imports/224470320950/11.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMDlfMjgg/MDAxNzk0MTg1NjgxMzcw.mVszSOHsMD7gdy2y0qC152cZc5xO-8JR3xWWUT9bhBYg.Ukq_amLdY-njNzxy58bUaFvPGep0X3FLh7DKLN16K4Ug.JPEG/1794185071257.jpg",
+          "width": 3547,
+          "height": 4729,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMDlfMjgg/MDAxNzk0MTg1NjgxMzcw.mVszSOHsMD7gdy2y0qC152cZc5xO-8JR3xWWUT9bhBYg.Ukq_amLdY-njNzxy58bUaFvPGep0X3FLh7DKLN16K4Ug.JPEG/1794185071257.jpg?type=w966",
+          "localPath": "/blog-imports/224470320950/12.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMDlfMTQ2/MDAxNzk0MTg1NjgzNzc3.jdUcUXEHr8PtFYwymLpTB081Gx_sgFkTFkGFPczeI7Qg.5AS2TEnJZp9eQxVKO62deISnSrta-jlpqxJtt8mxORwg.JPEG/20261103_110225.jpg",
+          "width": 3000,
+          "height": 4000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMDlfMTQ2/MDAxNzk0MTg1NjgzNzc3.jdUcUXEHr8PtFYwymLpTB081Gx_sgFkTFkGFPczeI7Qg.5AS2TEnJZp9eQxVKO62deISnSrta-jlpqxJtt8mxORwg.JPEG/20261103_110225.jpg?type=w966",
+          "localPath": "/blog-imports/224470320950/15.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMDlfMzQg/MDAxNzk0MTg1Njc5NjIz.wz6aS4GP28zIFuJrw69GZGZCrL1nE2REBY4AARyZcL4g.ugCM42Cg5jTCRSHpOzyEEsYclDRdOZJ9pLEYO0_MM0og.JPEG/20261103_110251.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMDlfMzQg/MDAxNzk0MTg1Njc5NjIz.wz6aS4GP28zIFuJrw69GZGZCrL1nE2REBY4AARyZcL4g.ugCM42Cg5jTCRSHpOzyEEsYclDRdOZJ9pLEYO0_MM0og.JPEG/20261103_110251.jpg?type=w966",
+          "localPath": "/blog-imports/224470320950/18.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "60fb50fd-53e5-4f7f-8c79-120e63a6d03d",
+      "slug": "naver-224470320950",
+      "title": "싼타페 DM DPF 교환·클리닝 후 재점등과 EGR 밸브 정비",
+      "subtitle": "2015년식 싼타페 DM, 주행거리 192,700km 차량입니다. 처음에는 경고등과 DPF 효율저하 고장코드로 방문해 DPF 클리닝을 진행했습니다. 며칠 뒤 경고등이 다시 켜져 재방문했고, 이번에는 DPF와 센서류 교환, EGR 밸브 교체를 진행했습니다.",
+      "excerpt": "2015년식 싼타페 DM, 주행거리 192,700km 차량입니다. 처음에는 경고등과 DPF 효율저하 고장코드로 방문해 DPF 클리닝을 진행했습니다. 며칠 뒤 경고등이 다시 켜져 재방문했고, 이번에는 DPF와 센서류 교환, EGR 밸브 교체를 진행했습니다.",
+      "vehicle_brand": "현대",
+      "manufacturer": "현대",
+      "vehicle_model": "싼타페 DM",
+      "model_year": "2015",
+      "mileage": "192,700km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "8b322363-aca4-4eea-b4b4-581643ab0884",
+      "service_category": "DPF 클리닝",
+      "symptoms": "2015년식 싼타페 DM, 주행거리 192,700km 차량입니다. 처음에는 경고등과 DPF 효율저하 고장코드로 방문해 DPF 클리닝을 진행했습니다. 며칠 뒤 경고등이 다시 켜져 재방문했고, 이번에는 DPF와 센서류 교환, EGR 밸브 교체를 진행했습니다.",
+      "diagnosis": "이 차량은 먼저 클리닝을 진행한 이력과 재점등 상태를 바탕으로 DPF 교환을 결정했습니다. 차량에서 배기 연결부를 분리하고 DPF를 탈거했습니다. 효율저하 코드나 외부 그을음만으로 모든 차량의 필터 교환을 결정할 수는 없으며, 이전 작업과 현재 상태를 함께 확인해야 합니다.",
+      "cause": "",
+      "repair_process": "DPF를 교환하면서 산소센서, 배기온도센서, 차압센서도 함께 교환했습니다. 이번 기록에서는 실제 교환한 항목을 구분해 안내합니다. 차압센서는 필터 전후의 압력 차이를, 배기온도센서는 배기가스 온도를 확인하는 부품으로 DPF 본체와는 별도 부품입니다.",
+      "replaced_parts": "DPF, 산소센서, 배기온도센서, 차압센서, EGR 밸브",
+      "work_summary": "DPF 작업과 별도로 EGR 밸브도 교체했습니다. EGR 밸브는 배기가스 일부가 흡기로 돌아가는 양을 조절하는 부품입니다. 클리닝 이후에도 경고등이 반복된다면 이전 정비 내용과 확인된 고장코드를 함께 알려주세요. 경고등 재점등은 차량별 점검이 필요하므로 이전에 교환하거나 세척한 항목을 구분해 확인합니다.",
+      "detailed_content": "클리닝 후 다시 켜진 경고등\n2015년식 싼타페 DM, 주행거리 192,700km 차량입니다. 처음에는 경고등과 DPF 효율저하 고장코드로 방문해 DPF 클리닝을 진행했습니다. 며칠 뒤 경고등이 다시 켜져 재방문했고, 이번에는 DPF와 센서류 교환, EGR 밸브 교체를 진행했습니다.\n\n이번 작업은 세척이 아닌 DPF 교환\n이 차량은 먼저 클리닝을 진행한 이력과 재점등 상태를 바탕으로 DPF 교환을 결정했습니다. 차량에서 배기 연결부를 분리하고 DPF를 탈거했습니다. 효율저하 코드나 외부 그을음만으로 모든 차량의 필터 교환을 결정할 수는 없으며, 이전 작업과 현재 상태를 함께 확인해야 합니다.\n\nDPF와 관련 센서류 교환\nDPF를 교환하면서 산소센서, 배기온도센서, 차압센서도 함께 교환했습니다. 이번 기록에서는 실제 교환한 항목을 구분해 안내합니다. 차압센서는 필터 전후의 압력 차이를, 배기온도센서는 배기가스 온도를 확인하는 부품으로 DPF 본체와는 별도 부품입니다.\n\nEGR 밸브 교체와 상담 시 확인할 내용\nDPF 작업과 별도로 EGR 밸브도 교체했습니다. EGR 밸브는 배기가스 일부가 흡기로 돌아가는 양을 조절하는 부품입니다. 클리닝 이후에도 경고등이 반복된다면 이전 정비 내용과 확인된 고장코드를 함께 알려주세요. 경고등 재점등은 차량별 점검이 필요하므로 이전에 교환하거나 세척한 항목을 구분해 확인합니다.",
+      "content_html": "<h2>클리닝 후 다시 켜진 경고등</h2><p>2015년식 싼타페 DM, 주행거리 192,700km 차량입니다. 처음에는 경고등과 DPF 효율저하 고장코드로 방문해 DPF 클리닝을 진행했습니다. 며칠 뒤 경고등이 다시 켜져 재방문했고, 이번에는 DPF와 센서류 교환, EGR 밸브 교체를 진행했습니다.</p><figure><img src=\"/blog-imports/224470320950/02.jpg\" alt=\"싼타페 DM 계기판과 주행거리\" loading=\"lazy\" /><figcaption>싼타페 DM 계기판과 주행거리</figcaption></figure><h2>이번 작업은 세척이 아닌 DPF 교환</h2><p>이 차량은 먼저 클리닝을 진행한 이력과 재점등 상태를 바탕으로 DPF 교환을 결정했습니다. 차량에서 배기 연결부를 분리하고 DPF를 탈거했습니다. 효율저하 코드나 외부 그을음만으로 모든 차량의 필터 교환을 결정할 수는 없으며, 이전 작업과 현재 상태를 함께 확인해야 합니다.</p><figure><img src=\"/blog-imports/224470320950/06.jpg\" alt=\"차량에서 분리한 싼타페 DM DPF\" loading=\"lazy\" /><figcaption>차량에서 분리한 싼타페 DM DPF</figcaption></figure><h2>DPF와 관련 센서류 교환</h2><p>DPF를 교환하면서 산소센서, 배기온도센서, 차압센서도 함께 교환했습니다. 이번 기록에서는 실제 교환한 항목을 구분해 안내합니다. 차압센서는 필터 전후의 압력 차이를, 배기온도센서는 배기가스 온도를 확인하는 부품으로 DPF 본체와는 별도 부품입니다.</p><figure><img src=\"/blog-imports/224470320950/11.jpg\" alt=\"교환 작업 중 확인한 DPF 본체\" loading=\"lazy\" /><figcaption>교환 작업 중 확인한 DPF 본체</figcaption></figure><figure><img src=\"/blog-imports/224470320950/12.jpg\" alt=\"DPF 작업에 함께 포함된 센서류\" loading=\"lazy\" /><figcaption>DPF 작업에 함께 포함된 센서류</figcaption></figure><h2>EGR 밸브 교체와 상담 시 확인할 내용</h2><p>DPF 작업과 별도로 EGR 밸브도 교체했습니다. EGR 밸브는 배기가스 일부가 흡기로 돌아가는 양을 조절하는 부품입니다. 클리닝 이후에도 경고등이 반복된다면 이전 정비 내용과 확인된 고장코드를 함께 알려주세요. 경고등 재점등은 차량별 점검이 필요하므로 이전에 교환하거나 세척한 항목을 구분해 확인합니다.</p><figure><img src=\"/blog-imports/224470320950/15.jpg\" alt=\"분리한 EGR 밸브의 통로\" loading=\"lazy\" /><figcaption>분리한 EGR 밸브의 통로</figcaption></figure><figure><img src=\"/blog-imports/224470320950/18.jpg\" alt=\"EGR 밸브 교환 작업 사진\" loading=\"lazy\" /><figcaption>EGR 밸브 교환 작업 사진</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224470320950\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224470320950/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "현대",
+        "싼타페 DM"
+      ],
+      "symptom_tags": [
+        "DPF 효율저하",
+        "경고등 재점등",
+        "DPF 교환"
+      ],
+      "general_tags": [
+        "DPF 클리닝",
+        "블로그 정비 기록",
+        "DPF 교환"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224470320950",
+      "created_at": "2026-11-09T14:42:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "싼타페 DM DPF 교환·클리닝 후 재점등과 EGR 밸브 정비",
+      "seo_description": "싼타페 DM DPF 교환·클리닝 후 재점등과 EGR 밸브 정비. 2015년식 싼타페 DM, 주행거리 192,700km 차량입니다. 처음에는 경고등과 DPF 효율저하 고장코드로 방문해 DPF 클리닝을 진행했습니다. 며칠 뒤 경고등이 다시 켜져 재방문했고,",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224473011893",
+      "url": "https://blog.naver.com/koreaautolife/224473011893",
+      "title": "부산 BMW X6 DPF클리닝, 흡기클리닝/ 엔진오일 교환",
+      "publishedAt": "2026-11-11T15:04:00+09:00",
+      "editorNote": "관리 목적 방문. 실제 고장·출력저하 증상 지어내지 않음. 인젝터 작업 없음. 원문 기대효과를 측정 결과로 바꾸지 않음.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfMjk5/MDAxNzk0MzYyMTEzODM2.oJnhq64r6rwMdMX1Vz2RduUOD49DhoeOxtrCnmYfaaYg.9407zeiPoy4TaMAevLy5kc7ZQj6ReiOhx_haVyc-FsUg.JPEG/SE-28a5d537-0604-4e7c-a3a4-b2fa2db8f064.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfMjk5/MDAxNzk0MzYyMTEzODM2.oJnhq64r6rwMdMX1Vz2RduUOD49DhoeOxtrCnmYfaaYg.9407zeiPoy4TaMAevLy5kc7ZQj6ReiOhx_haVyc-FsUg.JPEG/SE-28a5d537-0604-4e7c-a3a4-b2fa2db8f064.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfMTg5/MDAxNzk0MzYxOTA2MTAx.JYJs7QvZXHG_E1Op9taro8sfkSGaKPA8rruzTqrC6YAg.gmh5BwwpWwcT8wTq96YlKno6iUzGFMQaJa0E1iXGPW4g.JPEG/1793698952691.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfMTg5/MDAxNzk0MzYxOTA2MTAx.JYJs7QvZXHG_E1Op9taro8sfkSGaKPA8rruzTqrC6YAg.gmh5BwwpWwcT8wTq96YlKno6iUzGFMQaJa0E1iXGPW4g.JPEG/1793698952691.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfMjQx/MDAxNzk0MzYxOTA2ODQ3.BZpY9EOhvxS6y2Nh6xaLghuZfGvfrOwGE2ii7aVrYGog.OICs2NU-G_kLOJT3Z21m_PcqREj8RtWAZl3E1X3khGEg.JPEG/1793698952733.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfMjQx/MDAxNzk0MzYxOTA2ODQ3.BZpY9EOhvxS6y2Nh6xaLghuZfGvfrOwGE2ii7aVrYGog.OICs2NU-G_kLOJT3Z21m_PcqREj8RtWAZl3E1X3khGEg.JPEG/1793698952733.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfNjQg/MDAxNzk0MzYxOTA3MTE4.RipBSs_VatfTq_dNgm-sVFB_QWTUlEb3cPJDDR2iJ4Yg.du7FItN-QWOl4HU8UU6GiuVAzXkWV0dktqktlsy7I6Ig.JPEG/1793698952814.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfNjQg/MDAxNzk0MzYxOTA3MTE4.RipBSs_VatfTq_dNgm-sVFB_QWTUlEb3cPJDDR2iJ4Yg.du7FItN-QWOl4HU8UU6GiuVAzXkWV0dktqktlsy7I6Ig.JPEG/1793698952814.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfNzgg/MDAxNzk0MzYxOTA5Mzc5.D8qIlqg8OZmHdsC80eQ5CDyYSqoXPqcwXEN7BAs5P8Ig.y7s8y7I2rErAyml7j8m2QZcqyj80nifmBak45rXhMHgg.JPEG/1793698953475.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfNzgg/MDAxNzk0MzYxOTA5Mzc5.D8qIlqg8OZmHdsC80eQ5CDyYSqoXPqcwXEN7BAs5P8Ig.y7s8y7I2rErAyml7j8m2QZcqyj80nifmBak45rXhMHgg.JPEG/1793698953475.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfMzcg/MDAxNzk0MzYxOTA3MDI1.YMH46_01okIzxOQBXfE5LRbYX--Hl9cSsRMDwxwywfQg.B15zBt7FPB25RBRjo1pVFxArHz82Wjprw_lYmtP9ykkg.JPEG/1793698952909.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfMzcg/MDAxNzk0MzYxOTA3MDI1.YMH46_01okIzxOQBXfE5LRbYX--Hl9cSsRMDwxwywfQg.B15zBt7FPB25RBRjo1pVFxArHz82Wjprw_lYmtP9ykkg.JPEG/1793698952909.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfMjcz/MDAxNzk0MzYxOTA4MTQ0.f-aoR_5K3AdbGaeeARPYmZEkvx__F7Ti2UxsdhCYC6Mg.m5Gv-_80zNHiPR-zvtN-_kPEyM5YkrID1yKTRNAMo2Ag.JPEG/1793698953153.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfMjcz/MDAxNzk0MzYxOTA4MTQ0.f-aoR_5K3AdbGaeeARPYmZEkvx__F7Ti2UxsdhCYC6Mg.m5Gv-_80zNHiPR-zvtN-_kPEyM5YkrID1yKTRNAMo2Ag.JPEG/1793698953153.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/12.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfODUg/MDAxNzk0MzYxOTA4MjA5.gwELK7UiuZUCr2Qiy9vZ5EoJoeF1AVmVdoLRd96UBpsg.0lZ-bp04B66-5hStBXNl6JJdes_-_QVpR8JMEfZ0skog.JPEG/1793698953196.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfODUg/MDAxNzk0MzYxOTA4MjA5.gwELK7UiuZUCr2Qiy9vZ5EoJoeF1AVmVdoLRd96UBpsg.0lZ-bp04B66-5hStBXNl6JJdes_-_QVpR8JMEfZ0skog.JPEG/1793698953196.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/13.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMTFfNjYg/MDAxNzk0MzYxOTA5MzEz.jYYwmWKLQHVd-AL7hE8dBcoZdSDzdN1OgxReQypufzIg.6sXpRAn6DG6KUSLGPfAjAHgvtXHlsLDEcCiQohhtylwg.JPEG/1793698953535.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMTFfNjYg/MDAxNzk0MzYxOTA5MzEz.jYYwmWKLQHVd-AL7hE8dBcoZdSDzdN1OgxReQypufzIg.6sXpRAn6DG6KUSLGPfAjAHgvtXHlsLDEcCiQohhtylwg.JPEG/1793698953535.jpg?type=w966",
+          "localPath": "/blog-imports/224473011893/18.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "106b8c24-dfbe-4047-b1a5-62c3f7b77a05",
+      "slug": "naver-224473011893",
+      "title": "BMW X6 디젤클리닝·흡기와 DPF 탈거 세척, 엔진오일 교환",
+      "subtitle": "245,953km를 주행한 BMW X6 디젤 차량이 관리 목적으로 방문했습니다. 이번 작업은 흡기와 DPF를 탈거해 세척하고 엔진오일을 교환하는 내용입니다. 특정 경고등이나 출력저하가 발생한 것으로 기록돼 있지는 않아, 실제 작업 범위를 중심으로 소개합니다.",
+      "excerpt": "245,953km를 주행한 BMW X6 디젤 차량이 관리 목적으로 방문했습니다. 이번 작업은 흡기와 DPF를 탈거해 세척하고 엔진오일을 교환하는 내용입니다. 특정 경고등이나 출력저하가 발생한 것으로 기록돼 있지는 않아, 실제 작업 범위를 중심으로 소개합니다.",
+      "vehicle_brand": "BMW",
+      "manufacturer": "BMW",
+      "vehicle_model": "X6",
+      "model_year": "",
+      "mileage": "245,953km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "8b322363-aca4-4eea-b4b4-581643ab0884",
+      "service_category": "DPF 클리닝",
+      "symptoms": "245,953km를 주행한 BMW X6 디젤 차량이 관리 목적으로 방문했습니다. 이번 작업은 흡기와 DPF를 탈거해 세척하고 엔진오일을 교환하는 내용입니다. 특정 경고등이나 출력저하가 발생한 것으로 기록돼 있지는 않아, 실제 작업 범위를 중심으로 소개합니다.",
+      "diagnosis": "차량 하부에서 DPF를 분리해 전용 장비에 연결했습니다. 필터 내부를 불리는 과정을 거친 뒤 고압 세척으로 내부에 쌓인 잔여물을 제거하는 작업을 진행했습니다. 재장착할 때는 배기 연결부의 가스켓과 클램프를 신품으로 교환했습니다.",
+      "cause": "",
+      "repair_process": "흡기 매니폴드와 관련 부품을 탈거해 통로 안쪽에 쌓인 카본을 확인했습니다. 전용 세척 장비로 흡기 내부와 관련 부품을 세척했습니다. 세척한 흡기 통로와 내부 플랩의 모습도 작업 사진으로 남겼습니다.",
+      "replaced_parts": "DPF 가스켓, 클램프, 엔진오일",
+      "work_summary": "흡기·DPF 클리닝과 함께 엔진오일을 교환했습니다. 이번 사례에는 인젝터 클리닝이나 교환은 포함되지 않습니다. BMW 디젤 차량 상담 시 현재 주행거리와 마지막 클리닝 시기, 경고등 여부를 함께 알려주시면 필요한 점검 범위를 안내하는 데 도움이 됩니다.",
+      "detailed_content": "24만 km를 주행한 X6의 관리 목적 방문\n245,953km를 주행한 BMW X6 디젤 차량이 관리 목적으로 방문했습니다. 이번 작업은 흡기와 DPF를 탈거해 세척하고 엔진오일을 교환하는 내용입니다. 특정 경고등이나 출력저하가 발생한 것으로 기록돼 있지는 않아, 실제 작업 범위를 중심으로 소개합니다.\n\nDPF 탈거와 전용 장비 세척\n차량 하부에서 DPF를 분리해 전용 장비에 연결했습니다. 필터 내부를 불리는 과정을 거친 뒤 고압 세척으로 내부에 쌓인 잔여물을 제거하는 작업을 진행했습니다. 재장착할 때는 배기 연결부의 가스켓과 클램프를 신품으로 교환했습니다.\n\n흡기 매니폴드와 관련 부품 세척\n흡기 매니폴드와 관련 부품을 탈거해 통로 안쪽에 쌓인 카본을 확인했습니다. 전용 세척 장비로 흡기 내부와 관련 부품을 세척했습니다. 세척한 흡기 통로와 내부 플랩의 모습도 작업 사진으로 남겼습니다.\n\n엔진오일 교환과 관리 이력 확인\n흡기·DPF 클리닝과 함께 엔진오일을 교환했습니다. 이번 사례에는 인젝터 클리닝이나 교환은 포함되지 않습니다. BMW 디젤 차량 상담 시 현재 주행거리와 마지막 클리닝 시기, 경고등 여부를 함께 알려주시면 필요한 점검 범위를 안내하는 데 도움이 됩니다.",
+      "content_html": "<h2>24만 km를 주행한 X6의 관리 목적 방문</h2><p>245,953km를 주행한 BMW X6 디젤 차량이 관리 목적으로 방문했습니다. 이번 작업은 흡기와 DPF를 탈거해 세척하고 엔진오일을 교환하는 내용입니다. 특정 경고등이나 출력저하가 발생한 것으로 기록돼 있지는 않아, 실제 작업 범위를 중심으로 소개합니다.</p><figure><img src=\"/blog-imports/224473011893/02.jpg\" alt=\"BMW X6 입고 당시 계기판\" loading=\"lazy\" /><figcaption>BMW X6 입고 당시 계기판</figcaption></figure><h2>DPF 탈거와 전용 장비 세척</h2><p>차량 하부에서 DPF를 분리해 전용 장비에 연결했습니다. 필터 내부를 불리는 과정을 거친 뒤 고압 세척으로 내부에 쌓인 잔여물을 제거하는 작업을 진행했습니다. 재장착할 때는 배기 연결부의 가스켓과 클램프를 신품으로 교환했습니다.</p><figure><img src=\"/blog-imports/224473011893/04.jpg\" alt=\"차량에서 내려놓은 X6 DPF\" loading=\"lazy\" /><figcaption>차량에서 내려놓은 X6 DPF</figcaption></figure><figure><img src=\"/blog-imports/224473011893/05.jpg\" alt=\"전용 장비에 연결한 DPF\" loading=\"lazy\" /><figcaption>전용 장비에 연결한 DPF</figcaption></figure><figure><img src=\"/blog-imports/224473011893/07.jpg\" alt=\"재장착에 사용한 가스켓과 클램프\" loading=\"lazy\" /><figcaption>재장착에 사용한 가스켓과 클램프</figcaption></figure><h2>흡기 매니폴드와 관련 부품 세척</h2><p>흡기 매니폴드와 관련 부품을 탈거해 통로 안쪽에 쌓인 카본을 확인했습니다. 전용 세척 장비로 흡기 내부와 관련 부품을 세척했습니다. 세척한 흡기 통로와 내부 플랩의 모습도 작업 사진으로 남겼습니다.</p><figure><img src=\"/blog-imports/224473011893/08.jpg\" alt=\"흡기 부품을 분리한 엔진 상부\" loading=\"lazy\" /><figcaption>흡기 부품을 분리한 엔진 상부</figcaption></figure><figure><img src=\"/blog-imports/224473011893/12.jpg\" alt=\"탈거한 흡기 부품의 세척 작업\" loading=\"lazy\" /><figcaption>탈거한 흡기 부품의 세척 작업</figcaption></figure><figure><img src=\"/blog-imports/224473011893/13.jpg\" alt=\"세척한 흡기 통로와 플랩\" loading=\"lazy\" /><figcaption>세척한 흡기 통로와 플랩</figcaption></figure><h2>엔진오일 교환과 관리 이력 확인</h2><p>흡기·DPF 클리닝과 함께 엔진오일을 교환했습니다. 이번 사례에는 인젝터 클리닝이나 교환은 포함되지 않습니다. BMW 디젤 차량 상담 시 현재 주행거리와 마지막 클리닝 시기, 경고등 여부를 함께 알려주시면 필요한 점검 범위를 안내하는 데 도움이 됩니다.</p><figure><img src=\"/blog-imports/224473011893/18.jpg\" alt=\"이번 차량 엔진오일 교환에 사용한 오일\" loading=\"lazy\" /><figcaption>이번 차량 엔진오일 교환에 사용한 오일</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224473011893\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224473011893/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "BMW",
+        "X6"
+      ],
+      "symptom_tags": [
+        "흡기 카본",
+        "DPF 클리닝",
+        "예방정비"
+      ],
+      "general_tags": [
+        "DPF 클리닝",
+        "블로그 정비 기록",
+        "흡기 클리닝"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224473011893",
+      "created_at": "2026-11-11T15:04:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "BMW X6 디젤클리닝·흡기와 DPF 탈거 세척, 엔진오일 교환",
+      "seo_description": "BMW X6 디젤클리닝·흡기와 DPF 탈거 세척, 엔진오일 교환. 245,953km를 주행한 BMW X6 디젤 차량이 관리 목적으로 방문했습니다. 이번 작업은 흡기와 DPF를 탈거해 세척하고 엔진오일을 교환하는 내용입니다. 특정 경고등이나 출력저하가 발생",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224221460392",
+      "url": "https://blog.naver.com/koreaautolife/224221460392",
+      "title": "BMW520D 전진, 후진 안됨으로 ZF8단 오토미션수리를 하였음",
+      "publishedAt": "2026-03-18T22:05:00+09:00",
+      "editorNote": "원문 미확인 주행거리·연식 미기재. 오일순환 문제는 원문 정비자의 판단으로 표현. 부품 수급2주는 해당 당시 사례이며 일반 소요기간 약속 아님.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfMjMy/MDAxNzczODM3MTk2MDU4.Or2FqrX-0jQnAT2aycp2pXnCHnXZOoX4_wMZ_-TGL5wg.kqvgYFtDM1zYGQJ76VQb_zy468FWT57tTs_uQa6eCRog.JPEG/SE-76784488-b773-4af4-916d-fafcc3bb34e0.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfMjMy/MDAxNzczODM3MTk2MDU4.Or2FqrX-0jQnAT2aycp2pXnCHnXZOoX4_wMZ_-TGL5wg.kqvgYFtDM1zYGQJ76VQb_zy468FWT57tTs_uQa6eCRog.JPEG/SE-76784488-b773-4af4-916d-fafcc3bb34e0.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfMjQz/MDAxNzczODM3MDAxMDA1.wrRGDLwLR3BqUkgfr7KixjgmkeUYOcQPkPjQk3LqBQ0g.oK07Z8jaX8N2ksIV0pKDhcXG_Zf8gHL0OSQojhwNp2kg.JPEG/1525912043690.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfMjQz/MDAxNzczODM3MDAxMDA1.wrRGDLwLR3BqUkgfr7KixjgmkeUYOcQPkPjQk3LqBQ0g.oK07Z8jaX8N2ksIV0pKDhcXG_Zf8gHL0OSQojhwNp2kg.JPEG/1525912043690.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfMjgw/MDAxNzczODM3MDAwNzk2.nHerWqNAVjWzOLil3UzC5YqahQYYEnQi_0vkFi2CS98g.37px4QbPvYew1-RYENFjibY9z9Ep9i4qMmt4BuwfMd0g.JPEG/1525912040140.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfMjgw/MDAxNzczODM3MDAwNzk2.nHerWqNAVjWzOLil3UzC5YqahQYYEnQi_0vkFi2CS98g.37px4QbPvYew1-RYENFjibY9z9Ep9i4qMmt4BuwfMd0g.JPEG/1525912040140.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfNyAg/MDAxNzczODM2OTk4NDI3.HgXp0DSlYPPgAEHimdaELzmMeklVLIIXDwDvWXG-R6kg.HKdhtThmZ3uf1PvoVEjJ_wkUgTkX86cS9FOlfnVJUKkg.JPEG/20240123_121607.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfNyAg/MDAxNzczODM2OTk4NDI3.HgXp0DSlYPPgAEHimdaELzmMeklVLIIXDwDvWXG-R6kg.HKdhtThmZ3uf1PvoVEjJ_wkUgTkX86cS9FOlfnVJUKkg.JPEG/20240123_121607.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfMTEx/MDAxNzczODM4NTE0MTQy.8w7FlVpq6cgGg2dwK7ieT8yq1NYiM7KN9KYYgSMAP8kg.En7YmwaTvBk7NfX4wXi7HhT7TNDHGxOetaHqnIo5ETAg.JPEG/SE-018c21be-3474-4b1b-bf59-d69986c386e7.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfMTEx/MDAxNzczODM4NTE0MTQy.8w7FlVpq6cgGg2dwK7ieT8yq1NYiM7KN9KYYgSMAP8kg.En7YmwaTvBk7NfX4wXi7HhT7TNDHGxOetaHqnIo5ETAg.JPEG/SE-018c21be-3474-4b1b-bf59-d69986c386e7.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfODEg/MDAxNzczODM2OTk5NzY3.oong59Q2NBgGpGlwPdnI3YAkmvurNw_y70XSRoQqEJIg.RewT5lnNzVJrYJfXzWmv4I4oPqQsgjNDb_n0xyoi9bYg.JPEG/20240202_113002.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfODEg/MDAxNzczODM2OTk5NzY3.oong59Q2NBgGpGlwPdnI3YAkmvurNw_y70XSRoQqEJIg.RewT5lnNzVJrYJfXzWmv4I4oPqQsgjNDb_n0xyoi9bYg.JPEG/20240202_113002.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfMjk1/MDAxNzczODM3MDAwMTIx.s3Gi7xemvNH3MeFp1zJ_h_wa4mRfzWZyquwWN2iXnQYg.n3TYPuJijJF4BNzof186z_RvbNIl0PIzR9aEXi4wJxwg.JPEG/20240205_103215.jpg",
+          "width": 4000,
+          "height": 3000,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfMjk1/MDAxNzczODM3MDAwMTIx.s3Gi7xemvNH3MeFp1zJ_h_wa4mRfzWZyquwWN2iXnQYg.n3TYPuJijJF4BNzof186z_RvbNIl0PIzR9aEXi4wJxwg.JPEG/20240205_103215.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/10.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAzMThfOTMg/MDAxNzczODM3MDAwNTc2.ttDNCCtrreWomEhtR5d4QPWLLKaRtbxaOqTIIr7pT2sg.PhLe3wpWXaiFrRKyos2kkfykpS_ejffdBKXpBP86koQg.JPEG/1525912033216.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAzMThfOTMg/MDAxNzczODM3MDAwNTc2.ttDNCCtrreWomEhtR5d4QPWLLKaRtbxaOqTIIr7pT2sg.PhLe3wpWXaiFrRKyos2kkfykpS_ejffdBKXpBP86koQg.JPEG/1525912033216.jpg?type=w966",
+          "localPath": "/blog-imports/224221460392/11.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "474fdb7b-9001-4e0c-b3b9-9af38012bb99",
+      "slug": "naver-224221460392",
+      "title": "BMW 520d ZF 8단 미션수리·전진 후진 불능과 내부 기어 파손",
+      "subtitle": "BMW 520d가 전진과 후진이 되지 않아 견인으로 입고됐습니다. 사람 힘으로 밀기에도 어려운 상태였으며, 차량을 리프트에 올린 뒤 하부를 점검했습니다. BMW 전용 진단기에서는 변속기 기어 계통의 기어비 감시 관련 고장코드가 확인됐습니다.",
+      "excerpt": "BMW 520d가 전진과 후진이 되지 않아 견인으로 입고됐습니다. 사람 힘으로 밀기에도 어려운 상태였으며, 차량을 리프트에 올린 뒤 하부를 점검했습니다. BMW 전용 진단기에서는 변속기 기어 계통의 기어비 감시 관련 고장코드가 확인됐습니다.",
+      "vehicle_brand": "BMW",
+      "manufacturer": "BMW",
+      "vehicle_model": "520d",
+      "model_year": "",
+      "mileage": "",
+      "fuel_type": "디젤",
+      "transmission_type": "ZF 8단 자동변속기",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "BMW 520d가 전진과 후진이 되지 않아 견인으로 입고됐습니다. 사람 힘으로 밀기에도 어려운 상태였으며, 차량을 리프트에 올린 뒤 하부를 점검했습니다. BMW 전용 진단기에서는 변속기 기어 계통의 기어비 감시 관련 고장코드가 확인됐습니다.",
+      "diagnosis": "변속기를 탈착해 작업대에서 분해한 결과 유성캐리어와 링기어, 썬기어의 심한 파손을 확인했습니다. 원문 정비자는 내부 상태를 보고 오일 순환 문제도 있었던 것으로 판단했습니다. 이 원인 판단은 해당 차량의 분해 점검 기록이며, 전후진 불능 증상 전체에 적용되는 결론은 아닙니다.",
+      "cause": "",
+      "repair_process": "파손 부품을 선별해 주문하고 링기어와 캐리어 등 내부 부품, 클러치 디스크를 교환했습니다. 밸브바디·메카트로닉스를 분해해 이물질을 제거하고, 쇳가루가 쌓인 오일팬도 신품으로 교환했습니다. 당시 일부 부품 수급에는 약 2주가 걸렸으며, 실제 일정은 부품 재고와 손상 범위에 따라 달라집니다.",
+      "replaced_parts": "유성캐리어, 링기어 등 내부 부품, 클러치 디스크, 오일팬, ZF 전용오일",
+      "work_summary": "수리한 변속기를 재장착하고 ZF 전용오일을 주입했습니다. BMW 전용 진단기로 고장코드 삭제와 세팅을 마친 뒤 시운전했고, 원문에는 이전 고장 증상이 나타나지 않아 마무리 점검 후 출고한 것으로 기록돼 있습니다. 차량이 움직이지 않는다면 견인 입고 여부부터 상담해 주세요.",
+      "detailed_content": "차량이 움직이지 않아 견인 입고\nBMW 520d가 전진과 후진이 되지 않아 견인으로 입고됐습니다. 사람 힘으로 밀기에도 어려운 상태였으며, 차량을 리프트에 올린 뒤 하부를 점검했습니다. BMW 전용 진단기에서는 변속기 기어 계통의 기어비 감시 관련 고장코드가 확인됐습니다.\n\nZF 8단 내부에서 확인한 기어 파손\n변속기를 탈착해 작업대에서 분해한 결과 유성캐리어와 링기어, 썬기어의 심한 파손을 확인했습니다. 원문 정비자는 내부 상태를 보고 오일 순환 문제도 있었던 것으로 판단했습니다. 이 원인 판단은 해당 차량의 분해 점검 기록이며, 전후진 불능 증상 전체에 적용되는 결론은 아닙니다.\n\n내부 부품 교환과 메카트로닉스 세척\n파손 부품을 선별해 주문하고 링기어와 캐리어 등 내부 부품, 클러치 디스크를 교환했습니다. 밸브바디·메카트로닉스를 분해해 이물질을 제거하고, 쇳가루가 쌓인 오일팬도 신품으로 교환했습니다. 당시 일부 부품 수급에는 약 2주가 걸렸으며, 실제 일정은 부품 재고와 손상 범위에 따라 달라집니다.\n\n전용오일 주입과 시운전 후 출고\n수리한 변속기를 재장착하고 ZF 전용오일을 주입했습니다. BMW 전용 진단기로 고장코드 삭제와 세팅을 마친 뒤 시운전했고, 원문에는 이전 고장 증상이 나타나지 않아 마무리 점검 후 출고한 것으로 기록돼 있습니다. 차량이 움직이지 않는다면 견인 입고 여부부터 상담해 주세요.",
+      "content_html": "<h2>차량이 움직이지 않아 견인 입고</h2><p>BMW 520d가 전진과 후진이 되지 않아 견인으로 입고됐습니다. 사람 힘으로 밀기에도 어려운 상태였으며, 차량을 리프트에 올린 뒤 하부를 점검했습니다. BMW 전용 진단기에서는 변속기 기어 계통의 기어비 감시 관련 고장코드가 확인됐습니다.</p><figure><img src=\"/blog-imports/224221460392/02.jpg\" alt=\"변속기 관련 고장코드를 확인한 진단기 화면\" loading=\"lazy\" /><figcaption>변속기 관련 고장코드를 확인한 진단기 화면</figcaption></figure><h2>ZF 8단 내부에서 확인한 기어 파손</h2><p>변속기를 탈착해 작업대에서 분해한 결과 유성캐리어와 링기어, 썬기어의 심한 파손을 확인했습니다. 원문 정비자는 내부 상태를 보고 오일 순환 문제도 있었던 것으로 판단했습니다. 이 원인 판단은 해당 차량의 분해 점검 기록이며, 전후진 불능 증상 전체에 적용되는 결론은 아닙니다.</p><figure><img src=\"/blog-imports/224221460392/03.jpg\" alt=\"변속기 탈착 후 차량 하부\" loading=\"lazy\" /><figcaption>변속기 탈착 후 차량 하부</figcaption></figure><figure><img src=\"/blog-imports/224221460392/04.jpg\" alt=\"분해 과정에서 확인한 파손 부품\" loading=\"lazy\" /><figcaption>분해 과정에서 확인한 파손 부품</figcaption></figure><figure><img src=\"/blog-imports/224221460392/05.jpg\" alt=\"내부 기어의 손상 상태\" loading=\"lazy\" /><figcaption>내부 기어의 손상 상태</figcaption></figure><h2>내부 부품 교환과 메카트로닉스 세척</h2><p>파손 부품을 선별해 주문하고 링기어와 캐리어 등 내부 부품, 클러치 디스크를 교환했습니다. 밸브바디·메카트로닉스를 분해해 이물질을 제거하고, 쇳가루가 쌓인 오일팬도 신품으로 교환했습니다. 당시 일부 부품 수급에는 약 2주가 걸렸으며, 실제 일정은 부품 재고와 손상 범위에 따라 달라집니다.</p><figure><img src=\"/blog-imports/224221460392/09.jpg\" alt=\"내부 기어 부품을 조립하는 과정\" loading=\"lazy\" /><figcaption>내부 기어 부품을 조립하는 과정</figcaption></figure><figure><img src=\"/blog-imports/224221460392/10.jpg\" alt=\"클러치 디스크와 내부 부품 조립\" loading=\"lazy\" /><figcaption>클러치 디스크와 내부 부품 조립</figcaption></figure><h2>전용오일 주입과 시운전 후 출고</h2><p>수리한 변속기를 재장착하고 ZF 전용오일을 주입했습니다. BMW 전용 진단기로 고장코드 삭제와 세팅을 마친 뒤 시운전했고, 원문에는 이전 고장 증상이 나타나지 않아 마무리 점검 후 출고한 것으로 기록돼 있습니다. 차량이 움직이지 않는다면 견인 입고 여부부터 상담해 주세요.</p><figure><img src=\"/blog-imports/224221460392/11.jpg\" alt=\"수리와 조립을 마친 ZF 8단 변속기\" loading=\"lazy\" /><figcaption>수리와 조립을 마친 ZF 8단 변속기</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224221460392\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224221460392/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "BMW",
+        "520d"
+      ],
+      "symptom_tags": [
+        "전진 불능",
+        "후진 불능",
+        "기어비 감시",
+        "기어 파손"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224221460392",
+      "created_at": "2026-03-18T22:05:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "BMW 520d ZF 8단 미션수리·전진 후진 불능과 내부 기어 파손",
+      "seo_description": "BMW 520d ZF 8단 미션수리·전진 후진 불능과 내부 기어 파손. BMW 520d가 전진과 후진이 되지 않아 견인으로 입고됐습니다. 사람 힘으로 밀기에도 어려운 상태였으며, 차량을 리프트에 올린 뒤 하부를 점검했습니다. BMW 전용 진단기에서는 변속기 기",
+      "noindex": false,
+      "view_count": 0
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224156058557",
+      "url": "https://blog.naver.com/koreaautolife/224156058557",
+      "title": "쉐보레 크루즈 변속기 고장으로 오토미션수리 작업 후기",
+      "publishedAt": "2026-01-22T17:10:00+09:00",
+      "editorNote": "계기판124486 확인. 솔레노이드는 다른 제품으로 교환했다고만 기록되어 신품 단정 금지. 후크랭크 리테이너는 일반 안내일 뿐 이번 교환 기록 없음. 원문 고장빈도 일반화 생략.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjUx/MDAxNzY4OTU2MzY5NTcx.5FZqceW96F_IX_A_-cRbbGJeMF-jPrOVUdenGza10zcg.s_xqOOc2vdb38OkfP9q_xMue1CISGJ6RVxPMaHFTw8Mg.JPEG/SE-0aab33db-548d-4631-8d07-0794790904cd.jpg",
+          "width": 960,
+          "height": 467,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjUx/MDAxNzY4OTU2MzY5NTcx.5FZqceW96F_IX_A_-cRbbGJeMF-jPrOVUdenGza10zcg.s_xqOOc2vdb38OkfP9q_xMue1CISGJ6RVxPMaHFTw8Mg.JPEG/SE-0aab33db-548d-4631-8d07-0794790904cd.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjYz/MDAxNzY4OTU2MjAwNTkx.yzkSuNQW1LojO134psZBmLmSKHivKcNP09ZY2uFcQrMg.uFma3sCctkijg7H8Z_nlI_BvFiq8miput3yAId1SyoIg.JPEG/1530949843700.jpg",
+          "width": 960,
+          "height": 467,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjYz/MDAxNzY4OTU2MjAwNTkx.yzkSuNQW1LojO134psZBmLmSKHivKcNP09ZY2uFcQrMg.uFma3sCctkijg7H8Z_nlI_BvFiq8miput3yAId1SyoIg.JPEG/1530949843700.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfODIg/MDAxNzY4OTU2MjAwMDYz.SIKr5j01XiYWv2skMt60O8u9HJ7WaG2oFRVZtj7qzccg.roGcsiSdzcbTwEIPWJOfZxKgeNP56pLlX6Z0IjftKo8g.JPEG/1530949841274.jpg",
+          "width": 960,
+          "height": 467,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfODIg/MDAxNzY4OTU2MjAwMDYz.SIKr5j01XiYWv2skMt60O8u9HJ7WaG2oFRVZtj7qzccg.roGcsiSdzcbTwEIPWJOfZxKgeNP56pLlX6Z0IjftKo8g.JPEG/1530949841274.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfMTMg/MDAxNzY4OTU2MjAwNzgz.O6Qwt3qXYgW0_V8Qx-lOdDnt3KQ3chaYR-Fx8DMY4LUg.grNeJmSqpZyqJuMEP6bASq7lRn37obJLe1M_mn_QISIg.JPEG/1530949836499.jpg",
+          "width": 960,
+          "height": 467,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfMTMg/MDAxNzY4OTU2MjAwNzgz.O6Qwt3qXYgW0_V8Qx-lOdDnt3KQ3chaYR-Fx8DMY4LUg.grNeJmSqpZyqJuMEP6bASq7lRn37obJLe1M_mn_QISIg.JPEG/1530949836499.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfNTEg/MDAxNzY4OTU2MjAwNjI2.8Jm4Ym9cEHXWCCayyGZYe02-cNSWsp6ivkNqwOqhzRMg.B6chXQrfT6ytgga-N6Pk8Riq4DcOpUfoAIfUwHHufWcg.JPEG/1530949835297.jpg",
+          "width": 960,
+          "height": 467,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfNTEg/MDAxNzY4OTU2MjAwNjI2.8Jm4Ym9cEHXWCCayyGZYe02-cNSWsp6ivkNqwOqhzRMg.B6chXQrfT6ytgga-N6Pk8Riq4DcOpUfoAIfUwHHufWcg.JPEG/1530949835297.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjAw/MDAxNzY4OTU2MjAyMTI3.1_T9CE52KYUSGlLAxAp0yXMIz-SFBtHKVsumEpO0vqMg.S11GauTkOVrXFoeN_1XIlCbVnzXs38GHr8UFy45pvdYg.JPEG/20180707_120219.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjAw/MDAxNzY4OTU2MjAyMTI3.1_T9CE52KYUSGlLAxAp0yXMIz-SFBtHKVsumEpO0vqMg.S11GauTkOVrXFoeN_1XIlCbVnzXs38GHr8UFy45pvdYg.JPEG/20180707_120219.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjgz/MDAxNzY4OTU2MjAyMTcw.ryId70qStS4NOlNbKDcv6NIUOL9m62eRQE6Xuh_nIJQg.LTazm6aHS4w-GPPG_HU1JWq3LkB8aX7XKWtFzl3eQkcg.JPEG/20180709_102405.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjgz/MDAxNzY4OTU2MjAyMTcw.ryId70qStS4NOlNbKDcv6NIUOL9m62eRQE6Xuh_nIJQg.LTazm6aHS4w-GPPG_HU1JWq3LkB8aX7XKWtFzl3eQkcg.JPEG/20180709_102405.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfOSAg/MDAxNzY4OTU2MjAwMDYw.dN67tYMKDvlK2kXJNOfDTBevwSGAZb_W1M-QgWo_DQkg.M4xxln6ZbHTK-1fCVNvH3hbxWyh_794oLuYA37UIFBgg.JPEG/1530949832832.jpg",
+          "width": 960,
+          "height": 467,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfOSAg/MDAxNzY4OTU2MjAwMDYw.dN67tYMKDvlK2kXJNOfDTBevwSGAZb_W1M-QgWo_DQkg.M4xxln6ZbHTK-1fCVNvH3hbxWyh_794oLuYA37UIFBgg.JPEG/1530949832832.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjM0/MDAxNzY4OTU2MjAxMDQx.IjwIdSPP-BjE5qO9v2CTLEYkCH6Q7G6Xd-63JszJUwEg.57M6kj7iOzUuJuiSnsqk1h2JRNQvJ-fNHET4d6KdgMog.JPEG/1530949830374.jpg",
+          "width": 960,
+          "height": 467,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjAxMjFfMjM0/MDAxNzY4OTU2MjAxMDQx.IjwIdSPP-BjE5qO9v2CTLEYkCH6Q7G6Xd-63JszJUwEg.57M6kj7iOzUuJuiSnsqk1h2JRNQvJ-fNHET4d6KdgMog.JPEG/1530949830374.jpg?type=w966",
+          "localPath": "/blog-imports/224156058557/10.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "49b48952-d268-472a-bdee-ce6e307d46bf",
+      "slug": "naver-224156058557",
+      "title": "쉐보레 크루즈 6단 미션수리·변속충격과 지연, 슬립 정비",
+      "subtitle": "124,486km를 주행한 쉐보레 크루즈 디젤 차량이 주행 중 변속충격, 변속지연과 심한 슬립으로 입고됐습니다. 변속기 내부 상태를 확인하기 위해 차량에서 보령 6단 자동변속기를 탈착하는 작업을 진행했습니다.",
+      "excerpt": "124,486km를 주행한 쉐보레 크루즈 디젤 차량이 주행 중 변속충격, 변속지연과 심한 슬립으로 입고됐습니다. 변속기 내부 상태를 확인하기 위해 차량에서 보령 6단 자동변속기를 탈착하는 작업을 진행했습니다.",
+      "vehicle_brand": "쉐보레",
+      "manufacturer": "쉐보레",
+      "vehicle_model": "크루즈",
+      "model_year": "",
+      "mileage": "124,486km",
+      "fuel_type": "디젤",
+      "transmission_type": "보령 6단 자동변속기",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "124,486km를 주행한 쉐보레 크루즈 디젤 차량이 주행 중 변속충격, 변속지연과 심한 슬립으로 입고됐습니다. 변속기 내부 상태를 확인하기 위해 차량에서 보령 6단 자동변속기를 탈착하는 작업을 진행했습니다.",
+      "diagnosis": "엔진룸 상부 작업을 먼저 진행하고 하부 프레임을 분리해 변속기를 탈착했습니다. 작업대로 옮긴 변속기를 분해해 내부 부품을 확인했습니다. 원문에는 솔레노이드에 이물질이 끼어 작동과 압력 형성에 문제가 생긴 것으로 판단한 내용이 기록돼 있습니다.",
+      "cause": "",
+      "repair_process": "작동 문제가 확인된 변속 솔레노이드를 다른 제품으로 교환했습니다. 35R 클러치는 심각한 손상이 있는 상태는 아니었지만 분해 작업과 함께 신품으로 교환했습니다. 솔레노이드 교환과 클러치 작업을 마친 뒤 변속기를 재조립했습니다.",
+      "replaced_parts": "변속 솔레노이드, 35R 클러치, 전용 미션오일",
+      "work_summary": "수리 작업을 마친 변속기를 재조립하고 차량에 장착했습니다. 전용오일을 주입한 뒤 시운전 테스트와 마무리 점검을 거쳐 출고했습니다. 비슷한 증상이 있다면 변속이 늦어지는 상황과 회전수 변화, 충격이 발생하는 시점을 알려주세요. 점검 후 필요한 작업과 비용을 안내합니다.",
+      "detailed_content": "변속충격과 변속지연이 함께 나타난 크루즈\n124,486km를 주행한 쉐보레 크루즈 디젤 차량이 주행 중 변속충격, 변속지연과 심한 슬립으로 입고됐습니다. 변속기 내부 상태를 확인하기 위해 차량에서 보령 6단 자동변속기를 탈착하는 작업을 진행했습니다.\n\n상부와 하부 작업 후 변속기 분리\n엔진룸 상부 작업을 먼저 진행하고 하부 프레임을 분리해 변속기를 탈착했습니다. 작업대로 옮긴 변속기를 분해해 내부 부품을 확인했습니다. 원문에는 솔레노이드에 이물질이 끼어 작동과 압력 형성에 문제가 생긴 것으로 판단한 내용이 기록돼 있습니다.\n\n변속 솔레노이드와 35R 클러치 교환\n작동 문제가 확인된 변속 솔레노이드를 다른 제품으로 교환했습니다. 35R 클러치는 심각한 손상이 있는 상태는 아니었지만 분해 작업과 함께 신품으로 교환했습니다. 솔레노이드 교환과 클러치 작업을 마친 뒤 변속기를 재조립했습니다.\n\n재조립과 전용오일 주입, 시운전\n수리 작업을 마친 변속기를 재조립하고 차량에 장착했습니다. 전용오일을 주입한 뒤 시운전 테스트와 마무리 점검을 거쳐 출고했습니다. 비슷한 증상이 있다면 변속이 늦어지는 상황과 회전수 변화, 충격이 발생하는 시점을 알려주세요. 점검 후 필요한 작업과 비용을 안내합니다.",
+      "content_html": "<h2>변속충격과 변속지연이 함께 나타난 크루즈</h2><p>124,486km를 주행한 쉐보레 크루즈 디젤 차량이 주행 중 변속충격, 변속지연과 심한 슬립으로 입고됐습니다. 변속기 내부 상태를 확인하기 위해 차량에서 보령 6단 자동변속기를 탈착하는 작업을 진행했습니다.</p><figure><img src=\"/blog-imports/224156058557/02.jpg\" alt=\"크루즈 입고 당시 계기판과 주행거리\" loading=\"lazy\" /><figcaption>크루즈 입고 당시 계기판과 주행거리</figcaption></figure><h2>상부와 하부 작업 후 변속기 분리</h2><p>엔진룸 상부 작업을 먼저 진행하고 하부 프레임을 분리해 변속기를 탈착했습니다. 작업대로 옮긴 변속기를 분해해 내부 부품을 확인했습니다. 원문에는 솔레노이드에 이물질이 끼어 작동과 압력 형성에 문제가 생긴 것으로 판단한 내용이 기록돼 있습니다.</p><figure><img src=\"/blog-imports/224156058557/03.jpg\" alt=\"변속기 탈착을 준비한 크루즈 엔진룸\" loading=\"lazy\" /><figcaption>변속기 탈착을 준비한 크루즈 엔진룸</figcaption></figure><figure><img src=\"/blog-imports/224156058557/04.jpg\" alt=\"탈착 작업을 위해 분리한 하부 프레임\" loading=\"lazy\" /><figcaption>탈착 작업을 위해 분리한 하부 프레임</figcaption></figure><figure><img src=\"/blog-imports/224156058557/05.jpg\" alt=\"차량에서 분리한 보령 6단 변속기\" loading=\"lazy\" /><figcaption>차량에서 분리한 보령 6단 변속기</figcaption></figure><h2>변속 솔레노이드와 35R 클러치 교환</h2><p>작동 문제가 확인된 변속 솔레노이드를 다른 제품으로 교환했습니다. 35R 클러치는 심각한 손상이 있는 상태는 아니었지만 분해 작업과 함께 신품으로 교환했습니다. 솔레노이드 교환과 클러치 작업을 마친 뒤 변속기를 재조립했습니다.</p><figure><img src=\"/blog-imports/224156058557/07.jpg\" alt=\"35R 클러치 교환 작업\" loading=\"lazy\" /><figcaption>35R 클러치 교환 작업</figcaption></figure><figure><img src=\"/blog-imports/224156058557/08.jpg\" alt=\"분리한 변속 솔레노이드와 제어 부품\" loading=\"lazy\" /><figcaption>분리한 변속 솔레노이드와 제어 부품</figcaption></figure><h2>재조립과 전용오일 주입, 시운전</h2><p>수리 작업을 마친 변속기를 재조립하고 차량에 장착했습니다. 전용오일을 주입한 뒤 시운전 테스트와 마무리 점검을 거쳐 출고했습니다. 비슷한 증상이 있다면 변속이 늦어지는 상황과 회전수 변화, 충격이 발생하는 시점을 알려주세요. 점검 후 필요한 작업과 비용을 안내합니다.</p><figure><img src=\"/blog-imports/224156058557/09.jpg\" alt=\"재조립을 마친 크루즈 변속기\" loading=\"lazy\" /><figcaption>재조립을 마친 크루즈 변속기</figcaption></figure><figure><img src=\"/blog-imports/224156058557/10.jpg\" alt=\"변속기를 재장착한 차량 하부\" loading=\"lazy\" /><figcaption>변속기를 재장착한 차량 하부</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224156058557\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224156058557/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "쉐보레",
+        "크루즈"
+      ],
+      "symptom_tags": [
+        "변속충격",
+        "변속지연",
+        "미션 슬립"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224156058557",
+      "created_at": "2026-01-22T17:10:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "쉐보레 크루즈 6단 미션수리·변속충격과 지연, 슬립 정비",
+      "seo_description": "쉐보레 크루즈 6단 미션수리·변속충격과 지연, 슬립 정비. 124,486km를 주행한 쉐보레 크루즈 디젤 차량이 주행 중 변속충격, 변속지연과 심한 슬립으로 입고됐습니다. 변속기 내부 상태를 확인하기 위해 차량에서 보령 6단 자동변속기를 탈착하는 ",
+      "noindex": false,
+      "view_count": 0
+    }
   }
 ]
