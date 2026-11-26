@@ -9997,5 +9997,121 @@
       "noindex": false,
       "view_count": 0
     }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224493381634",
+      "url": "https://blog.naver.com/koreaautolife/224493381634",
+      "title": "전기차 레이EV 완속충전 안 됨 / OBC 수리 후 충전 해결",
+      "publishedAt": "2026-11-26T00:00:00+09:00",
+      "editorNote": "2026-11-26 공개 원문 확인. OBC 내부 교환 부품은 미기재라 추가하지 않음. 차대번호가 보이는 진단기 사진 제외. 니로는 수리 중이므로 별도 완료 사례로 작성하지 않음. 게시일만 확인되어 시각은 날짜 기준값 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjZfMjI5/MDAxNzk1NjcwMzAwODM1.UeArbMhgPSnCu0MmYcv-9OzNy5ydEX249Xwvyt-RNKEg.U2ZEu4AlmRd_PZ6OrkIedSZMhtyrCr19h8lgG5WViKgg.JPEG/SE-35f0e461-ade4-497d-b0d1-9a3547286ce8.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMjZfMjI5/MDAxNzk1NjcwMzAwODM1.UeArbMhgPSnCu0MmYcv-9OzNy5ydEX249Xwvyt-RNKEg.U2ZEu4AlmRd_PZ6OrkIedSZMhtyrCr19h8lgG5WViKgg.JPEG/SE-35f0e461-ade4-497d-b0d1-9a3547286ce8.jpg?type=w966",
+          "localPath": "/blog-imports/224493381634/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjZfMTU4/MDAxNzk1NjcwMTE4NjQ0.ZDf-oIzg4eDNuqitMbymSsBNeCWjCfjUy0-RjtcxyFcg.Ijizga5uCgUVR5OPrAVTDfaAT9BujLBqiI3efvLVSKsg.JPEG/1795584447285.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMjZfMTU4/MDAxNzk1NjcwMTE4NjQ0.ZDf-oIzg4eDNuqitMbymSsBNeCWjCfjUy0-RjtcxyFcg.Ijizga5uCgUVR5OPrAVTDfaAT9BujLBqiI3efvLVSKsg.JPEG/1795584447285.jpg?type=w966",
+          "localPath": "/blog-imports/224493381634/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjZfMTA0/MDAxNzk1NjcwMTE5ODcz.zg-FH-Ax1sKXUZpCgPn2up-Xau8jA0u4TdBMzt1Q0nEg.Q7epr1QuP5E4-pMIHcj5KAqct0BSx0ESNYUSslnTd_gg.JPEG/1795584447482.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMjZfMTA0/MDAxNzk1NjcwMTE5ODcz.zg-FH-Ax1sKXUZpCgPn2up-Xau8jA0u4TdBMzt1Q0nEg.Q7epr1QuP5E4-pMIHcj5KAqct0BSx0ESNYUSslnTd_gg.JPEG/1795584447482.jpg?type=w966",
+          "localPath": "/blog-imports/224493381634/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjZfMjEz/MDAxNzk1NjcwMTE5OTA0.UjqTwxrzTNfh_vumWc_XrjnnhSXWHVoKJ4ZB8Rl4j3Qg.z4I7GtKPm3gRJNrx84r1B1RRTu5rv566XgBSaPRC4YAg.JPEG/1795584447445.jpg",
+          "width": 4032,
+          "height": 3024,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMjZfMjEz/MDAxNzk1NjcwMTE5OTA0.UjqTwxrzTNfh_vumWc_XrjnnhSXWHVoKJ4ZB8Rl4j3Qg.z4I7GtKPm3gRJNrx84r1B1RRTu5rv566XgBSaPRC4YAg.JPEG/1795584447445.jpg?type=w966",
+          "localPath": "/blog-imports/224493381634/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjZfMjc5/MDAxNzk1NjcwMzAyOTg2.WESMlDV2ghMSG-YWoQbFUG1cddu4PyVpT98HcwTAoJ8g.YWlk4Jg1gfyZduSWitlkr_SWD90R7ElXw3QStD1stLIg.JPEG/SE-0f9dfd52-3e49-4df4-9b6c-ecd135921736.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMjZfMjc5/MDAxNzk1NjcwMzAyOTg2.WESMlDV2ghMSG-YWoQbFUG1cddu4PyVpT98HcwTAoJ8g.YWlk4Jg1gfyZduSWitlkr_SWD90R7ElXw3QStD1stLIg.JPEG/SE-0f9dfd52-3e49-4df4-9b6c-ecd135921736.jpg?type=w966",
+          "localPath": "/blog-imports/224493381634/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjZfMjM2/MDAxNzk1NjgyNDIxOTg0.kAq19cLZ2EZBUD9EBdNB1omdfaE26O3wtyN2qKE6ubkg.f_pOt64Xblca82sA5Moz4R7cE-cZCP0KajGaXQD4jTYg.JPEG/SE-c8bbe04e-cd2b-4ed8-908c-809aa19de750.jpg",
+          "width": 3000,
+          "height": 2250,
+          "alt": "",
+          "downloadUrl": "https://postfiles.pstatic.net/MjAyNjExMjZfMjM2/MDAxNzk1NjgyNDIxOTg0.kAq19cLZ2EZBUD9EBdNB1omdfaE26O3wtyN2qKE6ubkg.f_pOt64Xblca82sA5Moz4R7cE-cZCP0KajGaXQD4jTYg.JPEG/SE-c8bbe04e-cd2b-4ed8-908c-809aa19de750.jpg?type=w966",
+          "localPath": "/blog-imports/224493381634/10.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "84aafa8d-bb94-4e64-a7d7-2561c30128a8",
+      "slug": "naver-224493381634",
+      "title": "레이 EV 완속충전 불량 수리·OBC 탈거와 충전 테스트",
+      "subtitle": "2017년식 기아 레이 EV가 완속충전이 되지 않는 증상으로 입고됐습니다. 주행거리는 59,080km이며, 이번 작업은 모터나 감속기가 아닌 차량 내 충전 장치인 OBC 수리입니다.",
+      "excerpt": "2017년식 기아 레이 EV가 완속충전이 되지 않는 증상으로 입고됐습니다. 주행거리는 59,080km이며, 이번 작업은 모터나 감속기가 아닌 차량 내 충전 장치인 OBC 수리입니다.",
+      "vehicle_brand": "기아",
+      "manufacturer": "기아",
+      "vehicle_model": "레이 EV",
+      "model_year": "2017",
+      "mileage": "59,080km",
+      "fuel_type": "전기",
+      "transmission_type": "",
+      "service_id": "46075053-2135-413a-bd86-88fe85803a35",
+      "service_category": "전기차 수리",
+      "symptoms": "2017년식 기아 레이 EV가 완속충전이 되지 않는 증상으로 입고됐습니다. 주행거리는 59,080km이며, 이번 작업은 모터나 감속기가 아닌 차량 내 충전 장치인 OBC 수리입니다.",
+      "diagnosis": "보닛을 열고 커버와 주변 연결부를 분리한 뒤 OBC를 탈거해 수리했습니다. OBC는 완속충전 시 들어오는 교류 전기를 배터리 충전에 필요한 직류로 바꾸는 장치입니다. 충전 불량이라고 해서 곧바로 구동 배터리 교환이 필요한 것은 아니며, 차량 상태에 맞는 점검으로 작업 범위를 정합니다.",
+      "cause": "",
+      "repair_process": "OBC 수리를 마친 뒤 차량에 다시 조립하고 냉각 계통을 연결했습니다. 전용 진단기로 전동식 워터펌프를 작동시켜 냉각 계통에 남은 공기를 빼는 작업을 진행했습니다. 충전 기능 확인에 앞서 냉각 계통 작업까지 마무리했습니다.",
+      "replaced_parts": "OBC 수리",
+      "work_summary": "수리 후 실제 완속충전기에 연결해 충전 테스트를 진행했습니다. 원문에는 충전 불능 메시지가 사라지고 충전이 정상적으로 진행됐다고 기록돼 있습니다. 충전기 화면에서도 약 7분 33초 동안 0.42kWh가 충전된 것을 확인했습니다. 이는 이번 차량의 확인 결과이며, 같은 증상의 다른 차량도 동일한 수리로 해결된다는 뜻은 아닙니다. 상담 시 사용한 충전기와 계기판 메시지, 증상이 시작된 시점을 알려주세요.",
+      "detailed_content": "완속충전이 되지 않아 입고된 레이 EV\n2017년식 기아 레이 EV가 완속충전이 되지 않는 증상으로 입고됐습니다. 주행거리는 59,080km이며, 이번 작업은 모터나 감속기가 아닌 차량 내 충전 장치인 OBC 수리입니다.\n\n차량에서 OBC를 분리해 수리\n보닛을 열고 커버와 주변 연결부를 분리한 뒤 OBC를 탈거해 수리했습니다. OBC는 완속충전 시 들어오는 교류 전기를 배터리 충전에 필요한 직류로 바꾸는 장치입니다. 충전 불량이라고 해서 곧바로 구동 배터리 교환이 필요한 것은 아니며, 차량 상태에 맞는 점검으로 작업 범위를 정합니다.\n\n재조립 후 냉각수 에어빼기\nOBC 수리를 마친 뒤 차량에 다시 조립하고 냉각 계통을 연결했습니다. 전용 진단기로 전동식 워터펌프를 작동시켜 냉각 계통에 남은 공기를 빼는 작업을 진행했습니다. 충전 기능 확인에 앞서 냉각 계통 작업까지 마무리했습니다.\n\n완속충전기에 연결해 충전 진행 확인\n수리 후 실제 완속충전기에 연결해 충전 테스트를 진행했습니다. 원문에는 충전 불능 메시지가 사라지고 충전이 정상적으로 진행됐다고 기록돼 있습니다. 충전기 화면에서도 약 7분 33초 동안 0.42kWh가 충전된 것을 확인했습니다. 이는 이번 차량의 확인 결과이며, 같은 증상의 다른 차량도 동일한 수리로 해결된다는 뜻은 아닙니다. 상담 시 사용한 충전기와 계기판 메시지, 증상이 시작된 시점을 알려주세요.",
+      "content_html": "<h2>완속충전이 되지 않아 입고된 레이 EV</h2><p>2017년식 기아 레이 EV가 완속충전이 되지 않는 증상으로 입고됐습니다. 주행거리는 59,080km이며, 이번 작업은 모터나 감속기가 아닌 차량 내 충전 장치인 OBC 수리입니다.</p><figure><img src=\"/blog-imports/224493381634/03.jpg\" alt=\"입고 당시 레이 EV 계기판과 주행거리\" loading=\"lazy\" /><figcaption>입고 당시 레이 EV 계기판과 주행거리</figcaption></figure><h2>차량에서 OBC를 분리해 수리</h2><p>보닛을 열고 커버와 주변 연결부를 분리한 뒤 OBC를 탈거해 수리했습니다. OBC는 완속충전 시 들어오는 교류 전기를 배터리 충전에 필요한 직류로 바꾸는 장치입니다. 충전 불량이라고 해서 곧바로 구동 배터리 교환이 필요한 것은 아니며, 차량 상태에 맞는 점검으로 작업 범위를 정합니다.</p><figure><img src=\"/blog-imports/224493381634/05.jpg\" alt=\"레이 EV 보닛 안 충전 장치와 배선\" loading=\"lazy\" /><figcaption>레이 EV 보닛 안 충전 장치와 배선</figcaption></figure><figure><img src=\"/blog-imports/224493381634/06.jpg\" alt=\"수리를 위해 차량에서 탈거한 OBC\" loading=\"lazy\" /><figcaption>수리를 위해 차량에서 탈거한 OBC</figcaption></figure><h2>재조립 후 냉각수 에어빼기</h2><p>OBC 수리를 마친 뒤 차량에 다시 조립하고 냉각 계통을 연결했습니다. 전용 진단기로 전동식 워터펌프를 작동시켜 냉각 계통에 남은 공기를 빼는 작업을 진행했습니다. 충전 기능 확인에 앞서 냉각 계통 작업까지 마무리했습니다.</p><h2>완속충전기에 연결해 충전 진행 확인</h2><p>수리 후 실제 완속충전기에 연결해 충전 테스트를 진행했습니다. 원문에는 충전 불능 메시지가 사라지고 충전이 정상적으로 진행됐다고 기록돼 있습니다. 충전기 화면에서도 약 7분 33초 동안 0.42kWh가 충전된 것을 확인했습니다. 이는 이번 차량의 확인 결과이며, 같은 증상의 다른 차량도 동일한 수리로 해결된다는 뜻은 아닙니다. 상담 시 사용한 충전기와 계기판 메시지, 증상이 시작된 시점을 알려주세요.</p><figure><img src=\"/blog-imports/224493381634/09.jpg\" alt=\"수리 후 완속충전 테스트 중인 레이 EV\" loading=\"lazy\" /><figcaption>수리 후 완속충전 테스트 중인 레이 EV</figcaption></figure><figure><img src=\"/blog-imports/224493381634/10.jpg\" alt=\"충전 시간과 충전량이 표시된 완속충전기 화면\" loading=\"lazy\" /><figcaption>충전 시간과 충전량이 표시된 완속충전기 화면</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224493381634\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224493381634/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "기아",
+        "레이 EV"
+      ],
+      "symptom_tags": [
+        "완속충전 불량",
+        "충전 불능",
+        "OBC 수리"
+      ],
+      "general_tags": [
+        "전기차 수리",
+        "블로그 정비 기록",
+        "레이 EV",
+        "충전 장치"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224493381634",
+      "created_at": "2026-11-26T00:00:00+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "레이 EV 완속충전 불량 수리·OBC 탈거와 충전 테스트",
+      "seo_description": "레이 EV 완속충전 불량 수리·OBC 탈거와 충전 테스트. 2017년식 기아 레이 EV가 완속충전이 되지 않는 증상으로 입고됐습니다. 주행거리는 59,080km이며, 이번 작업은 모터나 감속기가 아닌 차량 내 충전 장치인 OBC 수리입니다.",
+      "noindex": false,
+      "view_count": 0
+    }
   }
 ]
