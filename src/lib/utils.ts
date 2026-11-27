@@ -92,6 +92,7 @@ export function formatDateKo(value: string | null | undefined): string {
   if (!value) return "";
   try {
     return new Intl.DateTimeFormat("ko-KR", {
+      timeZone: "Asia/Seoul",
       year: "numeric",
       month: "long",
       day: "numeric",

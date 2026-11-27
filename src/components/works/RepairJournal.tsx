@@ -40,7 +40,7 @@ export function RepairJournal({work,settings,related}:{work:WorkCase;settings:Si
         <div className={s.story}>
           <details className={s.mobileToc}><summary>작업 과정 바로 보기 <span>＋</span></summary><nav aria-label="모바일 작업 과정 목차">{chapters.map((chapter,i)=><a href={`#${chapter.id}`} key={chapter.id}>{String(i+1).padStart(2,"0")}　{chapter.title}</a>)}</nav></details>
           {chapters.map((chapter,index)=><section id={chapter.id} key={chapter.id} className={s.chapter}><div className={s.chapterHeading}><span>{String(index+1).padStart(2,"0")}</span><h2>{chapter.title}</h2></div><div className={s.prose} dangerouslySetInnerHTML={{__html:chapter.html}}/><JournalPhotos photos={chapter.photos} title={chapter.title}/></section>)}
-          {work.replaced_parts&&<section className={s.parts}><p className={s.eyebrow}>PARTS & MAINTENANCE</p><h2>이 차량에 교체한 부품</h2><p>{work.replaced_parts}</p></section>}
+          {work.replaced_parts&&<section className={s.parts}><p className={s.eyebrow}>PARTS & MAINTENANCE</p><h2>부품 정비 내역</h2><p>{work.replaced_parts}</p></section>}
           {work.cause&&<section className={s.parts}><h2>확인한 원인</h2><p>{work.cause}</p></section>}
           {(work.repair_duration||work.warranty_info)&&<section className={s.parts}><h2>작업 안내</h2>{work.repair_duration&&<p>작업 시간: {work.repair_duration}</p>}{work.warranty_info&&<p>{work.warranty_info}</p>}</section>}
           {gallery.length>0&&<section className={s.chapter}><div className={s.chapterHeading}><span>＋</span><h2>추가 작업 사진</h2></div><JournalPhotos photos={gallery.map((src,i)=>({src,caption:`${work.vehicle_model} 작업 기록 ${i+1}`}))} title="추가 작업 사진"/></section>}
