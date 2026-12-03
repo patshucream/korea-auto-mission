@@ -11,14 +11,15 @@ import { SITE_URL, getMapUrl, telHref } from "@/lib/utils";
 import s from "./page.module.css";
 
 const path = "/services/electric-vehicle";
-const title = "부산 전기차 수리";
-const description = "주행 소음과 충전 불량, 차량의 작은 변화부터 살핍니다. 모터·감속기 수리 기록과 배터리·인버터 점검 안내를 확인하세요. 코리아오토미션 전기차 정비 · 전화·문자 상담.";
+const title = "부산 전기차 수리 · 모터·감속기 정비";
+const description = "부산 코리아오토미션의 전기차 모터·감속기 수리. 주행 소음·진동부터 충전 불량, 배터리·인버터 점검까지 상담합니다. 니로 EV·아이오닉 EV 등 실제 정비 사진과 작업 과정을 확인하세요. 전화·문자 상담 가능합니다.";
+const representativeImage = "/blog-imports/224499790991/01.jpg";
 const source = "https://blog.naver.com/koreaautolife/224436118376";
 const photos = "/ev/ionic-repair/";
 export const metadata: Metadata = {
   title, description, alternates: { canonical: `${SITE_URL}${path}` },
-  openGraph: { title: `${title} | 코리아오토미션`, description, siteName: "코리아오토미션", url: `${SITE_URL}${path}`, type: "website", locale: "ko_KR", images: [{ url: `${SITE_URL}${photos}assembly.jpg`, width: 966, height: 725, alt: "코리아오토미션의 실제 전기차 모터·감속기 정비" }] },
-  twitter: { card: "summary_large_image", title: `${title} | 코리아오토미션`, description, images: [`${SITE_URL}${photos}assembly.jpg`] },
+  openGraph: { title: `${title} | 코리아오토미션`, description, siteName: "코리아오토미션", url: `${SITE_URL}${path}`, type: "website", locale: "ko_KR", images: [{ url: `${SITE_URL}${representativeImage}`, width: 966, height: 725, alt: "모터·감속기 베어링 교환을 위해 입고된 니로 EV 실제 차량" }] },
+  twitter: { card: "summary_large_image", title: `${title} | 코리아오토미션`, description, images: [`${SITE_URL}${representativeImage}`] },
 };
 const topics = [
   { name: "모터·감속기", sub: "주행 소음 / 가속·감속 시 진동", text: "언제, 어느 속도에서 소리가 달라지는지부터 듣습니다. 모터와 감속기 등 발생 부위를 구분해 필요한 작업을 확인합니다.", cue: "소리가 나는 속도와 상황을 알려주세요." },
@@ -38,7 +39,7 @@ export default async function ElectricVehiclePage() {
     getPaginatedWorks({ category: "전기차 수리", sort: "newest", page: 1, pageSize: 6 }),
   ]);
   const relatedCases = electricWorks.items.filter(work => work.slug !== "naver-224436118376");
-  const schema = { "@context": "https://schema.org", "@type": "Service", name: title, description, url: `${SITE_URL}${path}`, image: `${SITE_URL}${photos}assembly.jpg`, serviceType: "전기차 점검·수리 상담", provider: { "@type": "AutoRepair", name: settings.business_name, telephone: settings.phone, url: SITE_URL } };
+  const schema = { "@context": "https://schema.org", "@type": "Service", name: title, description, url: `${SITE_URL}${path}`, image: `${SITE_URL}${representativeImage}`, serviceType: "전기차 점검·수리 상담", provider: { "@type": "AutoRepair", name: settings.business_name, telephone: settings.phone, url: SITE_URL } };
   return <div className={s.site}>
     <header className={s.evHeader}>
       <Link href="/" className={s.wordmark} aria-label="코리아오토미션 홈">KOREA AUTO<span>전기차 정비</span></Link>
@@ -48,12 +49,12 @@ export default async function ElectricVehiclePage() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
     <section className={s.hero} aria-labelledby="ev-title">
       <p className={s.eyebrow}>코리아오토미션의 전기차 정비</p>
-      <h1 id="ev-title">다시, 조용하게.<br /><span>전기차를 위한 정교함.</span></h1>
-      <p className={s.lead}>주행의 작은 변화부터, 구동계 깊숙한 곳까지.<br />모터·감속기·배터리·인버터·충전 계통을 살핍니다.</p>
+      <h1 id="ev-title">전기차 모터·감속기 수리.<br /><span>다시, 조용한 주행으로.</span></h1>
+      <p className={s.lead}>부산 코리아오토미션에서 주행 소음과 진동의 원인을 살핍니다.<br />모터·감속기 수리부터 충전 불량, 배터리·인버터 점검까지.<br />실제 정비 기록을 확인하고 전화·문자로 상담하세요.</p>
       <div className={s.heroActions}><a href="#ev-cases">전기차 작업사례 보기 <span aria-hidden="true">↓</span></a><a href="#consultation">내 차 상담하기 <span aria-hidden="true">↗</span></a></div>
       <figure className={s.heroProduct}>
-        <Image src={`${photos}assembly.jpg`} alt="실제 아이오닉 EV 수리 중 재조립한 모터·감속기 어셈블리" fill sizes="(max-width: 760px) 100vw, 1100px" preload />
-        <figcaption><span>실제 수리 현장에서</span><strong>작은 부품 하나까지.</strong><small>아이오닉 EV 모터 · 감속기</small></figcaption>
+        <Image src={representativeImage} alt="모터·감속기 베어링 교환을 위해 입고된 니로 EV 실제 차량" fill sizes="(max-width: 760px) 100vw, 1100px" preload />
+        <figcaption><span>실제 수리 현장에서</span><strong>소음의 원인부터, 꼼꼼하게.</strong><small>니로 EV · 모터·감속기 베어링 교환 실제 사례</small></figcaption>
       </figure>
     </section>
     <CaseFinderLink category="전기차 수리" />
@@ -67,7 +68,7 @@ export default async function ElectricVehiclePage() {
         </a></article>
         {relatedCases.map(work=><article key={work.id} className={s.caseCard}><Link href={`/works/${work.slug}`} className={s.caseCardLink}>
           <div className={s.caseCover}><SmartImage path={work.representative_image_path} alt={work.title} className={s.casePhoto} sizes="(max-width: 760px) 100vw, 50vw" fallbackLabel={work.vehicle_model}/><span className={s.caseBadge}>전기차 정비</span></div>
-          <div className={s.caseCardBody}><p className={s.caseVehicle}>{[work.manufacturer || work.vehicle_brand,work.vehicle_model].filter(Boolean).join(" ")}</p><h3>{work.title}</h3><p>{work.excerpt || work.symptoms || work.work_summary}</p><div className={s.caseCardBottom}><span>홈페이지 작업사례</span><span aria-hidden="true">↗</span></div><span className={s.caseRead}>사진과 상세 작업 기록 보기</span></div>
+          <div className={s.caseCardBody}><p className={s.caseVehicle}>{[work.manufacturer || work.vehicle_brand,work.vehicle_model].filter(Boolean).join(" ")}</p><h3>{work.title}</h3><div className={s.caseCardBottom}><span>홈페이지 작업사례</span><span aria-hidden="true">↗</span></div><span className={s.caseRead}>사진과 상세 작업 기록 보기</span></div>
         </Link></article>)}
       </div>
     </section>
