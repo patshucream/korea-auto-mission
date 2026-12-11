@@ -10245,5 +10245,520 @@
       "noindex": false,
       "view_count": 0
     }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224512196508",
+      "url": "https://blog.naver.com/koreaautolife/224512196508",
+      "title": "니로EV 전기차 모터·감속기 소음, 통째로 교환해야 할까? 베어링 수리로 해결한 사례",
+      "publishedAt": "2026-12-11T11:03:37+09:00",
+      "editorNote": "2026-12-11 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTFfMjYw/MDAxNzk2OTUxNTg5NzU4.hLbcGqOp6mj1yeD4yAdPvT3yhJFt14wgv3cPbuR2J7Yg.K-KIjLTqCp-a5fsOUV1l2zyHJI1nt0DSXaDseS5VCi8g.JPEG/SE-9d10aa3d-1263-418a-b259-62203f65de69.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224512196508/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTFfMTUz/MDAxNzk2OTUxNTE3NTUw.CanRwGxFpuAaC5lbdTdFWuiwoIc-IR1Y_wSy9hBieTwg.x1I5fiYXsPUOeRcWm8pJXkvbttBRdmWXq45H5eGxJZkg.JPEG/1796789335920.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224512196508/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTFfMTk2/MDAxNzk2OTUxNTE2MjE2.iocUnMssQsrZVfwYvMQNNXEkR7cdhJVbIAA0pKpxmbwg.b1IuGsaCV0zJOTfrDxehEz5ju3dYFOfBVVEZGm58mc0g.JPEG/20261205_151013.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224512196508/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTFfMjU2/MDAxNzk2OTUxNTE2Mjg5.SD4LtFSR1M5qOd1uShG8R_H_HqIOYKo5dGy4pHp-tzog.CrSwtV_P5iB0o5VsjzkJHJvy2L-0qMmlnwgFcJaln-gg.JPEG/20261207_144650.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224512196508/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTFfMjE1/MDAxNzk2OTUxNTE2NzYy.FxhbJP2VvAdgi74s5OVZVtS526_zuBFIt9sfoVPD7csg.ER0oBYlNln7bAS5HAsb_kjzTvxS_u6Y-do6NkN594AQg.JPEG/20261207_144656.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224512196508/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTFfMjQ5/MDAxNzk2OTUxNTE3MTA1._Ew5P5de3wP2RyinDvb8HzQkU4zGy5w0eiCxUcEKFFUg.dK2-hkj-8IAu67V_vpLprTWbCNyuZx5IHk2YER0wtIIg.JPEG/20261207_155405.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224512196508/10.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTFfMjg4/MDAxNzk2OTUxNTE3Mjkx.itWFMiG6xu3AJtXIR32XFooXqFYmeI0xH01cw2hVk6wg.guNNZAvqhHe89CZ7gnYGegrcAsP8cP2Rq2Ywj-CHBu8g.JPEG/20261207_184321.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224512196508/11.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "a7cce1c2-3b1f-41f8-9099-56a7326d5ffd",
+      "slug": "naver-224512196508",
+      "title": "니로 EV 가속 소음 수리·모터와 감속기 베어링 교체",
+      "subtitle": "가속페달을 밟을 때마다 “글글글” 소음이 발생한 기아 니로 EV입니다. 입고 당시 주행거리는 251,560km였습니다. 이번 차량은 모터와 감속기를 통째로 교환하는 대신 각각 분해해 내부 베어링을 교체했습니다.",
+      "excerpt": "가속페달을 밟을 때마다 “글글글” 소음이 발생한 기아 니로 EV입니다. 입고 당시 주행거리는 251,560km였습니다. 이번 차량은 모터와 감속기를 통째로 교환하는 대신 각각 분해해 내부 베어링을 교체했습니다.",
+      "vehicle_brand": "기아",
+      "manufacturer": "기아",
+      "vehicle_model": "니로 EV",
+      "model_year": "",
+      "mileage": "251,560km",
+      "fuel_type": "전기",
+      "transmission_type": "",
+      "service_id": "46075053-2135-413a-bd86-88fe85803a35",
+      "service_category": "전기차 수리",
+      "symptoms": "가속페달을 밟을 때마다 “글글글” 소음이 발생한 기아 니로 EV입니다. 입고 당시 주행거리는 251,560km였습니다. 이번 차량은 모터와 감속기를 통째로 교환하는 대신 각각 분해해 내부 베어링을 교체했습니다.",
+      "diagnosis": "모터와 감속기 어셈블리를 차량에서 내려 작업대로 옮겼습니다. 감속기 케이스를 열고 기어와 축을 분리한 뒤 베어링 교체 작업을 진행했습니다. 소음은 타이어나 휠 베어링 등 다른 부위에서도 발생할 수 있어, 같은 소리라고 같은 수리로 단정하지 않습니다.",
+      "cause": "",
+      "repair_process": "모터를 전용 장비에 고정하고 회전자를 분리했습니다. 모터 내부의 회전을 지지하는 베어링도 함께 교체했습니다. 감속기 내부 기어와 축, 베어링을 나눠 확인한 뒤 모터와 감속기를 다시 조립했습니다.",
+      "replaced_parts": "모터 베어링, 감속기 베어링",
+      "work_summary": "재조립한 모터와 감속기를 차량에 장착하고 주행 상태를 확인했습니다. 이번 차량은 베어링 교체 후 입고 당시 가속하면서 들리던 소음이 사라졌습니다. 블로그 원문에는 수리 후 주행테스트 영상도 남겨두었습니다. 상담 시 소리가 나는 속도와 가속·감속 상황을 함께 알려주세요. 작업 범위와 비용은 차량 상태를 확인한 뒤 안내합니다.",
+      "detailed_content": "가속할 때 반복된 소음으로 입고한 니로 EV\n\n가속페달을 밟을 때마다 “글글글” 소음이 발생한 기아 니로 EV입니다. 입고 당시 주행거리는 251,560km였습니다. 이번 차량은 모터와 감속기를 통째로 교환하는 대신 각각 분해해 내부 베어링을 교체했습니다.\n\n구동 장치 탈거와 감속기 분해\n\n모터와 감속기 어셈블리를 차량에서 내려 작업대로 옮겼습니다. 감속기 케이스를 열고 기어와 축을 분리한 뒤 베어링 교체 작업을 진행했습니다. 소음은 타이어나 휠 베어링 등 다른 부위에서도 발생할 수 있어, 같은 소리라고 같은 수리로 단정하지 않습니다.\n\n전용 장비에서 모터 분해·베어링 교체\n\n모터를 전용 장비에 고정하고 회전자를 분리했습니다. 모터 내부의 회전을 지지하는 베어링도 함께 교체했습니다. 감속기 내부 기어와 축, 베어링을 나눠 확인한 뒤 모터와 감속기를 다시 조립했습니다.\n\n재장착 후 가속 소음 확인\n\n재조립한 모터와 감속기를 차량에 장착하고 주행 상태를 확인했습니다. 이번 차량은 베어링 교체 후 입고 당시 가속하면서 들리던 소음이 사라졌습니다. 블로그 원문에는 수리 후 주행테스트 영상도 남겨두었습니다. 상담 시 소리가 나는 속도와 가속·감속 상황을 함께 알려주세요. 작업 범위와 비용은 차량 상태를 확인한 뒤 안내합니다.",
+      "content_html": "<h2>가속할 때 반복된 소음으로 입고한 니로 EV</h2><p>가속페달을 밟을 때마다 “글글글” 소음이 발생한 기아 니로 EV입니다. 입고 당시 주행거리는 251,560km였습니다. 이번 차량은 모터와 감속기를 통째로 교환하는 대신 각각 분해해 내부 베어링을 교체했습니다.</p><figure><img src=\"/blog-imports/224512196508/02.jpg\" alt=\"니로 EV 입고 당시 계기판\" loading=\"lazy\" /><figcaption>니로 EV 입고 당시 계기판</figcaption></figure><h2>구동 장치 탈거와 감속기 분해</h2><p>모터와 감속기 어셈블리를 차량에서 내려 작업대로 옮겼습니다. 감속기 케이스를 열고 기어와 축을 분리한 뒤 베어링 교체 작업을 진행했습니다. 소음은 타이어나 휠 베어링 등 다른 부위에서도 발생할 수 있어, 같은 소리라고 같은 수리로 단정하지 않습니다.</p><figure><img src=\"/blog-imports/224512196508/03.jpg\" alt=\"차량에서 탈거한 니로 EV 구동 장치\" loading=\"lazy\" /><figcaption>차량에서 탈거한 니로 EV 구동 장치</figcaption></figure><figure><img src=\"/blog-imports/224512196508/07.jpg\" alt=\"케이스를 열어 분해한 감속기\" loading=\"lazy\" /><figcaption>케이스를 열어 분해한 감속기</figcaption></figure><h2>전용 장비에서 모터 분해·베어링 교체</h2><p>모터를 전용 장비에 고정하고 회전자를 분리했습니다. 모터 내부의 회전을 지지하는 베어링도 함께 교체했습니다. 감속기 내부 기어와 축, 베어링을 나눠 확인한 뒤 모터와 감속기를 다시 조립했습니다.</p><figure><img src=\"/blog-imports/224512196508/08.jpg\" alt=\"전용 장비에 고정해 분해한 모터\" loading=\"lazy\" /><figcaption>전용 장비에 고정해 분해한 모터</figcaption></figure><figure><img src=\"/blog-imports/224512196508/10.jpg\" alt=\"분리한 감속기 내부 부품과 베어링\" loading=\"lazy\" /><figcaption>분리한 감속기 내부 부품과 베어링</figcaption></figure><h2>재장착 후 가속 소음 확인</h2><p>재조립한 모터와 감속기를 차량에 장착하고 주행 상태를 확인했습니다. 이번 차량은 베어링 교체 후 입고 당시 가속하면서 들리던 소음이 사라졌습니다. 블로그 원문에는 수리 후 주행테스트 영상도 남겨두었습니다. 상담 시 소리가 나는 속도와 가속·감속 상황을 함께 알려주세요. 작업 범위와 비용은 차량 상태를 확인한 뒤 안내합니다.</p><figure><img src=\"/blog-imports/224512196508/11.jpg\" alt=\"베어링 교체 후 재조립한 구동 장치\" loading=\"lazy\" /><figcaption>베어링 교체 후 재조립한 구동 장치</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224512196508\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224512196508/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "기아",
+        "니로 EV"
+      ],
+      "symptom_tags": [
+        "가속 소음",
+        "모터 소음",
+        "감속기 소음"
+      ],
+      "general_tags": [
+        "전기차 수리",
+        "블로그 정비 기록",
+        "니로 EV"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224512196508",
+      "created_at": "2026-12-11T11:03:37+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "니로 EV 가속 소음 수리·모터와 감속기 베어링 교체",
+      "seo_description": "가속페달을 밟을 때마다 “글글글” 소음이 발생한 기아 니로 EV입니다. 입고 당시 주행거리는 251,560km였습니다. 이번 차량은 모터와 감속기를 통째로 교환하는 대신 각각 분해해 내부 베어링을 교체했습니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224511798745",
+      "url": "https://blog.naver.com/koreaautolife/224511798745",
+      "title": "부산 EQ900 미션오일 누유 수리, 변속은 괜찮은데 왜 미션을 내릴까요?",
+      "publishedAt": "2026-12-10T23:58:50+09:00",
+      "editorNote": "2026-12-11 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTBfMTA3/MDAxNzk2OTA3MjA0NTQ2.P3WrHCZxz1PlDMVh2V3IOS6MYC46bLlILpVa0VM52skg.uE1emkXKuLpRvKbA3Kp07QLa3RFAt11JzYWjHQJn6YEg.JPEG/SE-6ed88682-5dd9-41ae-805f-594e1594f34f.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224511798745/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTBfMjg0/MDAxNzk2OTA3MTExMzYz.-TdmqNGxWr2aIdk8UkbTrN0HEHEAH6NXnmL-CwzdER8g.-bKi680_BTKx-aA7S-H_TOrKdfP9X0BzcFwzrIFXc7wg.JPEG/1796375353255.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224511798745/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTBfNzMg/MDAxNzk2OTA3MTExNDUw.rHFoJwY7auey2iTqwq6MHoCE62RBP2LL-i62GrVJmRwg.lhBTd79eWCRXP3D4zA6-fWOBccbnmYWHaLCJjJP8jSEg.JPEG/1796375353351.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224511798745/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTBfNjMg/MDAxNzk2OTA3MTExNDAx.ipkPZ5A-4aaz9pO39XtbiQNkll0dTwqeNtz_Zwv57kwg.Oj8_a38NgWRZhiPDBB44p-kWlTTgSqvsAzg2JQ-Vaocg.JPEG/1796375353301.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224511798745/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTBfMTM2/MDAxNzk2OTA3MTEwNDky.Ekf4EPwEdIXmWjUsmfFB6-MBqyTw2jtsmgzQnogwn84g.SaUMBN6e7_xqv7kPth_aNSeW5ULcV16xgwmF14x4kLkg.JPEG/20261204_110335.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224511798745/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTBfNDIg/MDAxNzk2OTA3MTEwNDgw.A_GgAVffjPcP6a4v52YxGwiRzdDWsQUVcJ_KCTWNW3cg.4FWhqjSkGYf4uTkgq-rqrup94_XIK2QY_cAwMFI3yCMg.JPEG/20261204_110342.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224511798745/10.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTBfOTYg/MDAxNzk2OTA3MTEwNDMw.dcDAOzCmAIteWPb03kK609nW0qCdbWYqxbZlRoJeq4Qg.QqNJVSwJY1VqxCSu1-ce--euICHm932Lhjp523N9UKYg.JPEG/20261204_112917.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224511798745/11.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "3eb27aa1-bc32-45ac-9ddc-32e424c956a2",
+      "slug": "naver-224511798745",
+      "title": "EQ900 미션오일 누유 수리·오토미션 탈거와 전면부 분해",
+      "subtitle": "제네시스 EQ900이 미션오일 누유로 입고됐습니다. 이번 차량에는 별도의 변속 불량이나 변속충격이 없었습니다. 주행에 큰 불편이 없는 경우에도 누유 위치와 오일 종류를 확인해 필요한 작업 범위를 정해야 합니다.",
+      "excerpt": "제네시스 EQ900이 미션오일 누유로 입고됐습니다. 이번 차량에는 별도의 변속 불량이나 변속충격이 없었습니다. 주행에 큰 불편이 없는 경우에도 누유 위치와 오일 종류를 확인해 필요한 작업 범위를 정해야 합니다.",
+      "vehicle_brand": "제네시스",
+      "manufacturer": "제네시스",
+      "vehicle_model": "EQ900",
+      "model_year": "",
+      "mileage": "",
+      "fuel_type": "",
+      "transmission_type": "",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "제네시스 EQ900이 미션오일 누유로 입고됐습니다. 이번 차량에는 별도의 변속 불량이나 변속충격이 없었습니다. 주행에 큰 불편이 없는 경우에도 누유 위치와 오일 종류를 확인해 필요한 작업 범위를 정해야 합니다.",
+      "diagnosis": "이번 작업은 오토미션을 차량에서 탈거해 작업대에 올리는 과정부터 진행했습니다. 엔진과 연결되는 전면부는 장착 상태에서 접근하기 어려워 탈거 후 분해했습니다. 미션을 내리는 작업과 변속기 전체 교환은 서로 다릅니다.",
+      "cause": "",
+      "repair_process": "미션 앞쪽을 열고 펌프 부품을 분리했습니다. 분리한 펌프 부품과 준비한 부품, 하부를 열어 밸브바디가 드러난 모습을 사진으로 남겼습니다. 이번 차량의 입고 이유는 변속충격이 아닌 미션오일 누유였습니다.",
+      "replaced_parts": "",
+      "work_summary": "이번 기록은 미션오일 누유에 따른 탈거·분해 수리 과정입니다. 오일 보충만으로 누유 원인이 없어지는 것은 아니므로, 발견한 위치와 사진, 최근 정비 이력을 알려주시면 점검에 도움이 됩니다. 차량을 확인한 뒤 필요한 수리 범위와 견적을 안내합니다.",
+      "detailed_content": "변속 이상 없이 미션오일 누유로 입고\n\n제네시스 EQ900이 미션오일 누유로 입고됐습니다. 이번 차량에는 별도의 변속 불량이나 변속충격이 없었습니다. 주행에 큰 불편이 없는 경우에도 누유 위치와 오일 종류를 확인해 필요한 작업 범위를 정해야 합니다.\n\n미션을 내려 전면부에 접근\n\n이번 작업은 오토미션을 차량에서 탈거해 작업대에 올리는 과정부터 진행했습니다. 엔진과 연결되는 전면부는 장착 상태에서 접근하기 어려워 탈거 후 분해했습니다. 미션을 내리는 작업과 변속기 전체 교환은 서로 다릅니다.\n\n펌프 부품과 미션 내부 확인\n\n미션 앞쪽을 열고 펌프 부품을 분리했습니다. 분리한 펌프 부품과 준비한 부품, 하부를 열어 밸브바디가 드러난 모습을 사진으로 남겼습니다. 이번 차량의 입고 이유는 변속충격이 아닌 미션오일 누유였습니다.\n\n누유 상담 시 확인할 내용\n\n이번 기록은 미션오일 누유에 따른 탈거·분해 수리 과정입니다. 오일 보충만으로 누유 원인이 없어지는 것은 아니므로, 발견한 위치와 사진, 최근 정비 이력을 알려주시면 점검에 도움이 됩니다. 차량을 확인한 뒤 필요한 수리 범위와 견적을 안내합니다.",
+      "content_html": "<h2>변속 이상 없이 미션오일 누유로 입고</h2><p>제네시스 EQ900이 미션오일 누유로 입고됐습니다. 이번 차량에는 별도의 변속 불량이나 변속충격이 없었습니다. 주행에 큰 불편이 없는 경우에도 누유 위치와 오일 종류를 확인해 필요한 작업 범위를 정해야 합니다.</p><figure><img src=\"/blog-imports/224511798745/04.jpg\" alt=\"EQ900 차량 하부와 미션 장착 부위\" loading=\"lazy\" /><figcaption>EQ900 차량 하부와 미션 장착 부위</figcaption></figure><h2>미션을 내려 전면부에 접근</h2><p>이번 작업은 오토미션을 차량에서 탈거해 작업대에 올리는 과정부터 진행했습니다. 엔진과 연결되는 전면부는 장착 상태에서 접근하기 어려워 탈거 후 분해했습니다. 미션을 내리는 작업과 변속기 전체 교환은 서로 다릅니다.</p><figure><img src=\"/blog-imports/224511798745/05.jpg\" alt=\"차량에서 분리해 작업대에 올린 EQ900 미션\" loading=\"lazy\" /><figcaption>차량에서 분리해 작업대에 올린 EQ900 미션</figcaption></figure><figure><img src=\"/blog-imports/224511798745/06.jpg\" alt=\"미션 탈거 후 엔진과 연결되던 자리\" loading=\"lazy\" /><figcaption>미션 탈거 후 엔진과 연결되던 자리</figcaption></figure><h2>펌프 부품과 미션 내부 확인</h2><p>미션 앞쪽을 열고 펌프 부품을 분리했습니다. 분리한 펌프 부품과 준비한 부품, 하부를 열어 밸브바디가 드러난 모습을 사진으로 남겼습니다. 이번 차량의 입고 이유는 변속충격이 아닌 미션오일 누유였습니다.</p><figure><img src=\"/blog-imports/224511798745/07.jpg\" alt=\"미션 전면부와 분리한 펌프 부품\" loading=\"lazy\" /><figcaption>미션 전면부와 분리한 펌프 부품</figcaption></figure><figure><img src=\"/blog-imports/224511798745/10.jpg\" alt=\"분해 과정에서 드러난 밸브바디\" loading=\"lazy\" /><figcaption>분해 과정에서 드러난 밸브바디</figcaption></figure><h2>누유 상담 시 확인할 내용</h2><p>이번 기록은 미션오일 누유에 따른 탈거·분해 수리 과정입니다. 오일 보충만으로 누유 원인이 없어지는 것은 아니므로, 발견한 위치와 사진, 최근 정비 이력을 알려주시면 점검에 도움이 됩니다. 차량을 확인한 뒤 필요한 수리 범위와 견적을 안내합니다.</p><figure><img src=\"/blog-imports/224511798745/11.jpg\" alt=\"미션 앞쪽에 장착되는 토크컨버터\" loading=\"lazy\" /><figcaption>미션 앞쪽에 장착되는 토크컨버터</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224511798745\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224511798745/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "제네시스",
+        "EQ900"
+      ],
+      "symptom_tags": [
+        "미션오일 누유"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록",
+        "EQ900"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224511798745",
+      "created_at": "2026-12-10T23:58:50+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "EQ900 미션오일 누유 수리·오토미션 탈거와 전면부 분해",
+      "seo_description": "제네시스 EQ900이 미션오일 누유로 입고됐습니다. 이번 차량에는 별도의 변속 불량이나 변속충격이 없었습니다. 주행에 큰 불편이 없는 경우에도 누유 위치와 오일 종류를 확인해 필요한 작업 범위를 정해야 합니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224507247560",
+      "url": "https://blog.naver.com/koreaautolife/224507247560",
+      "title": "말리부 변속 불량·변속충격, 미션을 열어 확인한 내부 모습 | 부산 코리아오토미션",
+      "publishedAt": "2026-12-07T14:54:33+09:00",
+      "editorNote": "2026-12-11 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDdfOTIg/MDAxNzk2NjA5MjI3MDY3.UC4Tl5PVxsr5G2d70pwc9yvWXFqNahX6IASnIpvzpFEg.6ZAz6B2sldyRInnu5AM6EAJLFVT_9hXhPGaoVu136G0g.JPEG/SE-80a4bcad-29ba-4867-bda0-e1f61d8af348.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224507247560/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDdfMjI0/MDAxNzk2NjA5MTU0NTgy.yc0qj0orzkT5T1Gj_3WnHZyFZobSqZ0uFDaVGQoZK8Ug.XXL09DiiLOfwycaolTeY7YHXbguIGRzqJdHtYduPTk0g.JPEG/20261201_151759.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224507247560/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDdfMTA0/MDAxNzk2NjA5MTU0OTEz.PUV_ov2sI7DWgO8xkiDUwSLtdWoXFwl62PwwjMkurYsg.O5BNwXaIEzQ6W5BrqCOowP8ES0Q0HT6fEsnlHKZPYNgg.JPEG/20261202_144223.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224507247560/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDdfMjc5/MDAxNzk2NjA5MTU2MDE3.dFZcFX24X0f9LrBBRBhjEsedXCjoEcLHLOuBFWnjyY4g.ykqdjR2I6k0qnPJ7__AkdwsFFBUsISCPK4V-_Y67DEYg.JPEG/20261202_160202.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224507247560/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDdfMTM0/MDAxNzk2NjA5MTU2NTA4.AXOAUslpfAZw_GaSlbHmWwDcO2dfW1CtNe-hgD9Tamsg.Fc9bpW7zjPc5u3waMBfAxFJHPIWr9RLy--7TnEhh2akg.JPEG/20261202_175007.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224507247560/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDdfMTU5/MDAxNzk2NjA5MTU2Nzk5.O4KRy-y1DnTAF56lWgvCYjwsN-U2xqhqI6WjJrU4UB0g.kVEiUmbQJp5thRPlxTB-E5vzXmCbrqbgeiK1tYrh0RYg.JPEG/20261203_105920.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224507247560/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDdfMjk4/MDAxNzk2NjA5MTU4MDEz.OHl2fFfOBIJ-FSJgqFRy7tM3xW2W0kFMbltEMBN-Lk0g.FtxWIAae9FBA7R6p32lbp_SUbUx_1OSm6XzVj1ydb-Yg.JPEG/20261203_121415.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224507247560/11.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "3f024a47-89a7-4774-9e1b-1682b577fc54",
+      "slug": "naver-224507247560",
+      "title": "말리부 변속 불량·변속충격 수리·오토미션 분해 정비",
+      "subtitle": "주행거리 161,531km의 쉐보레 말리부가 변속 불량과 변속충격으로 입고됐습니다. 기어가 매끄럽게 바뀌지 않고 변속 시 충격이 전해지는 상태였습니다. 차량 상태를 확인하고 오토미션 분해 수리를 진행했습니다.",
+      "excerpt": "주행거리 161,531km의 쉐보레 말리부가 변속 불량과 변속충격으로 입고됐습니다. 기어가 매끄럽게 바뀌지 않고 변속 시 충격이 전해지는 상태였습니다. 차량 상태를 확인하고 오토미션 분해 수리를 진행했습니다.",
+      "vehicle_brand": "쉐보레",
+      "manufacturer": "쉐보레",
+      "vehicle_model": "말리부",
+      "model_year": "",
+      "mileage": "161,531km",
+      "fuel_type": "",
+      "transmission_type": "",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "주행거리 161,531km의 쉐보레 말리부가 변속 불량과 변속충격으로 입고됐습니다. 기어가 매끄럽게 바뀌지 않고 변속 시 충격이 전해지는 상태였습니다. 차량 상태를 확인하고 오토미션 분해 수리를 진행했습니다.",
+      "diagnosis": "탈거한 미션을 분해해 클러치와 플레이트, 기어와 축, 씰 등 내부 부품의 상태를 확인했습니다. 사진에는 분해한 부품과 준비한 부품이 함께 기록돼 있습니다. 표면의 색상만으로 고장 원인을 정하지 않고 마모·변형·파손 등 실제 상태를 함께 살펴봅니다.",
+      "cause": "",
+      "repair_process": "내부에서 형상이 무너진 부품과 필터 주변 오염·이물질이 확인됐습니다. 파손 부위뿐 아니라 함께 영향을 받은 부분을 살피는 과정입니다. 증상만으로 교환 부품을 미리 정하기보다, 분해 후 확인한 상태를 바탕으로 정비 범위를 정합니다.",
+      "replaced_parts": "",
+      "work_summary": "미션 분해 수리 후 입고 당시의 변속 불량과 변속충격이 해소된 것을 확인했습니다. 이번 차량의 작업 결과이며, 모든 말리부의 같은 증상이 동일 부품에서 발생하는 것은 아닙니다. 상담하실 때 냉간·열간 여부, 전진·후진 중 불편한 상황과 경고등을 함께 알려주세요. 작업 범위와 비용은 점검 후 안내합니다.",
+      "detailed_content": "16만 km 말리부의 변속 불량과 충격\n\n주행거리 161,531km의 쉐보레 말리부가 변속 불량과 변속충격으로 입고됐습니다. 기어가 매끄럽게 바뀌지 않고 변속 시 충격이 전해지는 상태였습니다. 차량 상태를 확인하고 오토미션 분해 수리를 진행했습니다.\n\n미션을 분해해 내부 부품 확인\n\n탈거한 미션을 분해해 클러치와 플레이트, 기어와 축, 씰 등 내부 부품의 상태를 확인했습니다. 사진에는 분해한 부품과 준비한 부품이 함께 기록돼 있습니다. 표면의 색상만으로 고장 원인을 정하지 않고 마모·변형·파손 등 실제 상태를 함께 살펴봅니다.\n\n파손 부품과 필터 주변 이물질\n\n내부에서 형상이 무너진 부품과 필터 주변 오염·이물질이 확인됐습니다. 파손 부위뿐 아니라 함께 영향을 받은 부분을 살피는 과정입니다. 증상만으로 교환 부품을 미리 정하기보다, 분해 후 확인한 상태를 바탕으로 정비 범위를 정합니다.\n\n수리 후 변속 상태 확인\n\n미션 분해 수리 후 입고 당시의 변속 불량과 변속충격이 해소된 것을 확인했습니다. 이번 차량의 작업 결과이며, 모든 말리부의 같은 증상이 동일 부품에서 발생하는 것은 아닙니다. 상담하실 때 냉간·열간 여부, 전진·후진 중 불편한 상황과 경고등을 함께 알려주세요. 작업 범위와 비용은 점검 후 안내합니다.",
+      "content_html": "<h2>16만 km 말리부의 변속 불량과 충격</h2><p>주행거리 161,531km의 쉐보레 말리부가 변속 불량과 변속충격으로 입고됐습니다. 기어가 매끄럽게 바뀌지 않고 변속 시 충격이 전해지는 상태였습니다. 차량 상태를 확인하고 오토미션 분해 수리를 진행했습니다.</p><figure><img src=\"/blog-imports/224507247560/02.jpg\" alt=\"말리부 입고 당시 계기판\" loading=\"lazy\" /><figcaption>말리부 입고 당시 계기판</figcaption></figure><h2>미션을 분해해 내부 부품 확인</h2><p>탈거한 미션을 분해해 클러치와 플레이트, 기어와 축, 씰 등 내부 부품의 상태를 확인했습니다. 사진에는 분해한 부품과 준비한 부품이 함께 기록돼 있습니다. 표면의 색상만으로 고장 원인을 정하지 않고 마모·변형·파손 등 실제 상태를 함께 살펴봅니다.</p><figure><img src=\"/blog-imports/224507247560/03.jpg\" alt=\"말리부 오토미션을 분해해 펼친 내부 부품\" loading=\"lazy\" /><figcaption>말리부 오토미션을 분해해 펼친 내부 부품</figcaption></figure><figure><img src=\"/blog-imports/224507247560/04.jpg\" alt=\"분해 부품과 정비용 준비 부품\" loading=\"lazy\" /><figcaption>분해 부품과 정비용 준비 부품</figcaption></figure><h2>파손 부품과 필터 주변 이물질</h2><p>내부에서 형상이 무너진 부품과 필터 주변 오염·이물질이 확인됐습니다. 파손 부위뿐 아니라 함께 영향을 받은 부분을 살피는 과정입니다. 증상만으로 교환 부품을 미리 정하기보다, 분해 후 확인한 상태를 바탕으로 정비 범위를 정합니다.</p><figure><img src=\"/blog-imports/224507247560/06.jpg\" alt=\"미션 내부에서 분리한 파손 부품\" loading=\"lazy\" /><figcaption>미션 내부에서 분리한 파손 부품</figcaption></figure><figure><img src=\"/blog-imports/224507247560/07.jpg\" alt=\"필터 주변 오염과 이물질\" loading=\"lazy\" /><figcaption>필터 주변 오염과 이물질</figcaption></figure><h2>수리 후 변속 상태 확인</h2><p>미션 분해 수리 후 입고 당시의 변속 불량과 변속충격이 해소된 것을 확인했습니다. 이번 차량의 작업 결과이며, 모든 말리부의 같은 증상이 동일 부품에서 발생하는 것은 아닙니다. 상담하실 때 냉간·열간 여부, 전진·후진 중 불편한 상황과 경고등을 함께 알려주세요. 작업 범위와 비용은 점검 후 안내합니다.</p><figure><img src=\"/blog-imports/224507247560/11.jpg\" alt=\"말리부 미션 본체와 토크컨버터 정비 사진\" loading=\"lazy\" /><figcaption>말리부 미션 본체와 토크컨버터 정비 사진</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224507247560\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224507247560/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "쉐보레",
+        "말리부"
+      ],
+      "symptom_tags": [
+        "변속 불량",
+        "변속충격"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록",
+        "말리부"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224507247560",
+      "created_at": "2026-12-07T14:54:33+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "말리부 변속 불량·변속충격 수리·오토미션 분해 정비",
+      "seo_description": "주행거리 161,531km의 쉐보레 말리부가 변속 불량과 변속충격으로 입고됐습니다. 기어가 매끄럽게 바뀌지 않고 변속 시 충격이 전해지는 상태였습니다. 차량 상태를 확인하고 오토미션 분해 수리를 진행했습니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224505045632",
+      "url": "https://blog.naver.com/koreaautolife/224505045632",
+      "title": "봉고3 EV 완속충전이 안 될 때, OBC 수리로 해결한 사례 | 부산 코리아오토미션",
+      "publishedAt": "2026-12-05T14:10:27+09:00",
+      "editorNote": "2026-12-11 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDVfOTgg/MDAxNzk2NDQ1NDY2NTc5.aVTyW-7g57oaDYWDP6qefG4jzdzlFBsHnHZ8pdWe8Tsg.0HeZiAZ26jsFV4112wXauYpQLuvN_IS9b2k71R_C7hUg.JPEG/SE-220ca1a6-c737-42f8-bbfd-df44d8d71115.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224505045632/11.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDVfNyAg/MDAxNzk2NDQ1MjgwOTA5.YqNEiYouKCi4n3hHxhS5IMqLtzdLuS9s48fybLysDTUg.aJHUiNZmbf4m2ZGxOyR2beXmUoixb5DbGJySb2gyykUg.JPEG/1796366888045.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224505045632/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDVfMTEz/MDAxNzk2NDQ1MjgxODU1.wS05BF3DkYvoKjG6I5Jmb8QO82KzImtJdWF9AI7FJf0g.qrMKNusEDpfNlxZZ0yz9EXAxcNTH_qhqnL-Ciz4DYs0g.JPEG/20261201_141841.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224505045632/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDVfNzEg/MDAxNzk2NDQ1MjgyODEx.qS9w70Ijhbkf7wYTDwdLrzAa2glp0hIpq02wl1sJn5Mg.lC3BkDrx2slw1Vzy3n46FlXlPKys35O5iTEVMK22dugg.JPEG/20261201_142159.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224505045632/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDVfMjYz/MDAxNzk2NDQ1MzEyNTY5.CuAud5eDmhEK29DLXAtYNFEPJZpdkwpAJ-yNVEdYUIIg.TYXp3m7Ky-Nop6782kTXzH-SmANubTlRuZbBCJRODa0g.JPEG/SE-609db448-90c6-4cb8-952e-f1e5a62fe7cd.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224505045632/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDVfMzYg/MDAxNzk2NDQ1MzE1MDYz.vNzpQs5BpqjOII9BfgFQLgZzGRN6W_7Q9dUmqQREUEsg.JSJLq9EEOnOr_JrRyf8VVdlasusGLIPHG88XH5x6LE4g.JPEG/SE-5b232fea-a7b3-4991-b6c7-68440ed2f472.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224505045632/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDVfNjQg/MDAxNzk2NDQ1Mjc5ODE5.UN-n31gqjOBZCySa_Tq96DYLlvcwGbBFv9sBfa__l8Ig.kgH5d5xpUbgnq_FaVlcKpanCpd7ZktxfvhTGNz0bhFkg.JPEG/20261204_154224.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224505045632/10.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "049bdcec-0738-4787-bcf1-aa872a0c60dd",
+      "slug": "naver-224505045632",
+      "title": "봉고3 EV 완속충전 불량 수리·OBC 탈거와 재장착",
+      "subtitle": "기아 봉고3 EV가 완속충전 불량으로 입고됐습니다. 계기판에 기록된 주행거리는 153,372km였습니다. 이번 사례는 주행 모터나 감속기 소음 수리가 아니라, 완속충전에 관여하는 OBC 수리입니다.",
+      "excerpt": "기아 봉고3 EV가 완속충전 불량으로 입고됐습니다. 계기판에 기록된 주행거리는 153,372km였습니다. 이번 사례는 주행 모터나 감속기 소음 수리가 아니라, 완속충전에 관여하는 OBC 수리입니다.",
+      "vehicle_brand": "기아",
+      "manufacturer": "기아",
+      "vehicle_model": "봉고3 EV",
+      "model_year": "",
+      "mileage": "153,372km",
+      "fuel_type": "전기",
+      "transmission_type": "",
+      "service_id": "46075053-2135-413a-bd86-88fe85803a35",
+      "service_category": "전기차 수리",
+      "symptoms": "기아 봉고3 EV가 완속충전 불량으로 입고됐습니다. 계기판에 기록된 주행거리는 153,372km였습니다. 이번 사례는 주행 모터나 감속기 소음 수리가 아니라, 완속충전에 관여하는 OBC 수리입니다.",
+      "diagnosis": "차량 하부와 실내 작업구 쪽에서 OBC와 주변 연결부에 접근했습니다. 주변 배선과 배관을 분리해 부품을 탈거하는 과정을 기록했습니다. OBC는 완속충전기의 교류 전기를 배터리 충전에 필요한 직류 전기로 바꾸는 차량 내 충전 장치입니다.",
+      "cause": "",
+      "repair_process": "차량에서 OBC를 분리해 수리한 뒤 다시 장착했습니다. 충전 장치는 외관만으로 작동 상태를 판단할 수 없습니다. 이번 차량은 OBC 수리를 진행한 뒤 충전 기능을 다시 확인했습니다.",
+      "replaced_parts": "OBC 수리",
+      "work_summary": "OBC 수리와 재조립 후 완속충전이 정상으로 돌아왔습니다. 같은 충전 불량이라도 충전기·케이블·설정·차량 부품 등 원인이 다를 수 있습니다. 상담 시 완속과 급속 중 어느 쪽에서 문제인지, 다른 충전기에서도 반복되는지, 표시된 경고 문구를 알려주세요. 차량 상태와 고장 범위를 확인해 수리 가능 여부와 비용을 안내합니다.",
+      "detailed_content": "완속충전이 되지 않아 입고한 봉고3 EV\n\n기아 봉고3 EV가 완속충전 불량으로 입고됐습니다. 계기판에 기록된 주행거리는 153,372km였습니다. 이번 사례는 주행 모터나 감속기 소음 수리가 아니라, 완속충전에 관여하는 OBC 수리입니다.\n\n하부와 실내 작업구에서 부품 접근\n\n차량 하부와 실내 작업구 쪽에서 OBC와 주변 연결부에 접근했습니다. 주변 배선과 배관을 분리해 부품을 탈거하는 과정을 기록했습니다. OBC는 완속충전기의 교류 전기를 배터리 충전에 필요한 직류 전기로 바꾸는 차량 내 충전 장치입니다.\n\nOBC 탈거 후 수리와 재조립\n\n차량에서 OBC를 분리해 수리한 뒤 다시 장착했습니다. 충전 장치는 외관만으로 작동 상태를 판단할 수 없습니다. 이번 차량은 OBC 수리를 진행한 뒤 충전 기능을 다시 확인했습니다.\n\n완속충전 정상 작동 확인\n\nOBC 수리와 재조립 후 완속충전이 정상으로 돌아왔습니다. 같은 충전 불량이라도 충전기·케이블·설정·차량 부품 등 원인이 다를 수 있습니다. 상담 시 완속과 급속 중 어느 쪽에서 문제인지, 다른 충전기에서도 반복되는지, 표시된 경고 문구를 알려주세요. 차량 상태와 고장 범위를 확인해 수리 가능 여부와 비용을 안내합니다.",
+      "content_html": "<h2>완속충전이 되지 않아 입고한 봉고3 EV</h2><p>기아 봉고3 EV가 완속충전 불량으로 입고됐습니다. 계기판에 기록된 주행거리는 153,372km였습니다. 이번 사례는 주행 모터나 감속기 소음 수리가 아니라, 완속충전에 관여하는 OBC 수리입니다.</p><figure><img src=\"/blog-imports/224505045632/02.jpg\" alt=\"봉고3 EV 입고 당시 계기판\" loading=\"lazy\" /><figcaption>봉고3 EV 입고 당시 계기판</figcaption></figure><h2>하부와 실내 작업구에서 부품 접근</h2><p>차량 하부와 실내 작업구 쪽에서 OBC와 주변 연결부에 접근했습니다. 주변 배선과 배관을 분리해 부품을 탈거하는 과정을 기록했습니다. OBC는 완속충전기의 교류 전기를 배터리 충전에 필요한 직류 전기로 바꾸는 차량 내 충전 장치입니다.</p><figure><img src=\"/blog-imports/224505045632/03.jpg\" alt=\"봉고3 EV 하부에서 진행한 탈거 작업\" loading=\"lazy\" /><figcaption>봉고3 EV 하부에서 진행한 탈거 작업</figcaption></figure><figure><img src=\"/blog-imports/224505045632/06.jpg\" alt=\"실내 작업구에서 접근한 충전 장치\" loading=\"lazy\" /><figcaption>실내 작업구에서 접근한 충전 장치</figcaption></figure><h2>OBC 탈거 후 수리와 재조립</h2><p>차량에서 OBC를 분리해 수리한 뒤 다시 장착했습니다. 충전 장치는 외관만으로 작동 상태를 판단할 수 없습니다. 이번 차량은 OBC 수리를 진행한 뒤 충전 기능을 다시 확인했습니다.</p><figure><img src=\"/blog-imports/224505045632/07.jpg\" alt=\"차량에서 탈거한 봉고3 EV OBC\" loading=\"lazy\" /><figcaption>차량에서 탈거한 봉고3 EV OBC</figcaption></figure><figure><img src=\"/blog-imports/224505045632/09.jpg\" alt=\"수리 과정의 OBC와 연결부\" loading=\"lazy\" /><figcaption>수리 과정의 OBC와 연결부</figcaption></figure><h2>완속충전 정상 작동 확인</h2><p>OBC 수리와 재조립 후 완속충전이 정상으로 돌아왔습니다. 같은 충전 불량이라도 충전기·케이블·설정·차량 부품 등 원인이 다를 수 있습니다. 상담 시 완속과 급속 중 어느 쪽에서 문제인지, 다른 충전기에서도 반복되는지, 표시된 경고 문구를 알려주세요. 차량 상태와 고장 범위를 확인해 수리 가능 여부와 비용을 안내합니다.</p><figure><img src=\"/blog-imports/224505045632/10.jpg\" alt=\"OBC와 주변 부품 재조립 과정\" loading=\"lazy\" /><figcaption>OBC와 주변 부품 재조립 과정</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224505045632\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224505045632/11.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "기아",
+        "봉고3 EV"
+      ],
+      "symptom_tags": [
+        "완속충전 불량",
+        "충전 불량"
+      ],
+      "general_tags": [
+        "전기차 수리",
+        "블로그 정비 기록",
+        "봉고3 EV"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224505045632",
+      "created_at": "2026-12-05T14:10:27+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "봉고3 EV 완속충전 불량 수리·OBC 탈거와 재장착",
+      "seo_description": "기아 봉고3 EV가 완속충전 불량으로 입고됐습니다. 계기판에 기록된 주행거리는 153,372km였습니다. 이번 사례는 주행 모터나 감속기 소음 수리가 아니라, 완속충전에 관여하는 OBC 수리입니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224503954123",
+      "url": "https://blog.naver.com/koreaautolife/224503954123",
+      "title": "부산 폭스바겐 뉴비틀 디젤 흡기클리닝, 디젤차량 관리",
+      "publishedAt": "2026-12-04T14:13:58+09:00",
+      "editorNote": "2026-12-11 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDRfMjQ2/MDAxNzk2MzQ3MTExODY0.8cq5psPww526azSLM6ZqUIKd3A6acnoqNNI_yIV0514g.OpPZ870qNNw9ycAstC70iwA4C9qOtQFpwGQb6U-Ajt0g.JPEG/SE-8a007f88-1ae1-4f72-af92-b499074f0f81.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224503954123/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDRfMTQx/MDAxNzk2MzQ3MDU2NjY3.Md3ug9n532qQ6SMUpAmp3rrrI124hxkt30DJsd_K9oYg.DDMbcRVOAuiHvFpXM51is93Rokvi5i-UTr8BO-Vb6F4g.JPEG/20261128_115403.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224503954123/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDRfMjIg/MDAxNzk2MzQ3MDU1NTUx.n7RSRf38nJ_IoXB8E90jA8ANZxgbmT16SIKqyDr36AIg._xVsNij8yU5mVqVYSJytvgUFoqp972CBKH2HC-xBuFAg.JPEG/20261128_115353.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224503954123/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDRfMjU1/MDAxNzk2MzQ3MDU1OTk4.iYyuThl4fypsE7BmLw-rMlv91IsjFVv6Ierl9j-jJ5Ag.3iW_zWe5SbsXtf7zFhTBfPUJzznM6jKMvf_nU9tH8AMg.JPEG/20261128_115359.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224503954123/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDRfMTk4/MDAxNzk2MzQ3MDU2NjU3.jM5uvHYCRFQxQjvfhn2zkzcWTh3A96LGr8AXF9nu-O8g.M4sBGe6Vu7H9jcvpSp7F1T83E09T7-wSd9lkiLR6mVIg.JPEG/20261128_133557.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224503954123/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDRfNjcg/MDAxNzk2MzQ3MDU1MTc3.52Dj4EunphDY6UvpkXSV1QMg9L44KjV8Yq5B3kzmZh8g.Vfue5WmfaCqtWo0VXlNT3Ay6cA8fVBBuuDaMPANNA30g.JPEG/20261128_133603.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224503954123/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDRfMTM3/MDAxNzk2MzQ3MDU1NzE0.brVILzzw-7YFYzA_m06W5baG_2jqD37vOswZ8JQr0fYg.Lxcr0lpXFw9xI8JCPKAKHhm2YOnYSPPu6vYnqs11Ciwg.JPEG/20261128_140856.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224503954123/10.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "d7542a53-0e3c-4bf4-965d-6c62d2867fde",
+      "slug": "naver-224503954123",
+      "title": "뉴비틀 디젤 흡기클리닝·스로틀바디와 흡기매니폴드 세척",
+      "subtitle": "폭스바겐 뉴비틀 디젤 차량이 흡기클리닝을 위해 방문했습니다. 특별한 고장 증상이나 출력 저하 때문이 아니라 관리 시기에 맞춘 작업입니다. 이번 작업은 스로틀바디와 흡기매니폴드, 엔진 쪽 흡기 통로의 누적 오염을 정리하는 흡기클리닝입니다.",
+      "excerpt": "폭스바겐 뉴비틀 디젤 차량이 흡기클리닝을 위해 방문했습니다. 특별한 고장 증상이나 출력 저하 때문이 아니라 관리 시기에 맞춘 작업입니다. 이번 작업은 스로틀바디와 흡기매니폴드, 엔진 쪽 흡기 통로의 누적 오염을 정리하는 흡기클리닝입니다.",
+      "vehicle_brand": "폭스바겐",
+      "manufacturer": "폭스바겐",
+      "vehicle_model": "뉴비틀",
+      "model_year": "",
+      "mileage": "",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "48e02a71-0e47-43c3-803f-dadf181d7cd1",
+      "service_category": "흡기 클리닝",
+      "symptoms": "폭스바겐 뉴비틀 디젤 차량이 흡기클리닝을 위해 방문했습니다. 특별한 고장 증상이나 출력 저하 때문이 아니라 관리 시기에 맞춘 작업입니다. 이번 작업은 스로틀바디와 흡기매니폴드, 엔진 쪽 흡기 통로의 누적 오염을 정리하는 흡기클리닝입니다.",
+      "diagnosis": "흡기 부품을 탈거하고 스로틀바디, 흡기매니폴드, 엔진 쪽 흡기 포트의 오염 상태를 확인했습니다. 스로틀 원판과 축 주변에는 두꺼운 카본이 붙어 있었습니다. 매니폴드를 분리하자 엔진 쪽 공기 통로의 오염도 드러났습니다.",
+      "cause": "",
+      "repair_process": "탈거한 매니폴드와 엔진 쪽 통로, 스로틀바디의 누적 오염을 정리했습니다. 겉면의 광택보다 공기가 지나는 통로에 남은 카본을 확인하는 작업입니다. 에어필터 교환만으로 내부에 이미 쌓인 카본까지 제거되는 것은 아닙니다.",
+      "replaced_parts": "",
+      "work_summary": "세척한 부품을 장착하고 탈거했던 배관과 연결부를 다시 조립했습니다. 클리닝을 마친 흡기 통로와 부품의 상태를 사진으로 남겼습니다. 흡기 관리 상담 시 차종과 주행거리, 이전 클리닝 이력을 알려주세요. 경고등이나 출력 저하가 있다면 클리닝부터 결정하지 않고 원인을 먼저 확인합니다.",
+      "detailed_content": "관리 시기에 맞춰 방문한 뉴비틀 디젤\n\n폭스바겐 뉴비틀 디젤 차량이 흡기클리닝을 위해 방문했습니다. 특별한 고장 증상이나 출력 저하 때문이 아니라 관리 시기에 맞춘 작업입니다. 이번 작업은 스로틀바디와 흡기매니폴드, 엔진 쪽 흡기 통로의 누적 오염을 정리하는 흡기클리닝입니다.\n\n흡기매니폴드와 엔진 흡기 포트 확인\n\n흡기 부품을 탈거하고 스로틀바디, 흡기매니폴드, 엔진 쪽 흡기 포트의 오염 상태를 확인했습니다. 스로틀 원판과 축 주변에는 두꺼운 카본이 붙어 있었습니다. 매니폴드를 분리하자 엔진 쪽 공기 통로의 오염도 드러났습니다.\n\n흡기 통로와 스로틀바디 클리닝\n\n탈거한 매니폴드와 엔진 쪽 통로, 스로틀바디의 누적 오염을 정리했습니다. 겉면의 광택보다 공기가 지나는 통로에 남은 카본을 확인하는 작업입니다. 에어필터 교환만으로 내부에 이미 쌓인 카본까지 제거되는 것은 아닙니다.\n\n부품과 연결부 재조립\n\n세척한 부품을 장착하고 탈거했던 배관과 연결부를 다시 조립했습니다. 클리닝을 마친 흡기 통로와 부품의 상태를 사진으로 남겼습니다. 흡기 관리 상담 시 차종과 주행거리, 이전 클리닝 이력을 알려주세요. 경고등이나 출력 저하가 있다면 클리닝부터 결정하지 않고 원인을 먼저 확인합니다.",
+      "content_html": "<h2>관리 시기에 맞춰 방문한 뉴비틀 디젤</h2><p>폭스바겐 뉴비틀 디젤 차량이 흡기클리닝을 위해 방문했습니다. 특별한 고장 증상이나 출력 저하 때문이 아니라 관리 시기에 맞춘 작업입니다. 이번 작업은 스로틀바디와 흡기매니폴드, 엔진 쪽 흡기 통로의 누적 오염을 정리하는 흡기클리닝입니다.</p><figure><img src=\"/blog-imports/224503954123/04.jpg\" alt=\"스로틀바디 내부에 쌓인 카본\" loading=\"lazy\" /><figcaption>스로틀바디 내부에 쌓인 카본</figcaption></figure><h2>흡기매니폴드와 엔진 흡기 포트 확인</h2><p>흡기 부품을 탈거하고 스로틀바디, 흡기매니폴드, 엔진 쪽 흡기 포트의 오염 상태를 확인했습니다. 스로틀 원판과 축 주변에는 두꺼운 카본이 붙어 있었습니다. 매니폴드를 분리하자 엔진 쪽 공기 통로의 오염도 드러났습니다.</p><figure><img src=\"/blog-imports/224503954123/05.jpg\" alt=\"흡기매니폴드를 탈거한 엔진 쪽 통로\" loading=\"lazy\" /><figcaption>흡기매니폴드를 탈거한 엔진 쪽 통로</figcaption></figure><figure><img src=\"/blog-imports/224503954123/07.jpg\" alt=\"탈거한 뉴비틀 흡기매니폴드\" loading=\"lazy\" /><figcaption>탈거한 뉴비틀 흡기매니폴드</figcaption></figure><h2>흡기 통로와 스로틀바디 클리닝</h2><p>탈거한 매니폴드와 엔진 쪽 통로, 스로틀바디의 누적 오염을 정리했습니다. 겉면의 광택보다 공기가 지나는 통로에 남은 카본을 확인하는 작업입니다. 에어필터 교환만으로 내부에 이미 쌓인 카본까지 제거되는 것은 아닙니다.</p><figure><img src=\"/blog-imports/224503954123/08.jpg\" alt=\"클리닝을 진행한 흡기매니폴드와 엔진 쪽 접합면\" loading=\"lazy\" /><figcaption>클리닝을 진행한 흡기매니폴드와 엔진 쪽 접합면</figcaption></figure><figure><img src=\"/blog-imports/224503954123/09.jpg\" alt=\"클리닝을 마친 스로틀바디\" loading=\"lazy\" /><figcaption>클리닝을 마친 스로틀바디</figcaption></figure><h2>부품과 연결부 재조립</h2><p>세척한 부품을 장착하고 탈거했던 배관과 연결부를 다시 조립했습니다. 클리닝을 마친 흡기 통로와 부품의 상태를 사진으로 남겼습니다. 흡기 관리 상담 시 차종과 주행거리, 이전 클리닝 이력을 알려주세요. 경고등이나 출력 저하가 있다면 클리닝부터 결정하지 않고 원인을 먼저 확인합니다.</p><figure><img src=\"/blog-imports/224503954123/10.jpg\" alt=\"흡기 부품을 다시 조립한 뉴비틀 엔진룸\" loading=\"lazy\" /><figcaption>흡기 부품을 다시 조립한 뉴비틀 엔진룸</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224503954123\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224503954123/03.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "폭스바겐",
+        "뉴비틀"
+      ],
+      "symptom_tags": [
+        "흡기 카본",
+        "예방 관리"
+      ],
+      "general_tags": [
+        "흡기 클리닝",
+        "블로그 정비 기록",
+        "뉴비틀"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224503954123",
+      "created_at": "2026-12-04T14:13:58+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "뉴비틀 디젤 흡기클리닝·스로틀바디와 흡기매니폴드 세척",
+      "seo_description": "폭스바겐 뉴비틀 디젤 차량이 흡기클리닝을 위해 방문했습니다. 특별한 고장 증상이나 출력 저하 때문이 아니라 관리 시기에 맞춘 작업입니다. 이번 작업은 스로틀바디와 흡기매니폴드, 엔진 쪽 흡기 통로의 누적 오염을 정리하는 흡기클리닝입니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
   }
 ]
