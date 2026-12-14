@@ -3,7 +3,7 @@ import Link from "next/link";
 import { NaverConversionTracker } from "@/components/analytics/NaverConversionTracker";
 import { MarketingTracker } from "@/components/analytics/MarketingTracker";
 import { isBlogImportPreview } from "@/lib/works/blog-imports";
-import { Noto_Sans_KR } from "next/font/google";
+import "@fontsource-variable/noto-sans-kr";
 import "./globals.css";
 import { getSiteSettings } from "@/lib/data/content";
 import { getPublicImageUrl } from "@/lib/media";
@@ -13,13 +13,6 @@ import {
   buildOpeningHoursSpecification,
   formatBusinessHoursSummary,
 } from "@/components/ui/BusinessHours";
-
-const notoSansKr = Noto_Sans_KR({
-  variable: "--font-noto-sans-kr",
-  subsets: ["latin"],
-  weight: ["400", "500", "700", "900"],
-  display: "swap",
-});
 
 function toAbsoluteUrl(url: string | null | undefined): string | undefined {
   if (!url) return undefined;
@@ -116,7 +109,7 @@ export default async function RootLayout({
   };
 
   return (
-    <html lang="ko" className={`${notoSansKr.variable} h-full`}>
+    <html lang="ko" className="h-full">
       <head>
         <link
           rel="stylesheet"

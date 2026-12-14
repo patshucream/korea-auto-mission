@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  --font-noto-sans-kr: "Noto Sans KR Variable";
   /* Premium mono palette — black / charcoal / white */
   --black: #0a0a0a;
   --charcoal: #141414;
