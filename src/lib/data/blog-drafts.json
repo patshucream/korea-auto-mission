@@ -10760,5 +10760,541 @@
       "repair_duration": "",
       "warranty_info": ""
     }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224515593650",
+      "url": "https://blog.naver.com/koreaautolife/224515593650",
+      "title": "알페온 2단·6단 미션 슬립, 두 단수에 공통으로 쓰이는 부품은?",
+      "publishedAt": "2026-12-14T14:24:39+09:00",
+      "editorNote": "2026-12-14 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTRfMjI2/MDAxNzk3MjE3ODY5MjA2.OO9ffm4F99zwjz6key6OUxg-h0HQRvpJ2slG7TVDi5Ag.JyGq1eFi48LFpGsK2n4J177Zk6xGpCEPxMJXTOKXCHMg.JPEG/SE-977aa19c-40b0-4ae3-8a5c-f6eb682bfa81.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224515593650/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTRfMTcg/MDAxNzk3MjE3NzY4ODU2.DAkpvx-OTq7QkMneyVlRCrvH3I_pp5_bCAZhifv41A4g.-dufYT-dDIzD7BChV8z4-R1NVIsVklB88ObJIvUlGDog.JPEG/1796699608101.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224515593650/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTRfMjMg/MDAxNzk3MjE3NzY4NzQ1.MrOzhzPT1OOt4Llg7VnYXl2GO1XUjAsCetNtim_iWtkg.Q5T_DneSTPZEkAYjPiH80O3zoZvxPauiXCoig9B05y4g.JPEG/1796699601413.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224515593650/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTRfMTgz/MDAxNzk3MjE3NzY3NzY3.x-I4RRnYGvFBEJjjBVLUMGX3VoqC-oVsEaAbsjIakLEg.GaokXWOLndE8bEifQw3jHZ7jskGr2e40JYSsDcrlZtAg.JPEG/1796699600761.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224515593650/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTRfNSAg/MDAxNzk3MjE3NzY4OTQw.GeOJDWBfoz4G3s3QsYUk4YOzbOx0EFNKgiaEYJSXjKUg.TD_99UVMrCaOWfUQ_UoEpu5AhLh5WTnSja_X4n3GsoIg.JPEG/20261206_132847.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224515593650/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTRfMTUy/MDAxNzk3MjE3NzY2NjUx.xDPEgcag36xkGOcRrGyPrqGbcYZDmuC2yZr0tP7GyAYg._Vna_VozSouzrMqAW2sU4gt4WccJ3fiwxpjglEtPeOwg.JPEG/20261206_142120.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224515593650/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTRfMjY2/MDAxNzk3MjE3NzY2NDg0.mDbpHFzhudZs8lSCFbiuIehIXZfUqDwEiZZDPerYyisg.1y7VKoEIgfzWeOP6rjouE7GXjh5GvT6ScXQ39PCCEGcg.JPEG/20261206_145240.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224515593650/10.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "87df2280-98aa-4c72-b895-60a373f9c1e5",
+      "slug": "naver-224515593650",
+      "title": "알페온 2단·6단 미션 슬립 수리·클러치와 드럼 분해 점검",
+      "subtitle": "주행거리 209,939km의 알페온이 2단과 6단에서 심한 슬립을 보여 입고됐습니다. 출발 직후와 속도가 오른 뒤라는 서로 다른 주행 상황에서 나타난 증상입니다. 이번 작업은 오토미션을 탈거하고 분해해 내부 클러치와 드럼을 살펴보는 수리였습니다.",
+      "excerpt": "주행거리 209,939km의 알페온이 2단과 6단에서 심한 슬립을 보여 입고됐습니다. 출발 직후와 속도가 오른 뒤라는 서로 다른 주행 상황에서 나타난 증상입니다. 이번 작업은 오토미션을 탈거하고 분해해 내부 클러치와 드럼을 살펴보는 수리였습니다.",
+      "vehicle_brand": "한국GM",
+      "manufacturer": "한국GM",
+      "vehicle_model": "알페온",
+      "model_year": "",
+      "mileage": "209,939km",
+      "fuel_type": "",
+      "transmission_type": "",
+      "service_id": "db5f760d-5f1f-46a6-b5af-55de76659cbd",
+      "service_category": "오토미션 수리",
+      "symptoms": "주행거리 209,939km의 알페온이 2단과 6단에서 심한 슬립을 보여 입고됐습니다. 출발 직후와 속도가 오른 뒤라는 서로 다른 주행 상황에서 나타난 증상입니다. 이번 작업은 오토미션을 탈거하고 분해해 내부 클러치와 드럼을 살펴보는 수리였습니다.",
+      "diagnosis": "차량에서 미션을 내려 토크컨버터와 케이스를 확인했습니다. 토크컨버터는 엔진의 힘을 미션으로 넘기는 부품입니다. 차량과 미션을 분리한 뒤 작업대에서 케이스를 열어, 조립 상태에서는 가려져 있던 클러치와 드럼에 접근했습니다.",
+      "cause": "",
+      "repair_process": "이 미션의 2단과 6단에는 공통으로 작동하는 2–6 클러치가 있습니다. 두 단에서 함께 슬립이 나타나 클러치의 마찰면과 유압 계통을 함께 살펴보는 것이 중요했습니다. 분해한 디스크와 철판은 마모와 열 자국을 짝지어 보고, 판이 움직이는 드럼의 홈도 함께 확인하는 부분입니다.",
+      "replaced_parts": "",
+      "work_summary": "분리한 부품 중에는 테두리가 끊어진 갈색 링도 있었습니다. 파손된 부품과 슬립 증상의 관계는 장착 위치와 주변 클러치 상태를 함께 살펴 판단합니다. 비슷한 증상으로 상담하실 때는 첫 변속 때 헛도는지, 속도가 붙은 뒤 다시 가속할 때 RPM이 오르는지 알려주세요. 점검 후 필요한 작업 범위와 비용을 안내합니다.",
+      "detailed_content": "2단과 6단에서 심하게 미끄러진 알페온\n\n주행거리 209,939km의 알페온이 2단과 6단에서 심한 슬립을 보여 입고됐습니다. 출발 직후와 속도가 오른 뒤라는 서로 다른 주행 상황에서 나타난 증상입니다. 이번 작업은 오토미션을 탈거하고 분해해 내부 클러치와 드럼을 살펴보는 수리였습니다.\n\n미션 탈거 후 작업대에서 분해\n\n차량에서 미션을 내려 토크컨버터와 케이스를 확인했습니다. 토크컨버터는 엔진의 힘을 미션으로 넘기는 부품입니다. 차량과 미션을 분리한 뒤 작업대에서 케이스를 열어, 조립 상태에서는 가려져 있던 클러치와 드럼에 접근했습니다.\n\n두 단수에 공통으로 쓰이는 클러치 확인\n\n이 미션의 2단과 6단에는 공통으로 작동하는 2–6 클러치가 있습니다. 두 단에서 함께 슬립이 나타나 클러치의 마찰면과 유압 계통을 함께 살펴보는 것이 중요했습니다. 분해한 디스크와 철판은 마모와 열 자국을 짝지어 보고, 판이 움직이는 드럼의 홈도 함께 확인하는 부분입니다.\n\n분해 과정에서 확인한 파손 링\n\n분리한 부품 중에는 테두리가 끊어진 갈색 링도 있었습니다. 파손된 부품과 슬립 증상의 관계는 장착 위치와 주변 클러치 상태를 함께 살펴 판단합니다. 비슷한 증상으로 상담하실 때는 첫 변속 때 헛도는지, 속도가 붙은 뒤 다시 가속할 때 RPM이 오르는지 알려주세요. 점검 후 필요한 작업 범위와 비용을 안내합니다.",
+      "content_html": "<h2>2단과 6단에서 심하게 미끄러진 알페온</h2><p>주행거리 209,939km의 알페온이 2단과 6단에서 심한 슬립을 보여 입고됐습니다. 출발 직후와 속도가 오른 뒤라는 서로 다른 주행 상황에서 나타난 증상입니다. 이번 작업은 오토미션을 탈거하고 분해해 내부 클러치와 드럼을 살펴보는 수리였습니다.</p><figure><img src=\"/blog-imports/224515593650/02.jpg\" alt=\"알페온 입고 당시 주행거리 209,939km\" loading=\"lazy\" /><figcaption>알페온 입고 당시 주행거리 209,939km</figcaption></figure><h2>미션 탈거 후 작업대에서 분해</h2><p>차량에서 미션을 내려 토크컨버터와 케이스를 확인했습니다. 토크컨버터는 엔진의 힘을 미션으로 넘기는 부품입니다. 차량과 미션을 분리한 뒤 작업대에서 케이스를 열어, 조립 상태에서는 가려져 있던 클러치와 드럼에 접근했습니다.</p><figure><img src=\"/blog-imports/224515593650/03.jpg\" alt=\"차량에서 탈거한 알페온 미션과 토크컨버터\" loading=\"lazy\" /><figcaption>차량에서 탈거한 알페온 미션과 토크컨버터</figcaption></figure><figure><img src=\"/blog-imports/224515593650/06.jpg\" alt=\"미션을 탈거한 차량 쪽 연결 부위\" loading=\"lazy\" /><figcaption>미션을 탈거한 차량 쪽 연결 부위</figcaption></figure><h2>두 단수에 공통으로 쓰이는 클러치 확인</h2><p>이 미션의 2단과 6단에는 공통으로 작동하는 2–6 클러치가 있습니다. 두 단에서 함께 슬립이 나타나 클러치의 마찰면과 유압 계통을 함께 살펴보는 것이 중요했습니다. 분해한 디스크와 철판은 마모와 열 자국을 짝지어 보고, 판이 움직이는 드럼의 홈도 함께 확인하는 부분입니다.</p><figure><img src=\"/blog-imports/224515593650/08.jpg\" alt=\"케이스를 열고 펼친 알페온 미션 내부 부품\" loading=\"lazy\" /><figcaption>케이스를 열고 펼친 알페온 미션 내부 부품</figcaption></figure><figure><img src=\"/blog-imports/224515593650/09.jpg\" alt=\"클러치 디스크와 철판을 분리한 상태\" loading=\"lazy\" /><figcaption>클러치 디스크와 철판을 분리한 상태</figcaption></figure><h2>분해 과정에서 확인한 파손 링</h2><p>분리한 부품 중에는 테두리가 끊어진 갈색 링도 있었습니다. 파손된 부품과 슬립 증상의 관계는 장착 위치와 주변 클러치 상태를 함께 살펴 판단합니다. 비슷한 증상으로 상담하실 때는 첫 변속 때 헛도는지, 속도가 붙은 뒤 다시 가속할 때 RPM이 오르는지 알려주세요. 점검 후 필요한 작업 범위와 비용을 안내합니다.</p><figure><img src=\"/blog-imports/224515593650/10.jpg\" alt=\"테두리 파손이 확인된 미션 내부 링\" loading=\"lazy\" /><figcaption>테두리 파손이 확인된 미션 내부 링</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224515593650\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224515593650/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "한국GM",
+        "알페온"
+      ],
+      "symptom_tags": [
+        "미션 슬립",
+        "2단 슬립",
+        "6단 슬립",
+        "RPM 상승"
+      ],
+      "general_tags": [
+        "오토미션 수리",
+        "블로그 정비 기록",
+        "알페온"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224515593650",
+      "created_at": "2026-12-14T14:24:39+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "알페온 2단·6단 미션 슬립 수리·클러치와 드럼 분해 점검",
+      "seo_description": "주행거리 209,939km의 알페온이 2단과 6단에서 심한 슬립을 보여 입고됐습니다. 출발 직후와 속도가 오른 뒤라는 서로 다른 주행 상황에서 나타난 증상입니다. 이번 작업은 오토미션을 탈거하고 분해해 내부 클러치와 드럼을 살펴보는 수리였습니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224513911853",
+      "url": "https://blog.naver.com/koreaautolife/224513911853",
+      "title": "니로EV 완속충전 안됨, 배터리 문제일까? OBC 수리 사례",
+      "publishedAt": "2026-12-12T23:04:31+09:00",
+      "editorNote": "2026-12-14 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTJfMjk4/MDAxNzk3MDUwMzgxNjgz.rwVNLhHRGDbK8Z3dt-VKE5d_ZOzwHQ8qRhJvDvDRjJEg.3WJgH4iyGK8vKXXk23UUoNaOMumTlRq2mQWBWedIEeIg.JPEG/1796964846340.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224513911853/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTJfNDIg/MDAxNzk3MDUwMzgxOTY5.z7vhYEX98TgJVu9WchN5HR19ew1phmHo0dCNvCxZcHIg.nz__4SiaWpLrozhGMRv4WTPND_CRbcpVtyY3hm8ebawg.JPEG/1796964846459.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224513911853/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTJfMjA0/MDAxNzk3MDUwMzgyMTEw.OiETv08fmAAj4tvRYc5LkboRfsvgNxGHopiBC51L-kQg.6tMD6O5cCCAduHKOQqeh0b__kCcJeDmTKh467FbC4vgg.JPEG/1796964846529.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224513911853/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTJfNDcg/MDAxNzk3MDUwMzgyMjk3.HvDbUNxHLTSkg2iwAbZvsAD6dG7iuXLCj1Y3024Pl68g.viHyOLHB5OXWpC6yErU9Ifll8tmMzetaQh0abqtOXZIg.JPEG/1796964846602.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224513911853/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTJfMTEx/MDAxNzk3MDUwNDY5NzQz.-dnmA9xB3gvoCckgBDDkC39AIPuvbaZqV3soMfhTNucg.dehsXVh9u6LCEYGyV0G0Zq12V7behRBcr9eMTpty4vIg.JPEG/SE-a63b9163-869b-4b47-abd2-473a4645230b.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224513911853/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTJfMTY5/MDAxNzk3MDUwNDcyMzA1.SWuJX1afUgrTgcef6DI-sMjZd21_SH7qvyAESXbCMukg.HLUvcFaNZg7CEp2xPn5UGdcgzBA1IjLUba3t-7myuZkg.JPEG/SE-acce28d5-981e-4e04-856b-e28864e4131d.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224513911853/07.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTJfMTY1/MDAxNzk3MDUwNDY0NzE0.NtS7sKmKAyVCYBGSfWoRR3PzK43a-jnyv_i_pi6QOA4g.hShK79d-qRoRo6OuM1uojXtKl14TICTx8Yd6QvzzAnkg.JPEG/SE-d59f4157-e5c3-4858-83a9-655015a3fbcc.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224513911853/08.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "3fbec3ee-e642-47e5-b031-49c72b8f4733",
+      "slug": "naver-224513911853",
+      "title": "니로 EV 완속충전 불량·OBC 탈거 수리와 충전기 고장코드 확인",
+      "subtitle": "기아 니로 EV가 완속충전 불량으로 입고됐습니다. 주행거리는 329,121km이며, 이번 작업은 차량 내 충전 장치인 OBC 수리입니다. 충전이 되지 않는 증상만으로 고전압 배터리 교환을 결정하지 않고 충전 방식과 점검 결과를 함께 살펴봅니다.",
+      "excerpt": "기아 니로 EV가 완속충전 불량으로 입고됐습니다. 주행거리는 329,121km이며, 이번 작업은 차량 내 충전 장치인 OBC 수리입니다. 충전이 되지 않는 증상만으로 고전압 배터리 교환을 결정하지 않고 충전 방식과 점검 결과를 함께 살펴봅니다.",
+      "vehicle_brand": "기아",
+      "manufacturer": "기아",
+      "vehicle_model": "니로 EV",
+      "model_year": "",
+      "mileage": "329,121km",
+      "fuel_type": "전기",
+      "transmission_type": "",
+      "service_id": "46075053-2135-413a-bd86-88fe85803a35",
+      "service_category": "전기차 수리",
+      "symptoms": "기아 니로 EV가 완속충전 불량으로 입고됐습니다. 주행거리는 329,121km이며, 이번 작업은 차량 내 충전 장치인 OBC 수리입니다. 충전이 되지 않는 증상만으로 고전압 배터리 교환을 결정하지 않고 충전 방식과 점검 결과를 함께 살펴봅니다.",
+      "diagnosis": "진단 화면에는 P0D5C ‘배터리 충전기 출력 파워 성능 이상’과 C182C00 ‘충전기 이상’이 표시됐습니다. 사진의 두 항목은 모두 과거 상태로 남은 기록입니다. 고장코드는 점검 방향을 잡는 단서이며, 코드 이름에 배터리가 들어 있다고 배터리 자체의 고장으로 단정하지 않습니다.",
+      "cause": "",
+      "repair_process": "OBC는 외부 완속충전기에서 들어오는 교류 전기를 배터리 충전에 필요한 직류 전기로 바꾸는 장치입니다. 이번 니로 EV는 장착 부위와 연결부를 확인하고 OBC를 탈거해 수리를 진행했습니다. 부품 상태를 살펴 수리 가능 여부와 범위를 판단하는 과정입니다.",
+      "replaced_parts": "OBC 수리",
+      "work_summary": "완속과 급속은 전력 변환 경로가 달라 증상이 다르게 나타날 수 있습니다. 어느 방식에서 충전이 안 되는지, 다른 충전기에서도 반복되는지, 차량 화면의 경고 문구가 무엇인지 알려주세요. 이번 니로 EV의 정비 항목은 OBC 수리이며, 차량 상태를 확인한 뒤 작업 범위와 비용을 안내합니다.",
+      "detailed_content": "완속충전이 되지 않아 방문한 니로 EV\n\n기아 니로 EV가 완속충전 불량으로 입고됐습니다. 주행거리는 329,121km이며, 이번 작업은 차량 내 충전 장치인 OBC 수리입니다. 충전이 되지 않는 증상만으로 고전압 배터리 교환을 결정하지 않고 충전 방식과 점검 결과를 함께 살펴봅니다.\n\n진단기에 남아 있던 충전기 관련 기록\n\n진단 화면에는 P0D5C ‘배터리 충전기 출력 파워 성능 이상’과 C182C00 ‘충전기 이상’이 표시됐습니다. 사진의 두 항목은 모두 과거 상태로 남은 기록입니다. 고장코드는 점검 방향을 잡는 단서이며, 코드 이름에 배터리가 들어 있다고 배터리 자체의 고장으로 단정하지 않습니다.\n\n차량에서 OBC를 분리해 수리\n\nOBC는 외부 완속충전기에서 들어오는 교류 전기를 배터리 충전에 필요한 직류 전기로 바꾸는 장치입니다. 이번 니로 EV는 장착 부위와 연결부를 확인하고 OBC를 탈거해 수리를 진행했습니다. 부품 상태를 살펴 수리 가능 여부와 범위를 판단하는 과정입니다.\n\n충전 불량 상담 때 알려주실 내용\n\n완속과 급속은 전력 변환 경로가 달라 증상이 다르게 나타날 수 있습니다. 어느 방식에서 충전이 안 되는지, 다른 충전기에서도 반복되는지, 차량 화면의 경고 문구가 무엇인지 알려주세요. 이번 니로 EV의 정비 항목은 OBC 수리이며, 차량 상태를 확인한 뒤 작업 범위와 비용을 안내합니다.",
+      "content_html": "<h2>완속충전이 되지 않아 방문한 니로 EV</h2><p>기아 니로 EV가 완속충전 불량으로 입고됐습니다. 주행거리는 329,121km이며, 이번 작업은 차량 내 충전 장치인 OBC 수리입니다. 충전이 되지 않는 증상만으로 고전압 배터리 교환을 결정하지 않고 충전 방식과 점검 결과를 함께 살펴봅니다.</p><figure><img src=\"/blog-imports/224513911853/02.jpg\" alt=\"니로 EV 계기판의 주행거리 329,121km\" loading=\"lazy\" /><figcaption>니로 EV 계기판의 주행거리 329,121km</figcaption></figure><h2>진단기에 남아 있던 충전기 관련 기록</h2><p>진단 화면에는 P0D5C ‘배터리 충전기 출력 파워 성능 이상’과 C182C00 ‘충전기 이상’이 표시됐습니다. 사진의 두 항목은 모두 과거 상태로 남은 기록입니다. 고장코드는 점검 방향을 잡는 단서이며, 코드 이름에 배터리가 들어 있다고 배터리 자체의 고장으로 단정하지 않습니다.</p><figure><img src=\"/blog-imports/224513911853/03.jpg\" alt=\"과거 상태의 P0D5C·C182C00 기록이 표시된 진단 화면\" loading=\"lazy\" /><figcaption>과거 상태의 P0D5C·C182C00 기록이 표시된 진단 화면</figcaption></figure><h2>차량에서 OBC를 분리해 수리</h2><p>OBC는 외부 완속충전기에서 들어오는 교류 전기를 배터리 충전에 필요한 직류 전기로 바꾸는 장치입니다. 이번 니로 EV는 장착 부위와 연결부를 확인하고 OBC를 탈거해 수리를 진행했습니다. 부품 상태를 살펴 수리 가능 여부와 범위를 판단하는 과정입니다.</p><figure><img src=\"/blog-imports/224513911853/04.jpg\" alt=\"니로 EV 충전 장치 장착 부위\" loading=\"lazy\" /><figcaption>니로 EV 충전 장치 장착 부위</figcaption></figure><figure><img src=\"/blog-imports/224513911853/06.jpg\" alt=\"차량에서 분리한 니로 EV OBC\" loading=\"lazy\" /><figcaption>차량에서 분리한 니로 EV OBC</figcaption></figure><figure><img src=\"/blog-imports/224513911853/07.jpg\" alt=\"탈거한 OBC의 외관과 연결부\" loading=\"lazy\" /><figcaption>탈거한 OBC의 외관과 연결부</figcaption></figure><h2>충전 불량 상담 때 알려주실 내용</h2><p>완속과 급속은 전력 변환 경로가 달라 증상이 다르게 나타날 수 있습니다. 어느 방식에서 충전이 안 되는지, 다른 충전기에서도 반복되는지, 차량 화면의 경고 문구가 무엇인지 알려주세요. 이번 니로 EV의 정비 항목은 OBC 수리이며, 차량 상태를 확인한 뒤 작업 범위와 비용을 안내합니다.</p><figure><img src=\"/blog-imports/224513911853/08.jpg\" alt=\"OBC 탈거 수리 과정의 부품 사진\" loading=\"lazy\" /><figcaption>OBC 탈거 수리 과정의 부품 사진</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224513911853\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224513911853/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "기아",
+        "니로 EV"
+      ],
+      "symptom_tags": [
+        "완속충전 불량",
+        "충전 불량",
+        "P0D5C",
+        "C182C00"
+      ],
+      "general_tags": [
+        "전기차 수리",
+        "블로그 정비 기록",
+        "니로 EV"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224513911853",
+      "created_at": "2026-12-12T23:04:31+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "니로 EV 완속충전 불량·OBC 탈거 수리와 충전기 고장코드 확인",
+      "seo_description": "기아 니로 EV가 완속충전 불량으로 입고됐습니다. 주행거리는 329,121km이며, 이번 작업은 차량 내 충전 장치인 OBC 수리입니다. 충전이 되지 않는 증상만으로 고전압 배터리 교환을 결정하지 않고 충전 방식과 점검 결과를 함께 살펴봅니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224502584321",
+      "url": "https://blog.naver.com/koreaautolife/224502584321",
+      "title": "부산 디스커버리4 디젤클리닝, 25만 km를 함께한 차량의 관리",
+      "publishedAt": "2026-12-03T13:42:59+09:00",
+      "editorNote": "2026-12-14 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfMjk5/MDAxNzk2MjY1NTk4NDQ3.J83oJlOzznMM8tW0SF-ZNidSmYokFDkcXRkV8rJ8ricg.CsvBuNkwW_9NPGhUs5XSSYJ6vX7khsYli3I5kRCiyeAg.JPEG/SE-6787ad68-f074-4c9a-bc8e-9de500d26265.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfMTQ5/MDAxNzk2MjY1NTE0Njkz.olMdzq0_RuycTplapCgs9G9WswRPaReXm8DWmZjs2ugg._3tIb5cqybIAVho1oLf4fVvD84SQ9-2-qjzs40rVZVcg.JPEG/1795768306222.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfOTEg/MDAxNzk2MjY1NTE0NjQ2.KQEWiEcMvObyUR3r0fbtvIPVgFmvKb99sa_jdBgPl2Ug.ltbusfGO4Iw4GahdBz6PaqfFeWTpAcxgHmr8w59QonYg.JPEG/1795768306465.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfMjMx/MDAxNzk2MjY1NTE1NzM3.5UQvA9R0XC920M4jlA3IA89cOY83SJbYg6Ubo0-nBzog.z-0mHhJR03D0bi_LGejNmdwFOo4HMy3Fttfw86Z61KAg.JPEG/1795768306515.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/10.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfMTQg/MDAxNzk2MjY1NTE2OTM5.sdIfLwG9r_7qqzmgA-nWWErPkK6QBjqrqjsB3-kYk2Ag.aCNSXwUpo5EQ3XG2BT7MfR83ddR5_kzDkmadrY9plDIg.JPEG/1795768306794.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/12.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfMjQ5/MDAxNzk2MjY1NTE3MjMx.nuw4FGjY1b_Uw5LykQH03UBpTWngD_D6w9SeA_S89Qgg.fdFjDOCMAOaXyPLNKmOhkpwYQ4akvGIFrsWcLfYTbPYg.JPEG/1795768306843.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/14.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfMjIx/MDAxNzk2MjY1NTE3OTMy.ndFrgSr9PkbKSe8od4HUEXPwL16O18pCVeQZEhabC10g.4FjuPgs-41Gpzjey0amY7vw-bOsMAff6ZX7He6-CNV4g.JPEG/1795768306999.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/17.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMDNfNTAg/MDAxNzk2MjY1NTE2NTEw.oanvjnU4JuT2CVQwcHwLk9QHQApiQ5zVbi7snn8Ze-Ig.n7LVphwTdiD-eX23oVta2-RMrX-0hsK5fzuQrLK1UDEg.JPEG/1795768307077.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224502584321/19.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "486c6300-4101-437c-8b20-d97cba39c0d4",
+      "slug": "naver-224502584321",
+      "title": "디스커버리4 디젤클리닝·인젝터 6개와 DPF·스로틀바디 세척",
+      "subtitle": "주행거리 255,627km의 랜드로버 디스커버리4입니다. 고장 증상으로 급히 입고된 차량이 아니라 관리 시기에 맞춰 인젝터·DPF·스로틀바디 클리닝을 진행했습니다. 주행거리 하나로 작업 시기를 정하지 않고 운행 환경과 이전 정비 이력을 함께 살펴봅니다.",
+      "excerpt": "주행거리 255,627km의 랜드로버 디스커버리4입니다. 고장 증상으로 급히 입고된 차량이 아니라 관리 시기에 맞춰 인젝터·DPF·스로틀바디 클리닝을 진행했습니다. 주행거리 하나로 작업 시기를 정하지 않고 운행 환경과 이전 정비 이력을 함께 살펴봅니다.",
+      "vehicle_brand": "랜드로버",
+      "manufacturer": "랜드로버",
+      "vehicle_model": "디스커버리4",
+      "model_year": "",
+      "mileage": "255,627km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "8b322363-aca4-4eea-b4b4-581643ab0884",
+      "service_category": "DPF 클리닝",
+      "symptoms": "주행거리 255,627km의 랜드로버 디스커버리4입니다. 고장 증상으로 급히 입고된 차량이 아니라 관리 시기에 맞춰 인젝터·DPF·스로틀바디 클리닝을 진행했습니다. 주행거리 하나로 작업 시기를 정하지 않고 운행 환경과 이전 정비 이력을 함께 살펴봅니다.",
+      "diagnosis": "스로틀바디 통로와 밸브 가장자리의 오염을 제거했습니다. 엔진에서 분리한 인젝터 6개는 노즐부를 초음파 장비로 클리닝했습니다. 이번 작업은 기존 인젝터의 오염을 세척하는 관리 작업입니다. 표면의 카본만으로 인젝터 내부 고장을 판단하거나 새 부품으로 교환한 사례는 아닙니다.",
+      "cause": "",
+      "repair_process": "차량 하부에서 DPF를 분리한 뒤 세척 장비에 연결했습니다. 주행 중 그을음을 태우는 재생과 탈거한 필터를 장비로 클리닝하는 작업은 구분됩니다. 이번 차량은 기존 DPF를 내려 세척하는 방식으로 관리했습니다.",
+      "replaced_parts": "",
+      "work_summary": "인젝터·DPF·스로틀바디 클리닝을 진행하고 진단기로 작업 뒤 세팅을 했습니다. 클리닝이 모든 기계적 고장이나 필터 손상을 해결하는 것은 아닙니다. 상담 시 주행거리와 이전 클리닝 시기, 평소 운행 환경을 알려주시면 필요한 점검과 작업 범위를 안내합니다.",
+      "detailed_content": "25만 km 디스커버리4의 관리 작업\n\n주행거리 255,627km의 랜드로버 디스커버리4입니다. 고장 증상으로 급히 입고된 차량이 아니라 관리 시기에 맞춰 인젝터·DPF·스로틀바디 클리닝을 진행했습니다. 주행거리 하나로 작업 시기를 정하지 않고 운행 환경과 이전 정비 이력을 함께 살펴봅니다.\n\n스로틀바디와 인젝터 노즐 세척\n\n스로틀바디 통로와 밸브 가장자리의 오염을 제거했습니다. 엔진에서 분리한 인젝터 6개는 노즐부를 초음파 장비로 클리닝했습니다. 이번 작업은 기존 인젝터의 오염을 세척하는 관리 작업입니다. 표면의 카본만으로 인젝터 내부 고장을 판단하거나 새 부품으로 교환한 사례는 아닙니다.\n\nDPF 탈거와 장비 클리닝\n\n차량 하부에서 DPF를 분리한 뒤 세척 장비에 연결했습니다. 주행 중 그을음을 태우는 재생과 탈거한 필터를 장비로 클리닝하는 작업은 구분됩니다. 이번 차량은 기존 DPF를 내려 세척하는 방식으로 관리했습니다.\n\n작업 뒤 진단기 세팅\n\n인젝터·DPF·스로틀바디 클리닝을 진행하고 진단기로 작업 뒤 세팅을 했습니다. 클리닝이 모든 기계적 고장이나 필터 손상을 해결하는 것은 아닙니다. 상담 시 주행거리와 이전 클리닝 시기, 평소 운행 환경을 알려주시면 필요한 점검과 작업 범위를 안내합니다.",
+      "content_html": "<h2>25만 km 디스커버리4의 관리 작업</h2><p>주행거리 255,627km의 랜드로버 디스커버리4입니다. 고장 증상으로 급히 입고된 차량이 아니라 관리 시기에 맞춰 인젝터·DPF·스로틀바디 클리닝을 진행했습니다. 주행거리 하나로 작업 시기를 정하지 않고 운행 환경과 이전 정비 이력을 함께 살펴봅니다.</p><figure><img src=\"/blog-imports/224502584321/04.jpg\" alt=\"디스커버리4 입고 당시 계기판\" loading=\"lazy\" /><figcaption>디스커버리4 입고 당시 계기판</figcaption></figure><h2>스로틀바디와 인젝터 노즐 세척</h2><p>스로틀바디 통로와 밸브 가장자리의 오염을 제거했습니다. 엔진에서 분리한 인젝터 6개는 노즐부를 초음파 장비로 클리닝했습니다. 이번 작업은 기존 인젝터의 오염을 세척하는 관리 작업입니다. 표면의 카본만으로 인젝터 내부 고장을 판단하거나 새 부품으로 교환한 사례는 아닙니다.</p><figure><img src=\"/blog-imports/224502584321/08.jpg\" alt=\"클리닝한 디스커버리4 스로틀바디 통로\" loading=\"lazy\" /><figcaption>클리닝한 디스커버리4 스로틀바디 통로</figcaption></figure><figure><img src=\"/blog-imports/224502584321/10.jpg\" alt=\"차량에서 탈거한 인젝터 6개\" loading=\"lazy\" /><figcaption>차량에서 탈거한 인젝터 6개</figcaption></figure><figure><img src=\"/blog-imports/224502584321/12.jpg\" alt=\"인젝터 노즐부 초음파 클리닝 장비\" loading=\"lazy\" /><figcaption>인젝터 노즐부 초음파 클리닝 장비</figcaption></figure><h2>DPF 탈거와 장비 클리닝</h2><p>차량 하부에서 DPF를 분리한 뒤 세척 장비에 연결했습니다. 주행 중 그을음을 태우는 재생과 탈거한 필터를 장비로 클리닝하는 작업은 구분됩니다. 이번 차량은 기존 DPF를 내려 세척하는 방식으로 관리했습니다.</p><figure><img src=\"/blog-imports/224502584321/14.jpg\" alt=\"차량에서 탈거한 디스커버리4 DPF\" loading=\"lazy\" /><figcaption>차량에서 탈거한 디스커버리4 DPF</figcaption></figure><figure><img src=\"/blog-imports/224502584321/17.jpg\" alt=\"장비에 연결해 클리닝하는 DPF\" loading=\"lazy\" /><figcaption>장비에 연결해 클리닝하는 DPF</figcaption></figure><h2>작업 뒤 진단기 세팅</h2><p>인젝터·DPF·스로틀바디 클리닝을 진행하고 진단기로 작업 뒤 세팅을 했습니다. 클리닝이 모든 기계적 고장이나 필터 손상을 해결하는 것은 아닙니다. 상담 시 주행거리와 이전 클리닝 시기, 평소 운행 환경을 알려주시면 필요한 점검과 작업 범위를 안내합니다.</p><figure><img src=\"/blog-imports/224502584321/19.jpg\" alt=\"클리닝 작업 뒤 진행한 진단기 세팅\" loading=\"lazy\" /><figcaption>클리닝 작업 뒤 진행한 진단기 세팅</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224502584321\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224502584321/03.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "랜드로버",
+        "디스커버리4"
+      ],
+      "symptom_tags": [
+        "예방 관리",
+        "인젝터 클리닝",
+        "DPF 클리닝"
+      ],
+      "general_tags": [
+        "DPF 클리닝",
+        "블로그 정비 기록",
+        "디스커버리4",
+        "인젝터 클리닝",
+        "스로틀바디 클리닝"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224502584321",
+      "created_at": "2026-12-03T13:42:59+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "디스커버리4 디젤클리닝·인젝터 6개와 DPF·스로틀바디 세척",
+      "seo_description": "주행거리 255,627km의 랜드로버 디스커버리4입니다. 고장 증상으로 급히 입고된 차량이 아니라 관리 시기에 맞춰 인젝터·DPF·스로틀바디 클리닝을 진행했습니다. 주행거리 하나로 작업 시기를 정하지 않고 운행 환경과 이전 정비 이력을 함께 살펴봅니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224498624922",
+      "url": "https://blog.naver.com/koreaautolife/224498624922",
+      "title": "포르쉐카이엔 트랜스퍼케이스수리 / 핸들 돌리고 출발 드드득~",
+      "publishedAt": "2026-11-30T18:57:19+09:00",
+      "editorNote": "2026-12-14 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMzBfMTMw/MDAxNzk2MDIyMTUzODMz.btALNaoCihZhcy-d8moK2iOSbZe3gkppqHuYCtxINQIg.8Z1VmRleImsB6MTGAcYx4lptRE4kQgJnKtDDZZ7nNJog.JPEG/SE-19c8d72f-ca51-4b34-a93c-04c17f804a05.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224498624922/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMzBfMTMx/MDAxNzk2MDIxODE4MjY0.uyacaFlHSDNaZADh5JO0Mje39_kXhasWMBo7epHeirIg.uCAObckOHfPLgZ-Uew5jRhNO8rUp6hAeMbQQHnb6ktIg.JPEG/20261127_182717.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224498624922/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMzBfNTYg/MDAxNzk2MDIxODE5MTgz.2s6AzOJq_G11ZNlh9pdc9P-KY-dXzvF0wOq2YWTHR2Ig.Z86on59zsgntz-jpO-0K0tTmUO-WeiE8MT5DzVYIyXYg.JPEG/20261126_172723.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224498624922/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMzBfMTcz/MDAxNzk2MDIxODIwNDgw.b2zx2OBhWAiJJ92rKcDiMtiaB_tKPP6rCTrlU1-dbccg.2bhSmnu-E7h52D40lxoP7iS_mpmYaCBgLINgSVN7RKAg.JPEG/20261127_142735.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224498624922/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMzBfMTU1/MDAxNzk2MDIxODE3NTY1.3xIGEZ4HWUID8c6xG4o7gLtGK_yLF-joXiVgTtczrXAg.c7zxo3UcSFQRyuOqGv3yDzDpzLdw0bTFOEXyT1GQxZMg.JPEG/20261127_145002.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224498624922/10.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMzBfMjQ0/MDAxNzk2MDIxODE3MzY4.xUHAq1qCnxiMM3IYlSmLVar45xKPGv7GtDn9RaZD-2Ag._iaW4faSicbVPa373xL_bwnATq9hVjqyOWQJAdcJvPQg.JPEG/20261127_152121.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224498624922/11.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMzBfMTY1/MDAxNzk2MDIxODE4NDg3.jbYuy4xpV4OQAQt9LAs5SiJCGG3mcJDDApt_FaDpB7kg.lwt549dwWbsTSKepRE2XFjidKnHxpecGxs_xu5ypijYg.JPEG/20261126_161410.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224498624922/12.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "30f6a196-47ef-4666-ab91-401cb030998a",
+      "slug": "naver-224498624922",
+      "title": "포르쉐 카이엔 회전 출발 드드득 소음·트랜스퍼케이스 수리",
+      "subtitle": "주행거리 97,100km의 포르쉐 카이엔이 핸들을 돌린 상태에서 천천히 출발할 때 드드득 걸리는 증상으로 방문했습니다. 이전 방문에서 앞데후와 트랜스퍼케이스 문제를 각각 확인했고, 차주님 일정에 따라 앞데후 수리를 먼저 마친 뒤 이번에는 트랜스퍼케이스를 정비했습니다.",
+      "excerpt": "주행거리 97,100km의 포르쉐 카이엔이 핸들을 돌린 상태에서 천천히 출발할 때 드드득 걸리는 증상으로 방문했습니다. 이전 방문에서 앞데후와 트랜스퍼케이스 문제를 각각 확인했고, 차주님 일정에 따라 앞데후 수리를 먼저 마친 뒤 이번에는 트랜스퍼케이스를 정비했습니다.",
+      "vehicle_brand": "포르쉐",
+      "manufacturer": "포르쉐",
+      "vehicle_model": "카이엔",
+      "model_year": "",
+      "mileage": "97,100km",
+      "fuel_type": "",
+      "transmission_type": "",
+      "service_id": "61f7a3ce-2124-4b1a-ad9f-314e28f56239",
+      "service_category": "트랜스퍼 케이스·디퍼런셜",
+      "symptoms": "주행거리 97,100km의 포르쉐 카이엔이 핸들을 돌린 상태에서 천천히 출발할 때 드드득 걸리는 증상으로 방문했습니다. 이전 방문에서 앞데후와 트랜스퍼케이스 문제를 각각 확인했고, 차주님 일정에 따라 앞데후 수리를 먼저 마친 뒤 이번에는 트랜스퍼케이스를 정비했습니다.",
+      "diagnosis": "트랜스퍼케이스를 탈거해 케이스를 열었습니다. 내부에는 늘어난 체인과 파손된 플라스틱 가이드 조각이 확인됐습니다. 오일 교환만으로 파손 부품이 복구되지는 않으므로 실제 손상 상태에 맞춰 내부 수리를 진행했습니다.",
+      "cause": "",
+      "repair_process": "늘어난 체인과 깨진 가이드를 교환하고 클러치 디스크와 플레이트도 함께 교환했습니다. 새 부품을 제자리에 넣어 내부를 조립했습니다. 체인 하나만 교체한 작업이 아니라 함께 확인한 내부 부품을 정비한 사례입니다.",
+      "replaced_parts": "트랜스퍼케이스 체인, 체인 가이드, 클러치 디스크·플레이트",
+      "work_summary": "내부 조립을 마치고 케이스를 닫아 작업을 마무리했습니다. 수리 후에는 핸들을 돌린 상태에서 출발할 때 나타나던 드드득거림이 사라졌습니다. 같은 소음이라도 원인은 다를 수 있으므로 직진·회전·가속 중 언제 발생하는지 함께 알려주세요. 점검 후 필요한 작업 범위와 견적을 안내합니다.",
+      "detailed_content": "핸들을 돌려 출발할 때 드드득 걸리는 증상\n\n주행거리 97,100km의 포르쉐 카이엔이 핸들을 돌린 상태에서 천천히 출발할 때 드드득 걸리는 증상으로 방문했습니다. 이전 방문에서 앞데후와 트랜스퍼케이스 문제를 각각 확인했고, 차주님 일정에 따라 앞데후 수리를 먼저 마친 뒤 이번에는 트랜스퍼케이스를 정비했습니다.\n\n케이스를 열어 체인과 가이드 손상 확인\n\n트랜스퍼케이스를 탈거해 케이스를 열었습니다. 내부에는 늘어난 체인과 파손된 플라스틱 가이드 조각이 확인됐습니다. 오일 교환만으로 파손 부품이 복구되지는 않으므로 실제 손상 상태에 맞춰 내부 수리를 진행했습니다.\n\n체인·가이드와 클러치 부품 교환\n\n늘어난 체인과 깨진 가이드를 교환하고 클러치 디스크와 플레이트도 함께 교환했습니다. 새 부품을 제자리에 넣어 내부를 조립했습니다. 체인 하나만 교체한 작업이 아니라 함께 확인한 내부 부품을 정비한 사례입니다.\n\n수리 후 회전 출발 증상 확인\n\n내부 조립을 마치고 케이스를 닫아 작업을 마무리했습니다. 수리 후에는 핸들을 돌린 상태에서 출발할 때 나타나던 드드득거림이 사라졌습니다. 같은 소음이라도 원인은 다를 수 있으므로 직진·회전·가속 중 언제 발생하는지 함께 알려주세요. 점검 후 필요한 작업 범위와 견적을 안내합니다.",
+      "content_html": "<h2>핸들을 돌려 출발할 때 드드득 걸리는 증상</h2><p>주행거리 97,100km의 포르쉐 카이엔이 핸들을 돌린 상태에서 천천히 출발할 때 드드득 걸리는 증상으로 방문했습니다. 이전 방문에서 앞데후와 트랜스퍼케이스 문제를 각각 확인했고, 차주님 일정에 따라 앞데후 수리를 먼저 마친 뒤 이번에는 트랜스퍼케이스를 정비했습니다.</p><figure><img src=\"/blog-imports/224498624922/04.jpg\" alt=\"포르쉐 카이엔 입고 당시 계기판\" loading=\"lazy\" /><figcaption>포르쉐 카이엔 입고 당시 계기판</figcaption></figure><h2>케이스를 열어 체인과 가이드 손상 확인</h2><p>트랜스퍼케이스를 탈거해 케이스를 열었습니다. 내부에는 늘어난 체인과 파손된 플라스틱 가이드 조각이 확인됐습니다. 오일 교환만으로 파손 부품이 복구되지는 않으므로 실제 손상 상태에 맞춰 내부 수리를 진행했습니다.</p><figure><img src=\"/blog-imports/224498624922/06.jpg\" alt=\"케이스를 열어 확인한 트랜스퍼케이스 내부\" loading=\"lazy\" /><figcaption>케이스를 열어 확인한 트랜스퍼케이스 내부</figcaption></figure><figure><img src=\"/blog-imports/224498624922/08.jpg\" alt=\"트랜스퍼케이스에서 분리한 파손 가이드\" loading=\"lazy\" /><figcaption>트랜스퍼케이스에서 분리한 파손 가이드</figcaption></figure><h2>체인·가이드와 클러치 부품 교환</h2><p>늘어난 체인과 깨진 가이드를 교환하고 클러치 디스크와 플레이트도 함께 교환했습니다. 새 부품을 제자리에 넣어 내부를 조립했습니다. 체인 하나만 교체한 작업이 아니라 함께 확인한 내부 부품을 정비한 사례입니다.</p><figure><img src=\"/blog-imports/224498624922/10.jpg\" alt=\"교환 작업을 진행한 클러치 디스크와 플레이트\" loading=\"lazy\" /><figcaption>교환 작업을 진행한 클러치 디스크와 플레이트</figcaption></figure><figure><img src=\"/blog-imports/224498624922/11.jpg\" alt=\"체인과 가이드를 넣어 조립한 내부\" loading=\"lazy\" /><figcaption>체인과 가이드를 넣어 조립한 내부</figcaption></figure><h2>수리 후 회전 출발 증상 확인</h2><p>내부 조립을 마치고 케이스를 닫아 작업을 마무리했습니다. 수리 후에는 핸들을 돌린 상태에서 출발할 때 나타나던 드드득거림이 사라졌습니다. 같은 소음이라도 원인은 다를 수 있으므로 직진·회전·가속 중 언제 발생하는지 함께 알려주세요. 점검 후 필요한 작업 범위와 견적을 안내합니다.</p><figure><img src=\"/blog-imports/224498624922/12.jpg\" alt=\"내부 정비 후 조립한 카이엔 트랜스퍼케이스\" loading=\"lazy\" /><figcaption>내부 정비 후 조립한 카이엔 트랜스퍼케이스</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224498624922\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224498624922/03.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "포르쉐",
+        "카이엔"
+      ],
+      "symptom_tags": [
+        "회전 시 걸림",
+        "출발 진동",
+        "트랜스퍼케이스 소음"
+      ],
+      "general_tags": [
+        "트랜스퍼 케이스·디퍼런셜",
+        "블로그 정비 기록",
+        "카이엔"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224498624922",
+      "created_at": "2026-11-30T18:57:19+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "포르쉐 카이엔 회전 출발 드드득 소음·트랜스퍼케이스 수리",
+      "seo_description": "주행거리 97,100km의 포르쉐 카이엔이 핸들을 돌린 상태에서 천천히 출발할 때 드드득 걸리는 증상으로 방문했습니다. 이전 방문에서 앞데후와 트랜스퍼케이스 문제를 각각 확인했고, 차주님 일정에 따라 앞데후 수리를 먼저 마친 뒤 이번에는 트랜스퍼케이스를 정비했습니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224496132007",
+      "url": "https://blog.naver.com/koreaautolife/224496132007",
+      "title": "부산 싼타페TM 디젤 3종 클리닝 / 흡기·인젝터·DPF 클리닝",
+      "publishedAt": "2026-11-28T19:08:11+09:00",
+      "editorNote": "2026-12-14 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfMjc5/MDAxNzk1ODQ3NDcwMTMz.2Lv23lk7fny6ZXcYDMMzwkvz1zrSPlLu_iDDqkLP_-wg.2FfTUcXIfjEj1Sq12BNGe_eqKWKVS2x6LyGSfxbft2kg.JPEG/SE-9c65f200-7974-4697-84c8-9f4c2fdc864d.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfMjk4/MDAxNzk1ODQ3MTk3ODg3.N2sAtPeJzdu-PudXCr2tkIKPuShTDl0Iu-u8sIlI8hUg.h70er5Le3H44dipmOSPtlPbAPHH9O_Q-THrdtJ5nLskg.JPEG/1795512482613.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfOTUg/MDAxNzk1ODQ3MTk1MjU2.On1Jf2x7jJZs_SqwQznIgVToD6tDy1jH0igs2XBqLyUg.ToxyoAQIG9HE8omwxM4Hky1Z4yif1ZmdHYIrvK5SA-wg.JPEG/1795512483394.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfMTcg/MDAxNzk1ODQ3MTk2ODc2.IpSDyfScZTjjrILTi4yBkyCbi5i74-g8fq7G4OwNGOwg.Sbs6SdBEN3BkWd3ob18Y0TgXbfNEf4SGmJhY77wKZVcg.JPEG/1795512483609.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/10.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfMTUy/MDAxNzk1ODQ3MTk4NTc1.nBgFp0Q8B9kUOu7KuNB1R2_ulcv76F2M3E4HEcXRQcQg.Cv67q3tPtFLinrzOInPcOnymJIaeSL7cu5kPFyheorIg.JPEG/1795512482942.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/16.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfMjg2/MDAxNzk1ODQ3MTk1NDYy.Rv8OCMPa-GcRMEzXEjW39sGDGTi1lW_ac9CBfMYMKAMg.3i146evoAVuq_X_zEvE3vHAs9e0vzWPXTSVXkMlxynUg.JPEG/1795512483278.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/18.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfNTQg/MDAxNzk1ODQ3NDcyODQ1.4t4XI2KTREfmFBwc1D387VarIHbkHOCx7enAowj0llkg.ftqhOeN-BizwGFWG1CAKjDFBrwK7EuIaymc7yQs9zQ0g.JPEG/SE-e2f3ba41-1f00-40a3-8d88-cb1ec2bb5edd.jpg?type=w466",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/20.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjExMjhfMjEw/MDAxNzk1ODQ3MTk4MjM2.dw5CfLfkJEWGqQPw2JT_qB0vCI6e2aEvkgeqJIgjZ14g.0Gshy9gK4w8LGhe-85VfnVJ0frb-3-ecUfRN1rjrc_8g.JPEG/1795512482681.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224496132007/22.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "81857566-04e2-45cb-8626-dd2d3c5179f1",
+      "slug": "naver-224496132007",
+      "title": "싼타페TM 디젤 3종 클리닝·흡기매니폴드·인젝터·DPF 탈거 세척",
+      "subtitle": "현대 싼타페TM 디젤 차량이 관리 차원에서 방문했습니다. 주행거리는 196,455km이며, 특정 고장 증상에 대한 부품 교환이 아닌 흡기·인젝터·DPF 클리닝을 진행했습니다. 각 부품을 탈거해 오염 상태를 확인하고 세척한 작업입니다.",
+      "excerpt": "현대 싼타페TM 디젤 차량이 관리 차원에서 방문했습니다. 주행거리는 196,455km이며, 특정 고장 증상에 대한 부품 교환이 아닌 흡기·인젝터·DPF 클리닝을 진행했습니다. 각 부품을 탈거해 오염 상태를 확인하고 세척한 작업입니다.",
+      "vehicle_brand": "현대",
+      "manufacturer": "현대",
+      "vehicle_model": "싼타페 TM",
+      "model_year": "",
+      "mileage": "196,455km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "48e02a71-0e47-43c3-803f-dadf181d7cd1",
+      "service_category": "흡기 클리닝",
+      "symptoms": "현대 싼타페TM 디젤 차량이 관리 차원에서 방문했습니다. 주행거리는 196,455km이며, 특정 고장 증상에 대한 부품 교환이 아닌 흡기·인젝터·DPF 클리닝을 진행했습니다. 각 부품을 탈거해 오염 상태를 확인하고 세척한 작업입니다.",
+      "diagnosis": "흡기 통로와 밸브 둘레에는 두꺼운 카본이 붙어 있었습니다. 흡기매니폴드와 주변 배관을 분리해 여러 갈래로 이어지는 통로와 안쪽 플랩 주변을 살펴 세척했습니다. 공기가 지나는 안쪽과 부품 연결 부분을 함께 정리하는 과정입니다.",
+      "cause": "",
+      "repair_process": "연료 배관을 분리하고 인젝터 4개를 꺼내 노즐 주변에 붙은 오염을 세척했습니다. 이번에는 인젝터를 새것으로 교환하지 않고 기존 부품을 클리닝했습니다. 흡기의 공기 통로와 인젝터의 연료 분사 부위는 서로 다른 정비 대상입니다.",
+      "replaced_parts": "",
+      "work_summary": "DPF를 차량에서 탈거해 장비에 연결하고 필터 내부를 세척했습니다. 이번 작업으로 흡기·인젝터·DPF 세 부위의 클리닝을 진행했습니다. 원문에서는 DPF 세척 영상도 볼 수 있습니다. 모든 디젤차가 같은 주행거리에 같은 작업을 받아야 하는 것은 아니므로 이전 작업 이력과 운행 환경을 확인해 관리 범위를 안내합니다.",
+      "detailed_content": "20만 km를 앞두고 진행한 디젤 관리\n\n현대 싼타페TM 디젤 차량이 관리 차원에서 방문했습니다. 주행거리는 196,455km이며, 특정 고장 증상에 대한 부품 교환이 아닌 흡기·인젝터·DPF 클리닝을 진행했습니다. 각 부품을 탈거해 오염 상태를 확인하고 세척한 작업입니다.\n\n흡기매니폴드와 연결 배관 클리닝\n\n흡기 통로와 밸브 둘레에는 두꺼운 카본이 붙어 있었습니다. 흡기매니폴드와 주변 배관을 분리해 여러 갈래로 이어지는 통로와 안쪽 플랩 주변을 살펴 세척했습니다. 공기가 지나는 안쪽과 부품 연결 부분을 함께 정리하는 과정입니다.\n\n기존 인젝터 4개 탈거 클리닝\n\n연료 배관을 분리하고 인젝터 4개를 꺼내 노즐 주변에 붙은 오염을 세척했습니다. 이번에는 인젝터를 새것으로 교환하지 않고 기존 부품을 클리닝했습니다. 흡기의 공기 통로와 인젝터의 연료 분사 부위는 서로 다른 정비 대상입니다.\n\nDPF를 내려 장비 세척\n\nDPF를 차량에서 탈거해 장비에 연결하고 필터 내부를 세척했습니다. 이번 작업으로 흡기·인젝터·DPF 세 부위의 클리닝을 진행했습니다. 원문에서는 DPF 세척 영상도 볼 수 있습니다. 모든 디젤차가 같은 주행거리에 같은 작업을 받아야 하는 것은 아니므로 이전 작업 이력과 운행 환경을 확인해 관리 범위를 안내합니다.",
+      "content_html": "<h2>20만 km를 앞두고 진행한 디젤 관리</h2><p>현대 싼타페TM 디젤 차량이 관리 차원에서 방문했습니다. 주행거리는 196,455km이며, 특정 고장 증상에 대한 부품 교환이 아닌 흡기·인젝터·DPF 클리닝을 진행했습니다. 각 부품을 탈거해 오염 상태를 확인하고 세척한 작업입니다.</p><figure><img src=\"/blog-imports/224496132007/04.jpg\" alt=\"싼타페TM 입고 당시 계기판\" loading=\"lazy\" /><figcaption>싼타페TM 입고 당시 계기판</figcaption></figure><h2>흡기매니폴드와 연결 배관 클리닝</h2><p>흡기 통로와 밸브 둘레에는 두꺼운 카본이 붙어 있었습니다. 흡기매니폴드와 주변 배관을 분리해 여러 갈래로 이어지는 통로와 안쪽 플랩 주변을 살펴 세척했습니다. 공기가 지나는 안쪽과 부품 연결 부분을 함께 정리하는 과정입니다.</p><figure><img src=\"/blog-imports/224496132007/05.jpg\" alt=\"흡기 통로 안쪽에 쌓인 카본\" loading=\"lazy\" /><figcaption>흡기 통로 안쪽에 쌓인 카본</figcaption></figure><figure><img src=\"/blog-imports/224496132007/10.jpg\" alt=\"탈거해 세척대에 놓은 흡기매니폴드와 배관\" loading=\"lazy\" /><figcaption>탈거해 세척대에 놓은 흡기매니폴드와 배관</figcaption></figure><h2>기존 인젝터 4개 탈거 클리닝</h2><p>연료 배관을 분리하고 인젝터 4개를 꺼내 노즐 주변에 붙은 오염을 세척했습니다. 이번에는 인젝터를 새것으로 교환하지 않고 기존 부품을 클리닝했습니다. 흡기의 공기 통로와 인젝터의 연료 분사 부위는 서로 다른 정비 대상입니다.</p><figure><img src=\"/blog-imports/224496132007/16.jpg\" alt=\"차량에서 분리한 싼타페TM 인젝터 4개\" loading=\"lazy\" /><figcaption>차량에서 분리한 싼타페TM 인젝터 4개</figcaption></figure><figure><img src=\"/blog-imports/224496132007/18.jpg\" alt=\"노즐 주변 클리닝을 마친 인젝터\" loading=\"lazy\" /><figcaption>노즐 주변 클리닝을 마친 인젝터</figcaption></figure><h2>DPF를 내려 장비 세척</h2><p>DPF를 차량에서 탈거해 장비에 연결하고 필터 내부를 세척했습니다. 이번 작업으로 흡기·인젝터·DPF 세 부위의 클리닝을 진행했습니다. 원문에서는 DPF 세척 영상도 볼 수 있습니다. 모든 디젤차가 같은 주행거리에 같은 작업을 받아야 하는 것은 아니므로 이전 작업 이력과 운행 환경을 확인해 관리 범위를 안내합니다.</p><figure><img src=\"/blog-imports/224496132007/20.jpg\" alt=\"차량에서 탈거한 싼타페TM DPF\" loading=\"lazy\" /><figcaption>차량에서 탈거한 싼타페TM DPF</figcaption></figure><figure><img src=\"/blog-imports/224496132007/22.jpg\" alt=\"세척 장비에 연결한 싼타페TM DPF\" loading=\"lazy\" /><figcaption>세척 장비에 연결한 싼타페TM DPF</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224496132007\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224496132007/03.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "현대",
+        "싼타페 TM"
+      ],
+      "symptom_tags": [
+        "예방 관리",
+        "흡기 카본",
+        "디젤 3종 클리닝"
+      ],
+      "general_tags": [
+        "흡기 클리닝",
+        "블로그 정비 기록",
+        "싼타페 TM",
+        "인젝터 클리닝",
+        "DPF 클리닝"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224496132007",
+      "created_at": "2026-11-28T19:08:11+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "싼타페TM 디젤 3종 클리닝·흡기매니폴드·인젝터·DPF 탈거 세척",
+      "seo_description": "현대 싼타페TM 디젤 차량이 관리 차원에서 방문했습니다. 주행거리는 196,455km이며, 특정 고장 증상에 대한 부품 교환이 아닌 흡기·인젝터·DPF 클리닝을 진행했습니다. 각 부품을 탈거해 오염 상태를 확인하고 세척한 작업입니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
   }
 ]
