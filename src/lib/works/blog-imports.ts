@@ -1,5 +1,4 @@
-import { finderBrand, finderModel, finderMatches } from "@/lib/works/finder";
-import { getWorkServiceLabels, workMatchesService } from "@/lib/works/services";
+import { paginateWorkResults } from "@/lib/works/finder";
 import prepared from "@/lib/data/blog-drafts.json";
 import type { PaginatedWorks, ServiceOption, WorkCase, WorksFilterParams } from "@/lib/types";
 
@@ -75,38 +74,11 @@ export function paginateBlogPreview(
   services: ServiceOption[],
   params: WorksFilterParams,
 ): PaginatedWorks {
-  const page = Math.max(1, Math.floor(params.page || 1));
-  const pageSize = Math.min(24, Math.max(1, Math.floor(params.pageSize || 12)));
-  const query = params.q?.trim().toLocaleLowerCase();
-  const serviceOptions = new Map(services.map((service) => [service.id, service]));
-  for (const work of all) {
-    if (work.service_id && !serviceOptions.has(work.service_id)) serviceOptions.set(work.service_id, { id: work.service_id, title: work.service_category });
-  }
-  const selectedService = params.service ? serviceOptions.get(params.service) : undefined;
-  let items = all.filter((work) =>
-    (!params.brand || finderBrand(work.vehicle_brand) === finderBrand(params.brand)) &&
-    (!params.model || finderModel(work.vehicle_model) === finderModel(params.model)) &&
-    (!params.service || (selectedService ? workMatchesService(work, selectedService) : work.service_id === params.service)) &&
-    (params.service || !params.category || getWorkServiceLabels(work).includes(params.category)) &&
-    (!query || finderMatches([work.title, work.vehicle_brand, work.vehicle_model, work.symptoms, work.work_summary].join(" "), query)),
-  );
-  items = items.sort((a, b) => {
-    const difference = new Date(a.published_at || a.created_at).getTime() - new Date(b.published_at || b.created_at).getTime();
-    return params.sort === "oldest" ? difference : -difference;
-  });
-  const total = items.length;
-  const options = new Map(services.map((service) => [service.id, service]));
+  const options = new Map(services.map(service => [service.id, service]));
   for (const work of all) {
     if (work.service_id && !options.has(work.service_id)) {
       options.set(work.service_id, { id: work.service_id, title: work.service_category });
     }
   }
-  return {
-    items: items.slice((page - 1) * pageSize, page * pageSize),
-    total, page, pageSize, totalPages: Math.max(1, Math.ceil(total / pageSize)),
-    brands: [...new Set(all.map((work) => finderBrand(work.vehicle_brand)).filter(Boolean))].sort(),
-    models: [...new Set(all.filter((work) => !params.brand || finderBrand(work.vehicle_brand) === finderBrand(params.brand)).map((work) => finderModel(work.vehicle_model)).filter(Boolean))].sort(),
-    services: [...options.values()],
-    categories: [...new Set(all.flatMap(getWorkServiceLabels))].sort(),
-  };
+  return paginateWorkResults(all, [...options.values()], params);
 }

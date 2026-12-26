@@ -6,6 +6,8 @@ assert.equal(listingSearchPage("/works", {}).canonicalPath, "/works");
 assert.equal(listingSearchPage("/works", { page: "2" }).canonicalPath, "/works?page=2");
 assert.equal(listingSearchPage("/works", { page: "2", utm_source: "google" }).canonicalPath, "/works?page=2");
 assert.equal(listingSearchPage("/works", { q: "매연", page: "2" }).filtered, true);
+assert.equal(listingSearchPage("/works", { symptom: "charging", page: "2" }).filtered, true);
+assert.equal(listingSearchPage("/works", { symptom: "charging", page: "2" }).canonicalPath, "/works");
 assert.equal(listingSearchPage("/works", { brand: "기아" }).canonicalPath, "/works");
 for (const page of ["-2", "1.5", "Infinity", "oops"]) assert.equal(listingSearchPage("/works", { page }).page, 1);
 assert.equal(isIndexableWork({ slug: "real-case", status: "published" }, site), true);

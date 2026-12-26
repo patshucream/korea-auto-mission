@@ -7,7 +7,7 @@ export function listingSearchPage(
   const rawPage = Number(first(params.page) || 1);
   const page = Number.isSafeInteger(rawPage) && rawPage > 0 ? rawPage : 1;
   const filtered = Object.entries(params).some(([key, value]) =>
-    ["q", "brand", "model", "service", "category", "sort"].includes(key) && Boolean(first(value)),
+    ["q", "symptom", "brand", "model", "service", "category", "sort"].includes(key) && Boolean(first(value)),
   );
   return {
     page,

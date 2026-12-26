@@ -1,7 +1,8 @@
-import { finderBrand, finderModel, finderTerms, finderMatches, finderAlternatives } from "@/lib/works/finder";
+import { cache } from "react";
+import { paginateWorkResults } from "@/lib/works/finder";
 import { deriveSplitHours } from "@/lib/business-hours";
 import { getBlogPreviewWorks, isBlogImportPreview, isBlogPreviewWork, mergeBlogPreviewWorks, paginateBlogPreview } from "@/lib/works/blog-imports";
-import { getWorkServiceLabels, workMatchesService, workServiceFilter } from "@/lib/works/services";
+import { getWorkServiceLabels } from "@/lib/works/services";
 import type {
   BeforeAfter,
   Faq,
@@ -215,11 +216,6 @@ export function normalizeWorkSlug(slug: string): string {
     });
     return raw;
   }
-}
-
-function quotePostgrestValue(value: string): string {
-  // 특수문자(·, 공백, 쉼표 등)가 포함된 필터 값 보호
-  return `"${value.replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"`;
 }
 
 export async function getWorkBySlug(slug: string): Promise<WorkCase | null> {
@@ -792,143 +788,49 @@ export async function getSameSymptomWorks(
   }
 }
 
-export async function getPaginatedWorks(params: WorksFilterParams): Promise<PaginatedWorks> {
-  if (!isBlogImportPreview()) return getStoredPaginatedWorks(params);
-  const supabase = await tryCreateClient();
-  const [response, services] = await Promise.all([
-    supabase ? supabase.from("work_cases").select("*").eq("is_published", true) : Promise.resolve({ data: [] }),
-    getPublishedServiceOptions(),
-  ]);
-  const stored = ((response.data || []) as Record<string, unknown>[]).map(mapWork);
-  return paginateBlogPreview(mergeBlogPreviewWorks(stored), services, params);
-}
+// Only public list/search fields; rich editor documents and private CMS fields
+// are not loaded for finding cases. Keep filtering and totals on the same corpus.
+const FINDER_WORK_COLUMNS = [
+  "id", "slug", "title", "subtitle", "excerpt", "vehicle_brand", "vehicle_model",
+  "model_year", "manufacturer", "generation", "fuel_type", "transmission_type", "mileage",
+  "service_id", "service_category", "symptoms", "diagnosis", "cause", "repair_process",
+  "replaced_parts", "work_summary", "detailed_content", "representative_image_path",
+  "vehicle_tags", "symptom_tags", "general_tags", "created_at", "published_at",
+  "is_published", "status", "deleted_at", "gallery_image_paths", "naver_blog_url",
+  "is_featured", "display_order", "seo_title", "seo_description",
+].join(",");
 
-async function getStoredPaginatedWorks(
-  params: WorksFilterParams,
-): Promise<PaginatedWorks> {
-  const page = Math.max(1, params.page ?? 1);
-  const pageSize = Math.min(24, Math.max(1, params.pageSize ?? 12));
-  const sort = params.sort === "oldest" ? "oldest" : "newest";
-
-  const emptyMeta = {
-    brands: [] as string[],
-    models: [] as string[],
-    services: [] as ServiceOption[],
-    categories: [] as string[],
-  };
-
+/** Request-local reuse, including pages showing several service case lists. */
+const getPublishedFinderCorpus = cache(async () => {
+  const services = await getPublishedServiceOptions();
   if (!isSupabaseConfigured()) {
-    let items = [...DEFAULT_WORKS];
-    if (params.q) items = items.filter(w => finderMatches([w.title,w.vehicle_brand,w.vehicle_model,w.symptoms,w.work_summary].join(" "), params.q));
-    if (params.brand) items = items.filter(w => finderBrand(w.vehicle_brand) === finderBrand(params.brand!));
-    if (params.model) items = items.filter(w => finderModel(w.vehicle_model) === finderModel(params.model!));
-    if (params.service) {
-      const service = DEFAULT_SERVICES.find((item) => item.id === params.service);
-      items = items.filter((w) => service ? workMatchesService(w, service) : w.service_id === params.service);
-    } else if (params.category) {
-      items = items.filter((w) => getWorkServiceLabels(w).includes(params.category!));
-    }
-    items.sort((a, b) => {
-      const da = new Date(a.published_at || a.created_at).getTime();
-      const db = new Date(b.published_at || b.created_at).getTime();
-      return sort === "oldest" ? da - db : db - da;
-    });
-    const total = items.length;
-    const start = (page - 1) * pageSize;
-    const pageItems = items.slice(start, start + pageSize);
-    const serviceOptions = DEFAULT_SERVICES.map((s) => ({
-      id: s.id,
-      title: s.title,
-    }));
-    return {
-      items: pageItems,
-      total,
-      page,
-      pageSize,
-      totalPages: Math.max(1, Math.ceil(total / pageSize)),
-      brands: [...new Set(DEFAULT_WORKS.map((w) => finderBrand(w.vehicle_brand)))],
-      models: [...new Set(DEFAULT_WORKS.filter((w) => !params.brand || finderBrand(w.vehicle_brand) === finderBrand(params.brand)).map((w) => finderModel(w.vehicle_model)))],
-      services: serviceOptions,
-      categories: serviceOptions.map((s) => s.title),
-    };
+    return { works: DEFAULT_WORKS.filter(work => work.is_published && (!work.status || work.status === "published") && !work.deleted_at), services };
   }
-
   const supabase = await tryCreateClient();
-  if (!supabase) {
-    return {
-      items: [],
-      total: 0,
-      page,
-      pageSize,
-      totalPages: 1,
-      ...emptyMeta,
-    };
+  if (!supabase) return { works: [] as WorkCase[], services };
+  const rows: Record<string, unknown>[] = [];
+  // Supabase commonly caps a response at 1,000 rows. Read bounded, ordered batches
+  // before filtering; otherwise counts and later pages silently lose older cases.
+  for (let offset = 0; ; ) {
+    const { data, error, count } = await supabase.from("work_cases")
+      .select(FINDER_WORK_COLUMNS, { count: "exact" })
+      .eq("is_published", true).eq("status", "published").is("deleted_at", null)
+      .order("id", { ascending: true }).range(offset, offset + 499);
+    if (error || !data || (data.length === 0 && count !== null && offset < count)) {
+      throw new Error("작업사례 목록을 불러오지 못했습니다.");
+    }
+    rows.push(...data as unknown as Record<string, unknown>[]);
+    offset += data.length;
+    if (!data.length || (count !== null && offset >= count)) break;
   }
+  const works = rows.filter(row => row.is_published === true && row.status === "published" && !row.deleted_at).map(mapWork);
+  return { works, services };
+});
 
-  const [metaRes, serviceOptions] = await Promise.all([
-    supabase.from("work_cases").select("vehicle_brand, vehicle_model").eq("is_published", true),
-    getPublishedServiceOptions(),
-  ]);
-  const metaRows = (metaRes.data || []) as Array<{ vehicle_brand: string; vehicle_model: string }>;
-  let query = supabase
-    .from("work_cases")
-    .select("*", { count: "exact" })
-    .eq("is_published", true);
-
-  if (params.brand) {
-    const aliases = metaRows.filter(r => finderBrand(r.vehicle_brand) === finderBrand(params.brand!)).map(r => r.vehicle_brand);
-    query = query.in("vehicle_brand", [...new Set([params.brand, ...aliases])]);
-  }
-  if (params.model) {
-    const aliases = metaRows.filter(r => finderModel(r.vehicle_model) === finderModel(params.model!)).map(r => r.vehicle_model);
-    query = query.in("vehicle_model", [...new Set([params.model, ...aliases])]);
-  }
-  if (params.service) {
-    const selected = (await getPublishedServiceOptions()).find((service) => service.id === params.service);
-    query = selected ? query.or(workServiceFilter(selected)) : query.eq("service_id", params.service);
-  } else if (params.category) {
-    const label = quotePostgrestValue(params.category);
-    query = query.or(`service_category.eq.${label},general_tags.cs.{${label}}`);
-  }
-  for (const term of finderTerms(params.q)) {
-    // Recognized symptom phrases are tokenized; separate words are ANDed.
-    query = query.or(finderAlternatives(term).flatMap(word => ["title","vehicle_brand","vehicle_model","symptoms","work_summary"].map(field => `${field}.ilike.%${word}%`)).join(","));
-  }
-
-  query = query.order("published_at", {
-    ascending: sort === "oldest",
-    nullsFirst: false,
-  });
-
-  const from = (page - 1) * pageSize;
-  const to = from + pageSize - 1;
-
-  const { data, error, count } = await query.range(from, to);
-
-  if (error) {
-    return {
-      items: [],
-      total: 0,
-      page,
-      pageSize,
-      totalPages: 1,
-      ...emptyMeta,
-    };
-  }
-
-  const total = count ?? 0;
-
-  return {
-    items: ((data as Record<string, unknown>[]) || []).map(mapWork),
-    total,
-    page,
-    pageSize,
-    totalPages: Math.max(1, Math.ceil(total / pageSize)),
-    brands: [...new Set(metaRows.map((r) => finderBrand(r.vehicle_brand)).filter(Boolean))].sort(),
-    models: [...new Set(metaRows.filter((r) => !params.brand || finderBrand(r.vehicle_brand) === finderBrand(params.brand)).map((r) => finderModel(r.vehicle_model)).filter(Boolean))].sort(),
-    services: serviceOptions,
-    categories: serviceOptions.map((s) => s.title),
-  };
+export async function getPaginatedWorks(params: WorksFilterParams): Promise<PaginatedWorks> {
+  const { works, services } = await getPublishedFinderCorpus();
+  if (isBlogImportPreview()) return paginateBlogPreview(mergeBlogPreviewWorks(works), services, params);
+  return paginateWorkResults(works, services, params);
 }
 
 export async function getApprovedReviews(options?: {

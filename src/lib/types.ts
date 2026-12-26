@@ -255,6 +255,8 @@ export type HomepageData = {
 
 export type WorksFilterParams = {
   q?: string;
+  /** Recorded symptom shortcut, independent of free-text search. */
+  symptom?: string;
   brand?: string;
   model?: string;
   /** 서비스 UUID (권장) */

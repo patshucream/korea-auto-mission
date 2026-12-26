@@ -13,6 +13,7 @@ import { SmsLink } from "@/components/ui/SmsLink";
 import { dieselGuides, dieselGuidePath } from "@/lib/diesel-guides";
 import { getPaginatedWorks, getSiteSettings } from "@/lib/data/content";
 import { getMapUrl, getReservationUrl, SITE_URL, telHref } from "@/lib/utils";
+import { selectCleaningWorks } from "./work-selection";
 import s from "../transmission/page.module.css";
 
 const path = "/services/diesel-cleaning";
@@ -37,8 +38,8 @@ const faqs = [
 
 export default async function DieselCleaningPage() {
   const [settings, ...results] = await Promise.all([getSiteSettings(), ...services.map(service => getPaginatedWorks({ category: service.category, pageSize: 6 }))]);
-  const works = Array.from(new Map(results.flatMap(result => result.items).map(work => [work.id, work])).values()).slice(0, 6);
-  const featured = works.find(work => /스포티지/.test(work.title)) || works[0];
+  const works = selectCleaningWorks(results.map(result => result.items));
+  const featured = works[0];
   const phone = telHref(settings.phone);
   const data = { "@context": "https://schema.org", "@type": "Service", name: title, description, url: `${SITE_URL}${path}`, serviceType: "흡기, 인젝터, DPF 점검 및 클리닝", areaServed: { "@type": "City", name: "부산광역시" }, provider: { "@type": "AutoRepair", name: settings.business_name, url: SITE_URL, telephone: settings.phone, address: { "@type": "PostalAddress", streetAddress: settings.address, addressCountry: "KR" } } };
   return <>
@@ -62,7 +63,7 @@ export default async function DieselCleaningPage() {
       <nav className={s.sectionNav} aria-label="디젤 클리닝 안내 목차"><a href="#cleaning-services">작업별 안내</a><a href="#repair-cases">실제 작업 사례</a><a href="#consultation">차량 상담</a><a href="#repair-faq">비용·입고 안내</a></nav>
       <div className={s.promise}><span>차량 상태에 맞는 작업 안내</span><span>견적 확인 후 정비 진행</span><span>실제 작업 사진 공개</span></div>
       <section id="cleaning-services" className={s.section}><p className={s.eyebrow}>한 가지 작업씩 정확하게</p><h2>흡기, 인젝터, DPF.<br />필요한 작업은 차량마다 다릅니다.</h2><div className={s.symptoms}>{services.map((service, i)=><article key={service.title}><span className={s.number}>0{i+1}</span><h3>{service.title}</h3><p>{service.body}</p><Link className={s.textLink} href={dieselGuidePath(dieselGuides[i].slug)}>{service.title} 비용·작업 안내 ↗</Link></article>)}</div></section>
-      <section id="repair-cases" className={`${s.section} ${s.casesSection}`}><p className={s.eyebrow}>사진으로 확인하는 실제 정비</p><h2>내 차와 비슷한 작업을<br />먼저 확인해 보세요.</h2><p className={s.sectionLead}>각 사례에 실제 진행한 작업을 모두 표시했습니다.</p><div className={s.cases}>{works.map(work=><WorkCard key={work.id} work={work} />)}</div></section>
+      <section id="repair-cases" className={`${s.section} ${s.casesSection}`}><p className={s.eyebrow}>사진으로 확인하는 실제 정비</p><h2>내 차와 비슷한 작업을<br />먼저 확인해 보세요.</h2><p className={s.sectionLead}>흡기·인젝터·DPF 분야의 최근 사례를 모았습니다. 각 사례에서 실제 진행한 작업을 확인하세요.</p><div className={s.cases}>{works.map(work=><WorkCard key={work.id} work={work} />)}</div></section>
       <ConsultationHelper settings={settings} service="디젤 클리닝" symptoms={["출력 저하", "떨림", "경고등", "흡기 점검", "인젝터 점검", "DPF 점검"]} />
       <section id="repair-faq" className={`${s.section} ${s.faqSection}`}><div><p className={s.eyebrow}>방문 전에 궁금한 점</p><h2>비용과 작업 범위 안내.</h2></div><div className={s.faqs}>{faqs.map(faq=><details key={faq.q}><summary>{faq.q}<span aria-hidden="true">+</span></summary><p>{faq.a}</p></details>)}</div></section>
       <section className={`${s.section} ${s.visit}`}><div><p className={s.eyebrow}>방문 일정부터 상담하세요</p><h2>{settings.business_name}</h2><p className={s.sectionLead}>{settings.address}</p><a className={s.phone} href={phone}>{settings.phone}</a><div className={s.actions}><a className={s.primary} href={getReservationUrl(settings)} target="_blank" rel="noopener noreferrer">네이버 매장 정보 ↗</a><a className={s.textLink} href={getMapUrl(settings)} target="_blank" rel="noopener noreferrer">지도에서 위치 확인 ↗</a></div></div><BusinessHours settings={settings} className={s.hours} /></section>

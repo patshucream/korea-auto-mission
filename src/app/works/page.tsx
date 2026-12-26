@@ -38,13 +38,15 @@ export default async function WorksPage({ searchParams }: Props) {
   const params = await searchParams;
   const { page } = listingSearchPage("/works", params);
   const q = first(params.q);
+  const symptom = first(params.symptom);
   const brand = first(params.brand);
   const model = first(params.model);
   const service = first(params.service);
-  const hasFilter = Boolean(q || brand || model || service || first(params.category));
+  const hasFilter = Boolean(q || symptom || brand || model || service || first(params.category));
 
   const result = await getPaginatedWorks({
     q,
+    symptom,
     brand,
     model,
     service,
@@ -58,6 +60,7 @@ export default async function WorksPage({ searchParams }: Props) {
   const makeHref = (nextPage: number) => {
     const sp = new URLSearchParams();
     if (q) sp.set("q", q);
+    if (symptom) sp.set("symptom", symptom);
     if (brand) sp.set("brand", brand);
     if (model) sp.set("model", model);
     if (service) sp.set("service", service);
@@ -102,8 +105,8 @@ export default async function WorksPage({ searchParams }: Props) {
                 </p>
                 <p className="mt-3 text-muted">등록된 사례 중 일치하는 기록이 없다는 뜻이며, 정비 가능 여부는 상담으로 확인할 수 있습니다.</p>
                 <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                  {q && (brand || model) && <Link className="btn btn-secondary" href={`/works?${new URLSearchParams({...(brand?{brand}:{}),...(model?{model}:{})})}`}>이 차종의 다른 증상 보기</Link>}
-                  {q && (brand || model) && <Link className="btn btn-secondary" href={`/works?${new URLSearchParams({q})}`}>다른 차종의 비슷한 증상 보기</Link>}
+                  {(q || symptom) && (brand || model) && <Link className="btn btn-secondary" href={`/works?${new URLSearchParams({...(brand?{brand}:{}),...(model?{model}:{})})}`}>이 차종의 다른 증상 보기</Link>}
+                  {(q || symptom) && (brand || model) && <Link className="btn btn-secondary" href={`/works?${new URLSearchParams({...(q?{q}:{}),...(symptom?{symptom}:{})})}`}>다른 차종의 비슷한 증상 보기</Link>}
                   <Link href="/works" className="btn btn-primary">
                     필터 초기화
                   </Link>
