@@ -11296,5 +11296,547 @@
       "repair_duration": "",
       "warranty_info": ""
     }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224530578947",
+      "url": "https://blog.naver.com/koreaautolife/224530578947",
+      "title": "랜드로버 디스커버리 스포츠 DPF 클리닝, 재생만으로 충분할까?",
+      "publishedAt": "2026-12-25T17:03:49+09:00",
+      "editorNote": "2026-12-26 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjVfMjI3/MDAxNzk4MTc5NjE2ODU1.hN3c3Tt8JTJSwZunHZq03RUxaluVmhJ5Wf5edmH6RQwg.O48IXetxxRXIhwEiNG4AFEACcjZeUjA8CIP2tJ3-JOsg.JPEG/SE-438be739-afa5-440e-8d01-99874e394857.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224530578947/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjVfMTc1/MDAxNzk4MTc5NTQ2NzEw.hoOTyna_qerRQaIgWw0KPqeVvJ7g4AOGUw1sDRaOROIg.aVme7vO7hsVrEhd1V7rmK8-uLudRnZc7oaRoSvGP-vUg.JPEG/1797917582016.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224530578947/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjVfMTA2/MDAxNzk4MTc5NTQ3MzA2.zly_A9NYAWU0orwXJJ_ZvmbEpcf6hfy1MNDFnUNCikAg.FKoVUJtQVEAlBGvEIXw2d8mSpOsBgbNFCJE7nnwWlkgg.JPEG/1797917582061.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224530578947/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjVfMjkz/MDAxNzk4MTc5NTQ3MTI1.2UagBWA_Q1TwUtog0_hEoeu3t13DQjaydIypFEMC26Yg.B9bwCdBqTP3kZnDfsTmnNKck5rpgbj9d_91ILb-bTL4g.JPEG/1797917582108.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224530578947/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjVfMTkx/MDAxNzk4MTg1NjQ3Nzgy.nfV1caiwthT5-KR28lwsfGwRZTGmOQnTcMxeLu2WHyMg.feVHUnG6EF_fH5skpAT2n-1GJSLsnO-dPl-LdTS3ou0g.JPEG/SE-fc11224a-0268-4722-9dc3-2610fb0a9582.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224530578947/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjVfMTUz/MDAxNzk4MTc5NTQ3MTc2.leijrrVzu-UR6XPcbVgzlK6EOzcztSs6a3m2w0szU7Mg.iUDdIrM230-wyDxT_fcG5KZVP3HWNj7bE8BrIUTkogcg.JPEG/1797917582169.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224530578947/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjVfNjMg/MDAxNzk4MTg1NzEwOTY4.hoVEqkLRMSM-9NIVWkTaPGK6itVDAgigTR5xZayNa68g.OWpNAn23jC_vqpt5LhAzhtsA1h6W_G1M-ZWTsHNcC04g.JPEG/SE-fa1215a8-40d2-4610-be9e-25ecac9699c8.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224530578947/07.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "f7b6b8fc-b869-484a-906b-71c0d4c7f159",
+      "slug": "naver-224530578947",
+      "title": "디스커버리 스포츠 DPF 탈거 클리닝·13만 km 관리 사례",
+      "subtitle": "랜드로버 디스커버리 스포츠가 관리 주기에 맞춰 DPF 클리닝을 위해 방문했습니다. 입고 당시 주행거리는 133,728km입니다. 기존 DPF를 차량에서 내려 장비로 세척하고 다시 장착한 사례입니다.",
+      "excerpt": "랜드로버 디스커버리 스포츠가 관리 주기에 맞춰 DPF 클리닝을 위해 방문했습니다. 입고 당시 주행거리는 133,728km입니다. 기존 DPF를 차량에서 내려 장비로 세척하고 다시 장착한 사례입니다.",
+      "vehicle_brand": "랜드로버",
+      "manufacturer": "랜드로버",
+      "vehicle_model": "디스커버리 스포츠",
+      "model_year": "",
+      "mileage": "133,728km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "8b322363-aca4-4eea-b4b4-581643ab0884",
+      "service_category": "DPF 클리닝",
+      "symptoms": "관리 주기에 맞춘 DPF 클리닝 의뢰",
+      "diagnosis": "배기 라인을 분리해 DPF를 작업장 바닥에 내려놓았습니다. 차량에 장착돼 있을 때는 금속 케이스와 방열판에 가려지는 부분입니다. 이번 작업은 기존 필터를 세척해 다시 사용하는 탈거 클리닝입니다.",
+      "cause": "",
+      "repair_process": "탈거한 DPF를 장비에 고정하고 호스를 연결해 세척했습니다. 주행 중 재생으로 줄어드는 그을음과 달리 필터에 남는 재 성분도 있어, 재생과 탈거 클리닝을 구분해 관리 이력을 기록하는 것이 좋습니다. 세척수 색깔만으로 필터가 막힌 정도나 성능 개선 수치를 판단하지 않습니다.",
+      "replaced_parts": "",
+      "work_summary": "기존 DPF를 탈거해 장비로 세척하고 다시 장착했습니다. 진단기에는 고장 진단 코드 삭제 및 읽기 절차 완료 안내가 표시됐습니다.",
+      "detailed_content": "13만 km 디스커버리 스포츠의 DPF 관리\n\n랜드로버 디스커버리 스포츠가 관리 주기에 맞춰 DPF 클리닝을 위해 방문했습니다. 입고 당시 주행거리는 133,728km입니다. 기존 DPF를 차량에서 내려 장비로 세척하고 다시 장착한 사례입니다.\n\n차량 하부에서 DPF 탈거\n\n배기 라인을 분리해 DPF를 작업장 바닥에 내려놓았습니다. 차량에 장착돼 있을 때는 금속 케이스와 방열판에 가려지는 부분입니다. 이번 작업은 기존 필터를 세척해 다시 사용하는 탈거 클리닝입니다.\n\n세척 장비에 연결한 DPF\n\n탈거한 DPF를 장비에 고정하고 호스를 연결해 세척했습니다. 주행 중 재생으로 줄어드는 그을음과 달리 필터에 남는 재 성분도 있어, 재생과 탈거 클리닝을 구분해 관리 이력을 기록하는 것이 좋습니다. 세척수 색깔만으로 필터가 막힌 정도나 성능 개선 수치를 판단하지 않습니다.\n\n재장착과 진단기 확인\n\n세척한 기존 DPF를 다시 장착했습니다. 진단 화면의 ‘디젤 미립자 필터 교체’는 선택 가능한 정비 메뉴이며 이번 차량의 DPF 신품 교체를 뜻하지 않습니다. 화면 중앙에는 고장 진단 코드 삭제 및 읽기 절차 완료가 표시됐습니다. 관리 상담 시 주행거리와 최근 운행 거리 변화, 이전 재생·클리닝 이력을 알려주세요.",
+      "content_html": "<h2>13만 km 디스커버리 스포츠의 DPF 관리</h2><p>랜드로버 디스커버리 스포츠가 관리 주기에 맞춰 DPF 클리닝을 위해 방문했습니다. 입고 당시 주행거리는 133,728km입니다. 기존 DPF를 차량에서 내려 장비로 세척하고 다시 장착한 사례입니다.</p><figure><img src=\"/blog-imports/224530578947/02.jpg\" alt=\"디스커버리 스포츠 입고 당시 주행거리 133,728km\" loading=\"lazy\" /><figcaption>디스커버리 스포츠 입고 당시 주행거리 133,728km</figcaption></figure><h2>차량 하부에서 DPF 탈거</h2><p>배기 라인을 분리해 DPF를 작업장 바닥에 내려놓았습니다. 차량에 장착돼 있을 때는 금속 케이스와 방열판에 가려지는 부분입니다. 이번 작업은 기존 필터를 세척해 다시 사용하는 탈거 클리닝입니다.</p><figure><img src=\"/blog-imports/224530578947/03.jpg\" alt=\"탈거한 디스커버리 스포츠 DPF와 배기 라인\" loading=\"lazy\" /><figcaption>탈거한 디스커버리 스포츠 DPF와 배기 라인</figcaption></figure><figure><img src=\"/blog-imports/224530578947/04.jpg\" alt=\"DPF를 탈거한 차량 하부\" loading=\"lazy\" /><figcaption>DPF를 탈거한 차량 하부</figcaption></figure><h2>세척 장비에 연결한 DPF</h2><p>탈거한 DPF를 장비에 고정하고 호스를 연결해 세척했습니다. 주행 중 재생으로 줄어드는 그을음과 달리 필터에 남는 재 성분도 있어, 재생과 탈거 클리닝을 구분해 관리 이력을 기록하는 것이 좋습니다. 세척수 색깔만으로 필터가 막힌 정도나 성능 개선 수치를 판단하지 않습니다.</p><figure><img src=\"/blog-imports/224530578947/05.jpg\" alt=\"DPF를 고정하고 호스를 연결한 세척 장비\" loading=\"lazy\" /><figcaption>DPF를 고정하고 호스를 연결한 세척 장비</figcaption></figure><figure><img src=\"/blog-imports/224530578947/06.jpg\" alt=\"디스커버리 스포츠 DPF 장비 클리닝 과정\" loading=\"lazy\" /><figcaption>디스커버리 스포츠 DPF 장비 클리닝 과정</figcaption></figure><h2>재장착과 진단기 확인</h2><p>세척한 기존 DPF를 다시 장착했습니다. 진단 화면의 ‘디젤 미립자 필터 교체’는 선택 가능한 정비 메뉴이며 이번 차량의 DPF 신품 교체를 뜻하지 않습니다. 화면 중앙에는 고장 진단 코드 삭제 및 읽기 절차 완료가 표시됐습니다. 관리 상담 시 주행거리와 최근 운행 거리 변화, 이전 재생·클리닝 이력을 알려주세요.</p><figure><img src=\"/blog-imports/224530578947/07.jpg\" alt=\"작업 후 진단 절차 완료가 표시된 화면\" loading=\"lazy\" /><figcaption>작업 후 진단 절차 완료가 표시된 화면</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224530578947\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224530578947/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "랜드로버",
+        "디스커버리 스포츠"
+      ],
+      "symptom_tags": [
+        "예방 관리",
+        "DPF 클리닝"
+      ],
+      "general_tags": [
+        "DPF 클리닝",
+        "블로그 정비 기록",
+        "디스커버리 스포츠"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224530578947",
+      "created_at": "2026-12-25T17:03:49+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "디스커버리 스포츠 DPF 탈거 클리닝·13만 km 관리 사례",
+      "seo_description": "랜드로버 디스커버리 스포츠가 관리 주기에 맞춰 DPF 클리닝을 위해 방문했습니다. 입고 당시 주행거리는 133,728km입니다. 기존 DPF를 차량에서 내려 장비로 세척하고 다시 장착한 사례입니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224527205833",
+      "url": "https://blog.naver.com/koreaautolife/224527205833",
+      "title": "싼타페 DM 흡기·DPF 클리닝｜10만 km 앞두고 카본은 얼마나 쌓였을까?",
+      "publishedAt": "2026-12-22T23:58:39+09:00",
+      "editorNote": "2026-12-26 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfMzMg/MDAxNzk3OTEyMjQ4NTM3.oqOgFAFg1TWTKQdEEA9211RQ4Sv2c6jXi2oghPHtiCYg.zgPdMwXIio3VWgb5YoRV51ZFQX1xAQFXtG1D-R3Jv5wg.JPEG/SE-01a3b062-2fbf-4f36-9eb2-32e3c17354d7.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfMjA3/MDAxNzk3OTA5NzQ3NTAx.txXNapzrq-_r_peXerH1oUXARg2jxv2J766ANHCPaxIg.jBHS6v62KUtDCXLBfQULc7-lOqvNJ0akJx8BYnEAi80g.JPEG/1797585398897.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfMjk1/MDAxNzk3OTA5NzQ4OTgw.c53eibSPOOiwQqb5rW-o3IFtkXv1bQAG73bsUeYZN-Ug.tEx3vHqxyOxz8n65JEnaJ-SxMwvqUmx3Jz2oRnT-0Ckg.JPEG/1797585398953.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfMjEw/MDAxNzk3OTA5NzQ4NTA0.plVyM2wShZpykwEKMglnsfB6XCTcdk6oZ_XHeRd6nU4g.Swt6272gJdbrkdsQPCoMqzMhMXgpCcZwlQ7udj7j9wog.JPEG/1797585398987.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfOTIg/MDAxNzk3OTA5NzUwMzc2.rQ5wxxhW8zhGR-hQZke6KX56WRtG0rkmQVFKfSt3Avkg.vNt1rrOkt6MoW3H_Nu0zd6NBBKdy2R0vXGGyoN9xdAgg.JPEG/1797585399284.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/14.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfMTk0/MDAxNzk3OTA5NzQ3NTE4.YaLf11TkqrR0ydNqqtgcoIV7xivLaO8juRcTsK_tIfYg.3fHyemCXZ93wd_fEk1x5axRLOKMLMANhwxP7SwrGHuEg.JPEG/1797585399539.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/18.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfMjk4/MDAxNzk3OTA5NzQ3NDY2.FBQr8EFIWQEl47E8YOIQxNVCHzfNtxLp-aDtEUOfB6Yg.OlE1iZpVyuIemvGzAM2TW5B08vz2zLA7s0U0N6WiC5cg.JPEG/1797585399571.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/19.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMjJfNzIg/MDAxNzk3OTA5NzQ4MTEw.zm0Jimj6lHlpodIMareRa05U1MZXyPY77SEEfm075Akg.Ftx5D7gsLw_8CCQ514DUJZz1CbEXK6q_w4KxOP_1zDkg.JPEG/1797585399653.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224527205833/21.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "0fd8166d-1ca1-4145-ba09-c4083c8b7bfb",
+      "slug": "naver-224527205833",
+      "title": "싼타페 DM 흡기·DPF 클리닝과 엔진 마운트 교환",
+      "subtitle": "현대 싼타페 DM이 평소 챙기던 관리 주기에 맞춰 방문했습니다. 주행거리는 98,229km이며, 이번에는 흡기와 DPF 클리닝에 엔진 마운트 교환을 함께 진행했습니다.",
+      "excerpt": "현대 싼타페 DM이 평소 챙기던 관리 주기에 맞춰 방문했습니다. 주행거리는 98,229km이며, 이번에는 흡기와 DPF 클리닝에 엔진 마운트 교환을 함께 진행했습니다.",
+      "vehicle_brand": "현대",
+      "manufacturer": "현대",
+      "vehicle_model": "싼타페 DM",
+      "model_year": "",
+      "mileage": "98,229km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "48e02a71-0e47-43c3-803f-dadf181d7cd1",
+      "service_category": "흡기 클리닝",
+      "symptoms": "관리 주기에 맞춘 흡기·DPF 클리닝 의뢰",
+      "diagnosis": "차량에서 DPF를 내려 세척기에 고정하고 호스를 연결했습니다. DPF의 그을음을 태우는 재생과 탈거해 세척하는 작업은 구분됩니다. 이번 작업은 기존 DPF를 장비로 클리닝한 사례입니다.",
+      "cause": "",
+      "repair_process": "흡기매니폴드와 연결 배관을 분리하자 통로 벽과 스월 플랩 주변에 붙은 카본이 드러났습니다. 흡기 통로와 스로틀바디, EGR 배관·쿨러를 세척했습니다. 공기가 지나는 안쪽과 날개·축 주변을 함께 살펴 누적 오염을 정리하는 과정입니다.",
+      "replaced_parts": "엔진 마운트",
+      "work_summary": "흡기와 DPF를 탈거해 클리닝하고 엔진 마운트를 교환했습니다.",
+      "detailed_content": "98,229km 싼타페 DM의 흡기·DPF 관리\n\n현대 싼타페 DM이 평소 챙기던 관리 주기에 맞춰 방문했습니다. 주행거리는 98,229km이며, 이번에는 흡기와 DPF 클리닝에 엔진 마운트 교환을 함께 진행했습니다.\n\nDPF 탈거 후 장비 세척\n\n차량에서 DPF를 내려 세척기에 고정하고 호스를 연결했습니다. DPF의 그을음을 태우는 재생과 탈거해 세척하는 작업은 구분됩니다. 이번 작업은 기존 DPF를 장비로 클리닝한 사례입니다.\n\n흡기매니폴드와 EGR 통로의 카본 정리\n\n흡기매니폴드와 연결 배관을 분리하자 통로 벽과 스월 플랩 주변에 붙은 카본이 드러났습니다. 흡기 통로와 스로틀바디, EGR 배관·쿨러를 세척했습니다. 공기가 지나는 안쪽과 날개·축 주변을 함께 살펴 누적 오염을 정리하는 과정입니다.\n\n엔진 마운트도 함께 교환\n\n이번에는 엔진 무게를 지지하고 진동 전달을 줄이는 엔진 마운트도 교환했습니다. 흔히 엔진 미미라고 부르는 부품입니다. 작업 시기는 주행거리만으로 정하지 않으며, 상담하실 때 마지막 정비 시점과 작업 부위, 평소 운행 환경을 함께 알려주세요.",
+      "content_html": "<h2>98,229km 싼타페 DM의 흡기·DPF 관리</h2><p>현대 싼타페 DM이 평소 챙기던 관리 주기에 맞춰 방문했습니다. 주행거리는 98,229km이며, 이번에는 흡기와 DPF 클리닝에 엔진 마운트 교환을 함께 진행했습니다.</p><figure><img src=\"/blog-imports/224527205833/02.jpg\" alt=\"싼타페 DM 입고 당시 주행거리 98,229km\" loading=\"lazy\" /><figcaption>싼타페 DM 입고 당시 주행거리 98,229km</figcaption></figure><h2>DPF 탈거 후 장비 세척</h2><p>차량에서 DPF를 내려 세척기에 고정하고 호스를 연결했습니다. DPF의 그을음을 태우는 재생과 탈거해 세척하는 작업은 구분됩니다. 이번 작업은 기존 DPF를 장비로 클리닝한 사례입니다.</p><figure><img src=\"/blog-imports/224527205833/04.jpg\" alt=\"차량에서 분리한 싼타페 DM DPF\" loading=\"lazy\" /><figcaption>차량에서 분리한 싼타페 DM DPF</figcaption></figure><figure><img src=\"/blog-imports/224527205833/05.jpg\" alt=\"세척 장비에 연결한 DPF\" loading=\"lazy\" /><figcaption>세척 장비에 연결한 DPF</figcaption></figure><h2>흡기매니폴드와 EGR 통로의 카본 정리</h2><p>흡기매니폴드와 연결 배관을 분리하자 통로 벽과 스월 플랩 주변에 붙은 카본이 드러났습니다. 흡기 통로와 스로틀바디, EGR 배관·쿨러를 세척했습니다. 공기가 지나는 안쪽과 날개·축 주변을 함께 살펴 누적 오염을 정리하는 과정입니다.</p><figure><img src=\"/blog-imports/224527205833/14.jpg\" alt=\"세척대에 놓은 흡기매니폴드와 연결 부품\" loading=\"lazy\" /><figcaption>세척대에 놓은 흡기매니폴드와 연결 부품</figcaption></figure><figure><img src=\"/blog-imports/224527205833/18.jpg\" alt=\"클리닝을 진행한 EGR 쿨러 통로\" loading=\"lazy\" /><figcaption>클리닝을 진행한 EGR 쿨러 통로</figcaption></figure><figure><img src=\"/blog-imports/224527205833/19.jpg\" alt=\"클리닝한 흡기매니폴드의 날개와 통로\" loading=\"lazy\" /><figcaption>클리닝한 흡기매니폴드의 날개와 통로</figcaption></figure><h2>엔진 마운트도 함께 교환</h2><p>이번에는 엔진 무게를 지지하고 진동 전달을 줄이는 엔진 마운트도 교환했습니다. 흔히 엔진 미미라고 부르는 부품입니다. 작업 시기는 주행거리만으로 정하지 않으며, 상담하실 때 마지막 정비 시점과 작업 부위, 평소 운행 환경을 함께 알려주세요.</p><figure><img src=\"/blog-imports/224527205833/21.jpg\" alt=\"교환 작업에 사용한 엔진 마운트\" loading=\"lazy\" /><figcaption>교환 작업에 사용한 엔진 마운트</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224527205833\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224527205833/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "현대",
+        "싼타페 DM"
+      ],
+      "symptom_tags": [
+        "예방 관리",
+        "흡기 카본"
+      ],
+      "general_tags": [
+        "흡기 클리닝",
+        "블로그 정비 기록",
+        "싼타페 DM",
+        "DPF 클리닝",
+        "엔진 마운트 교환"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224527205833",
+      "created_at": "2026-12-22T23:58:39+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "싼타페 DM 흡기·DPF 클리닝과 엔진 마운트 교환",
+      "seo_description": "현대 싼타페 DM이 평소 챙기던 관리 주기에 맞춰 방문했습니다. 주행거리는 98,229km이며, 이번에는 흡기와 DPF 클리닝에 엔진 마운트 교환을 함께 진행했습니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224524751390",
+      "url": "https://blog.naver.com/koreaautolife/224524751390",
+      "title": "BMW 5GT 흡기·인젝터 클리닝 전후｜11만 km 첫 디젤클리닝 괜찮을까?",
+      "publishedAt": "2026-12-21T10:31:27+09:00",
+      "editorNote": "2026-12-26 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfMzMg/MDAxNzk3NjUxMjY2MjU2._ALfbGpOLghl1nbBxRqbRn81cCQM-rh35VdkPr3JaQQg.p_XUUJUsKEZLkfqkUf1B9-NrWKJjZARCMUOzv_ZzX7Yg.JPEG/1797401871590.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfNjUg/MDAxNzk3NjUxMjY2MTU1.HgxyCWgQh8fhyphs_IJS_E5GThhKhtxJvmUb2Pxoh4og.AkFsVN53BZihRE0NXPE2eUxYxqm9pMNwe_RPD8UTwQkg.JPEG/1797401871684.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfNTMg/MDAxNzk3NjUxMjY2NTYy.PBfmsK7PhJhkw7RSfyoViVmw7qMsFw9YubdmhvMq8mwg.NUPiiPBKGi9VZQamqpsez1FN3ZX01SWCVEaC3ayjPXQg.JPEG/1797401871744.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfMTE4/MDAxNzk3NjUxMjY2NTkz.C-vro71miyIVq3BvmnFqycRkxr7o5zOAwQcZhTewJQsg.hrYQ4nPJ2p5va21VI3ulUVNzVTpGQOVszbifvmFdXHsg.JPEG/1797401871834.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/05.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfMTUw/MDAxNzk3NjUxMzIyMzM4.AetJfDANbWn9EmivA1dCou7kyNFuk0OanjiN87X19xIg.nRo-dzXT_DaZXSIYyyeiNQcowP0JuIjiIN-Cdk07mXMg.JPEG/1797401872159.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfMTcz/MDAxNzk3NjUxMjY3ODQz.Mj5y4eM4G0r39v5ez6QOxeW4wZv7qNgTTP2p0c4AkEkg.MSNu85G3rXFKsl9v3h7Q_CzBm_xAPJgzWRUpFE__r6Ig.JPEG/1797401872208.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfMTQ2/MDAxNzk3NjUxMjY3Nzgx.o7cIryUtH8tMCvNq_Bro-LF1o-WpDrfzBizY989t_Skg.MnPsYFUrnmZjnb6CV_eKckEiR9D9ZdGZkEoDZd6oaBYg.JPEG/1797401872286.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/11.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTlfMTc1/MDAxNzk3NjUxMjY4MzYx.XaQENgwIkXa4R3TA3P6SUmTdiDPL5oZKh1rmPhuY6v8g.MjZ6mqQEvmR7WJeIipz6zt4R0G4Ew08wl7ZPjEsGJe0g.JPEG/1797401872413.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224524751390/13.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "defbb6e2-0779-4aa5-8a69-e725ca3081fb",
+      "slug": "naver-224524751390",
+      "title": "BMW 5GT 흡기·인젝터 클리닝·11만 km 관리 사례",
+      "subtitle": "주행거리 115,106km의 BMW 5GT입니다. 차주님은 특별한 운행 불편 없이 관리 주기에 맞춰 흡기와 인젝터 클리닝을 맡겼습니다. 이번 사례는 기존 인젝터와 흡기 부품을 탈거해 세척한 기록입니다.",
+      "excerpt": "주행거리 115,106km의 BMW 5GT입니다. 차주님은 특별한 운행 불편 없이 관리 주기에 맞춰 흡기와 인젝터 클리닝을 맡겼습니다. 이번 사례는 기존 인젝터와 흡기 부품을 탈거해 세척한 기록입니다.",
+      "vehicle_brand": "BMW",
+      "manufacturer": "BMW",
+      "vehicle_model": "5GT",
+      "model_year": "",
+      "mileage": "115,106km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "48e02a71-0e47-43c3-803f-dadf181d7cd1",
+      "service_category": "흡기 클리닝",
+      "symptoms": "특별한 불편 증상 없이 관리 주기에 맞춰 흡기·인젝터 클리닝 의뢰",
+      "diagnosis": "엔진에서 인젝터 6개를 분리하고 연소실을 향하는 노즐 끝의 침전물을 클리닝했습니다. 사진으로 확인할 수 있는 부분은 노즐의 표면 상태입니다. 실제 분사량의 정상 여부는 별도의 시험 항목이므로 외관 사진만으로 판단하지 않습니다.",
+      "cause": "",
+      "repair_process": "분리한 흡기매니폴드의 각 통로와 날개·축 주변을 살폈습니다. 배기가스 재순환 과정에서 넘어오는 그을음과 유분이 벽과 모서리에 쌓일 수 있어, 에어필터 관리와는 별개로 흡기 내부의 오염을 확인합니다.",
+      "replaced_parts": "",
+      "work_summary": "기존 인젝터 6개의 노즐부와 흡기매니폴드·흡기 입구 부품을 클리닝했습니다.",
+      "detailed_content": "특별한 불편 없이 관리 목적으로 입고\n\n주행거리 115,106km의 BMW 5GT입니다. 차주님은 특별한 운행 불편 없이 관리 주기에 맞춰 흡기와 인젝터 클리닝을 맡겼습니다. 이번 사례는 기존 인젝터와 흡기 부품을 탈거해 세척한 기록입니다.\n\n인젝터 6개 탈거와 노즐부 클리닝\n\n엔진에서 인젝터 6개를 분리하고 연소실을 향하는 노즐 끝의 침전물을 클리닝했습니다. 사진으로 확인할 수 있는 부분은 노즐의 표면 상태입니다. 실제 분사량의 정상 여부는 별도의 시험 항목이므로 외관 사진만으로 판단하지 않습니다.\n\n흡기매니폴드 통로와 스월 플랩 확인\n\n분리한 흡기매니폴드의 각 통로와 날개·축 주변을 살폈습니다. 배기가스 재순환 과정에서 넘어오는 그을음과 유분이 벽과 모서리에 쌓일 수 있어, 에어필터 관리와는 별개로 흡기 내부의 오염을 확인합니다.\n\n흡기와 인젝터 관리 이력 정리\n\n흡기 통로와 입구 부품을 세척하고 기존 인젝터 클리닝을 마쳤습니다. 이번 차량의 관리 항목은 흡기와 인젝터 두 곳입니다. 다음 관리 상담을 위해 작업 날짜와 주행거리뿐 아니라 실제 세척한 부위를 함께 기록해 두시면 좋습니다.",
+      "content_html": "<h2>특별한 불편 없이 관리 목적으로 입고</h2><p>주행거리 115,106km의 BMW 5GT입니다. 차주님은 특별한 운행 불편 없이 관리 주기에 맞춰 흡기와 인젝터 클리닝을 맡겼습니다. 이번 사례는 기존 인젝터와 흡기 부품을 탈거해 세척한 기록입니다.</p><figure><img src=\"/blog-imports/224524751390/02.jpg\" alt=\"BMW 5GT 입고 당시 주행거리 115,106km\" loading=\"lazy\" /><figcaption>BMW 5GT 입고 당시 주행거리 115,106km</figcaption></figure><h2>인젝터 6개 탈거와 노즐부 클리닝</h2><p>엔진에서 인젝터 6개를 분리하고 연소실을 향하는 노즐 끝의 침전물을 클리닝했습니다. 사진으로 확인할 수 있는 부분은 노즐의 표면 상태입니다. 실제 분사량의 정상 여부는 별도의 시험 항목이므로 외관 사진만으로 판단하지 않습니다.</p><figure><img src=\"/blog-imports/224524751390/03.jpg\" alt=\"BMW 5GT에서 탈거한 인젝터 6개\" loading=\"lazy\" /><figcaption>BMW 5GT에서 탈거한 인젝터 6개</figcaption></figure><figure><img src=\"/blog-imports/224524751390/05.jpg\" alt=\"노즐부 클리닝을 진행한 기존 인젝터\" loading=\"lazy\" /><figcaption>노즐부 클리닝을 진행한 기존 인젝터</figcaption></figure><h2>흡기매니폴드 통로와 스월 플랩 확인</h2><p>분리한 흡기매니폴드의 각 통로와 날개·축 주변을 살폈습니다. 배기가스 재순환 과정에서 넘어오는 그을음과 유분이 벽과 모서리에 쌓일 수 있어, 에어필터 관리와는 별개로 흡기 내부의 오염을 확인합니다.</p><figure><img src=\"/blog-imports/224524751390/08.jpg\" alt=\"흡기매니폴드 내부 통로와 스월 플랩\" loading=\"lazy\" /><figcaption>흡기매니폴드 내부 통로와 스월 플랩</figcaption></figure><figure><img src=\"/blog-imports/224524751390/09.jpg\" alt=\"흡기 입구 부품에 쌓인 오염\" loading=\"lazy\" /><figcaption>흡기 입구 부품에 쌓인 오염</figcaption></figure><h2>흡기와 인젝터 관리 이력 정리</h2><p>흡기 통로와 입구 부품을 세척하고 기존 인젝터 클리닝을 마쳤습니다. 이번 차량의 관리 항목은 흡기와 인젝터 두 곳입니다. 다음 관리 상담을 위해 작업 날짜와 주행거리뿐 아니라 실제 세척한 부위를 함께 기록해 두시면 좋습니다.</p><figure><img src=\"/blog-imports/224524751390/11.jpg\" alt=\"클리닝을 마친 흡기 입구 밸브\" loading=\"lazy\" /><figcaption>클리닝을 마친 흡기 입구 밸브</figcaption></figure><figure><img src=\"/blog-imports/224524751390/13.jpg\" alt=\"카본을 정리한 흡기매니폴드 통로\" loading=\"lazy\" /><figcaption>카본을 정리한 흡기매니폴드 통로</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224524751390\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224524751390/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "BMW",
+        "5GT"
+      ],
+      "symptom_tags": [
+        "예방 관리",
+        "흡기 카본"
+      ],
+      "general_tags": [
+        "흡기 클리닝",
+        "블로그 정비 기록",
+        "5GT",
+        "인젝터 클리닝"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224524751390",
+      "created_at": "2026-12-21T10:31:27+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "BMW 5GT 흡기·인젝터 클리닝·11만 km 관리 사례",
+      "seo_description": "주행거리 115,106km의 BMW 5GT입니다. 차주님은 특별한 운행 불편 없이 관리 주기에 맞춰 흡기와 인젝터 클리닝을 맡겼습니다. 이번 사례는 기존 인젝터와 흡기 부품을 탈거해 세척한 기록입니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224521624035",
+      "url": "https://blog.naver.com/koreaautolife/224521624035",
+      "title": "BMW 520d 디젤 클리닝 전후｜25만 km 흡기·인젝터 사진과 DPF 세척 영상",
+      "publishedAt": "2026-12-18T14:19:30+09:00",
+      "editorNote": "2026-12-26 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfMjQ3/MDAxNzk3NTYyNjY3MzIw.Z_m__U7xSkb1KGKSCisJV1NJOBgwjfMpCtIecShXptIg.QvwuIWDHPDXl6nRRv1l6IYOKAha3mDMZEqlLZhuKdXEg.JPEG/SE-d48dad83-610f-4904-b544-9c05ec4c9ffe.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfMjYx/MDAxNzk3NTYyNDg5OTUy.er1P1B8BYwCtKhg2cbhYzKia4-ZijvfeUJbIqmnu1Cog.ox8V2sLuUOArpMEdEUXYCLNkWGktnBTrao0XL5aWhfcg.JPEG/1797484093904.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/02.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfOTEg/MDAxNzk3NTYyNzcyNzM5.x0oPxbL2tHI-fnx6vwPhDuBjKIeVf4Oy_yHEf9_T6wUg.X-v6DC20zoez82yj2kOwV8hlicyFH8B-njbZPn6MBRQg.JPEG/SE-e4aaf647-7f12-45d5-8cef-db7254b99253.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfMTQ2/MDAxNzk3NTYyNDg5OTQ0.1qd7ZOAZicKqMOgnZ1XcG0dDRZWPAVoaiawJEV1hwTwg.R7xvab40_XyY7oX5bG3upFyIAv9TSfd0Mz6ScUwMjhQg.JPEG/1797484094668.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfMTI4/MDAxNzk3NTYyNDkxMTQ5.xKij-1bophqT2Z5F8ucraJTjJDKTY7uzODZK5Hd4oZ4g.tzSYBPMXvbQ14-LZgyX3NLKMUG4K_KSjz7sOgQfcg4wg.JPEG/1797484094007.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/11.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfMjEw/MDAxNzk3NTYyNDkxMjc3.hmsbVdTQaqP_zlNWv0dCgAhZ1Q0gWQoZIvCSDR3iYYcg.0Z72-zqkQjrFGmT44Helm1xslrsaQl6q2c1F20165eEg.JPEG/1797484094169.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/13.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfMTI4/MDAxNzk3NTYyNzc1MzUz.dm8NZ4n8z0dkkbLNzRci_9mUrEOxB_H_YZTC1fBPvzgg.rIa4JIVicsOvl3dJEtcvYr1EAE_UM6mbZVNshoOmqCkg.JPEG/SE-e5dc6ba4-76f8-4fb1-a9c1-e1febed571ff.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/16.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMThfMjM5/MDAxNzk3NTYyNDg5ODc1.PCxlRJrdSfkETvcb0g4RO7xIYhh0Z4CSRXQnbNkdmR4g.4ktV-YfiI0f2xn9XGo8hsuGenErro97-IpxXwrMqJRUg.JPEG/1797484094583.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224521624035/17.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "0afe8fdb-801e-4edf-b2af-54e159d44abe",
+      "slug": "naver-224521624035",
+      "title": "BMW 520d 흡기·인젝터·DPF 클리닝과 DPF 클램프 교환",
+      "subtitle": "BMW 520d가 클리닝 주기에 맞춰 방문했습니다. 계기판에 기록된 주행거리는 252,754km입니다. 흡기·인젝터·DPF를 세척하고 DPF 연결부 클램프를 교환했습니다.",
+      "excerpt": "BMW 520d가 클리닝 주기에 맞춰 방문했습니다. 계기판에 기록된 주행거리는 252,754km입니다. 흡기·인젝터·DPF를 세척하고 DPF 연결부 클램프를 교환했습니다.",
+      "vehicle_brand": "BMW",
+      "manufacturer": "BMW",
+      "vehicle_model": "520d",
+      "model_year": "",
+      "mileage": "252,754km",
+      "fuel_type": "디젤",
+      "transmission_type": "",
+      "service_id": "48e02a71-0e47-43c3-803f-dadf181d7cd1",
+      "service_category": "흡기 클리닝",
+      "symptoms": "클리닝 주기에 맞춘 흡기·인젝터·DPF 관리 의뢰",
+      "diagnosis": "흡기매니폴드의 통로 벽과 가운데 축에는 두꺼운 카본이 붙어 있었습니다. 분리한 부품의 입구뿐 아니라 안쪽 모서리와 축 주변까지 확인하며 세척했습니다. 작업 사진에는 누적 오염을 걷어낸 통로와 금속 축이 남아 있습니다.",
+      "cause": "",
+      "repair_process": "인젝터 4개를 분리해 노즐 끝의 오염을 세척했습니다. 외관 사진에서 확인되는 것은 표면에 붙은 카본 상태이며, 실제 분사량은 별도의 측정이 필요합니다. 이번 정비 기록은 기존 인젝터의 클리닝 작업입니다.",
+      "replaced_parts": "DPF 클램프",
+      "work_summary": "흡기·인젝터·DPF를 클리닝하고 기존 DPF를 다시 장착하면서 연결부 클램프를 교환했습니다.",
+      "detailed_content": "25만 km BMW 520d의 디젤 3종 클리닝\n\nBMW 520d가 클리닝 주기에 맞춰 방문했습니다. 계기판에 기록된 주행거리는 252,754km입니다. 흡기·인젝터·DPF를 세척하고 DPF 연결부 클램프를 교환했습니다.\n\n흡기 통로의 벽과 축 주변 세척\n\n흡기매니폴드의 통로 벽과 가운데 축에는 두꺼운 카본이 붙어 있었습니다. 분리한 부품의 입구뿐 아니라 안쪽 모서리와 축 주변까지 확인하며 세척했습니다. 작업 사진에는 누적 오염을 걷어낸 통로와 금속 축이 남아 있습니다.\n\n인젝터 4개 노즐 클리닝\n\n인젝터 4개를 분리해 노즐 끝의 오염을 세척했습니다. 외관 사진에서 확인되는 것은 표면에 붙은 카본 상태이며, 실제 분사량은 별도의 측정이 필요합니다. 이번 정비 기록은 기존 인젝터의 클리닝 작업입니다.\n\nDPF 탈거 클리닝과 연결부 클램프 교환\n\n기존 DPF를 차에서 내려 세척 장비에 연결했습니다. 세척한 DPF는 다시 사용하고 엔진 쪽 이음부를 조여 주는 클램프를 새 부품으로 교환했습니다. 정비 이력에는 ‘DPF 클리닝·클램프 교환’으로 구분해 두시면 작업 범위를 다시 확인하기 쉽습니다.",
+      "content_html": "<h2>25만 km BMW 520d의 디젤 3종 클리닝</h2><p>BMW 520d가 클리닝 주기에 맞춰 방문했습니다. 계기판에 기록된 주행거리는 252,754km입니다. 흡기·인젝터·DPF를 세척하고 DPF 연결부 클램프를 교환했습니다.</p><figure><img src=\"/blog-imports/224521624035/02.jpg\" alt=\"입고 당시 계기판의 주행거리 252,754km\" loading=\"lazy\" /><figcaption>입고 당시 계기판의 주행거리 252,754km</figcaption></figure><h2>흡기 통로의 벽과 축 주변 세척</h2><p>흡기매니폴드의 통로 벽과 가운데 축에는 두꺼운 카본이 붙어 있었습니다. 분리한 부품의 입구뿐 아니라 안쪽 모서리와 축 주변까지 확인하며 세척했습니다. 작업 사진에는 누적 오염을 걷어낸 통로와 금속 축이 남아 있습니다.</p><figure><img src=\"/blog-imports/224521624035/06.jpg\" alt=\"탈거한 흡기매니폴드와 주변 부품\" loading=\"lazy\" /><figcaption>탈거한 흡기매니폴드와 주변 부품</figcaption></figure><figure><img src=\"/blog-imports/224521624035/09.jpg\" alt=\"클리닝한 매니폴드 통로와 축\" loading=\"lazy\" /><figcaption>클리닝한 매니폴드 통로와 축</figcaption></figure><h2>인젝터 4개 노즐 클리닝</h2><p>인젝터 4개를 분리해 노즐 끝의 오염을 세척했습니다. 외관 사진에서 확인되는 것은 표면에 붙은 카본 상태이며, 실제 분사량은 별도의 측정이 필요합니다. 이번 정비 기록은 기존 인젝터의 클리닝 작업입니다.</p><figure><img src=\"/blog-imports/224521624035/11.jpg\" alt=\"차량에서 분리한 BMW 인젝터 4개\" loading=\"lazy\" /><figcaption>차량에서 분리한 BMW 인젝터 4개</figcaption></figure><figure><img src=\"/blog-imports/224521624035/13.jpg\" alt=\"노즐 클리닝을 마친 인젝터\" loading=\"lazy\" /><figcaption>노즐 클리닝을 마친 인젝터</figcaption></figure><h2>DPF 탈거 클리닝과 연결부 클램프 교환</h2><p>기존 DPF를 차에서 내려 세척 장비에 연결했습니다. 세척한 DPF는 다시 사용하고 엔진 쪽 이음부를 조여 주는 클램프를 새 부품으로 교환했습니다. 정비 이력에는 ‘DPF 클리닝·클램프 교환’으로 구분해 두시면 작업 범위를 다시 확인하기 쉽습니다.</p><figure><img src=\"/blog-imports/224521624035/16.jpg\" alt=\"클리닝을 위해 탈거한 기존 DPF\" loading=\"lazy\" /><figcaption>클리닝을 위해 탈거한 기존 DPF</figcaption></figure><figure><img src=\"/blog-imports/224521624035/17.jpg\" alt=\"DPF를 연결한 세척 장비\" loading=\"lazy\" /><figcaption>DPF를 연결한 세척 장비</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224521624035\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224521624035/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "BMW",
+        "520d"
+      ],
+      "symptom_tags": [
+        "예방 관리",
+        "흡기 카본",
+        "디젤 3종 클리닝"
+      ],
+      "general_tags": [
+        "흡기 클리닝",
+        "블로그 정비 기록",
+        "520d",
+        "인젝터 클리닝",
+        "DPF 클리닝"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224521624035",
+      "created_at": "2026-12-18T14:19:30+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "BMW 520d 흡기·인젝터·DPF 클리닝과 DPF 클램프 교환",
+      "seo_description": "BMW 520d가 클리닝 주기에 맞춰 방문했습니다. 계기판에 기록된 주행거리는 252,754km입니다. 흡기·인젝터·DPF를 세척하고 DPF 연결부 클램프를 교환했습니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
+  },
+  {
+    "source": {
+      "blogId": "koreaautolife",
+      "postId": "224520046381",
+      "url": "https://blog.naver.com/koreaautolife/224520046381",
+      "title": "아이오닉 EV 모터·감속기 수리, 특정 속도에서 심한 소음",
+      "publishedAt": "2026-12-17T11:52:29+09:00",
+      "editorNote": "2026-12-26 원문·실제 사진 확인. 기존 공개 사례와 원문 ID 중복 없음. 원문에 없는 연식·원인·부품명·측정값·가격은 추가하지 않음. 차량 사진을 대표로 사용.",
+      "photos": [
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfMjU2/MDAxNzk3NDcwNjc0ODkw.ARZaLv5MLS3-PM-1rEBMrmv7e1-clJRoRmdxR0bNCNog.p2DTyIzS20d_ii0jbOSD0pc0_kDlbLxT-A4jhKesI9Mg.JPEG/SE-f718a18f-4a50-403c-b21c-1d99ce6d4854.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/01.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfMjM1/MDAxNzk3NDcwNTEzNjI1.951aFADAmtB5ldp_NyGqF8JiuwSWxAm1DyxLmYlSAtUg.0hF-ig1RfJetJ43_lZlAKsffXwMNKNlXeifL82Oqhh4g.JPEG/20261207_124909.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/03.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfNCAg/MDAxNzk3NDcwNTEzNTkz.GCk7PiUmY8BF_FSx1VH8WoXL1fao74Bysfl_m3FQoUQg.W0LQK09lPtTc9pxiQcLbvN6WNYHLE4P8jSr5l2eemL8g.JPEG/20261207_124835.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/04.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfMTc1/MDAxNzk3NDcwNTEzNzY2.zvQi2IBs6eHeQhwA06JyHtpx3pZQdjUsC7XdGsN73Ncg.6DCeZsH-DBRb1FaCXH-lgTqmQnrOpPOH1CISPR2-ANwg.JPEG/20261209_180918.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/06.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfMjUy/MDAxNzk3NDcwNTE1MzEz.sovFis555HX1deBuPn06XP0TIc8kvHY6D_CDKbcnUSIg.OkNXvCOhOeeTToZ9LakaDRJRMZ6O2Fs4okSq2aDWdlgg.JPEG/20261209_182656.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/08.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfMjYz/MDAxNzk3NDcwNTE1NTU3.dxEGiw7dtAOcsWGWu7dqMoroR4WS6ikHtEeoHicVxkwg.Vy_NsJhE0RduXBcX4D2QgQGS_bVeYSM-BXcraE4Jdf8g.JPEG/20261216_194704.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/09.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfMTY2/MDAxNzk3NDcwNjg3MzM4.C_1v95pZmRfHzq9trRvVXymQsv-2ULU_D8oMFAHEkdEg.0r9dokAOQaVak5Q3CVJGN4jP9CyUCJm9ll-kg9nwBrwg.JPEG/20261216_122127.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/12.jpg"
+        },
+        {
+          "url": "https://postfiles.pstatic.net/MjAyNjEyMTdfNCAg/MDAxNzk3NDcwNTE1NzAx.sAQDLCbkreXM4kKDlO_tgQ9lLrgfHGCETbINDIwLj1gg.DSo7rdl7OTpA75nXy6uBkWPHXTuLekayrtFO50Ubzzcg.JPEG/20261216_205416.jpg?type=w966",
+          "alt": "",
+          "localPath": "/blog-imports/224520046381/13.jpg"
+        }
+      ]
+    },
+    "work": {
+      "id": "aa96df89-56a2-4c85-a7b3-81da3f76b062",
+      "slug": "naver-224520046381",
+      "title": "아이오닉 EV 40km대 소음·중고 모터 교체와 감속기 베어링 수리",
+      "subtitle": "현대 아이오닉 EV가 특정 속도에서 심한 소음으로 입고됐습니다. 가속할 때와 감속할 때 모두 시속 40km대에 들어서면 소리가 커졌습니다. 구동부를 탈거해 확인한 뒤 모터 교체와 감속기 내부 수리를 각각 진행했습니다.",
+      "excerpt": "현대 아이오닉 EV가 특정 속도에서 심한 소음으로 입고됐습니다. 가속할 때와 감속할 때 모두 시속 40km대에 들어서면 소리가 커졌습니다. 구동부를 탈거해 확인한 뒤 모터 교체와 감속기 내부 수리를 각각 진행했습니다.",
+      "vehicle_brand": "현대",
+      "manufacturer": "현대",
+      "vehicle_model": "아이오닉 EV",
+      "model_year": "",
+      "mileage": "",
+      "fuel_type": "전기",
+      "transmission_type": "",
+      "service_id": "46075053-2135-413a-bd86-88fe85803a35",
+      "service_category": "전기차 수리",
+      "symptoms": "가속·감속 중 시속 40km대에서 특히 심해지는 주행 소음",
+      "diagnosis": "전용 장비에서 모터를 분해하고 회전자를 꺼냈습니다. 내부 베어링 손상과 함께 모터 케이스 안쪽이 파인 상태가 확인됐습니다. 손상 범위를 고려해 이번 차량의 모터는 베어링만 바꾸는 방식 대신 중고 구동모터로 교체했습니다.",
+      "cause": "",
+      "repair_process": "모터와 분리한 감속기는 케이스를 열어 기어와 축을 분해했습니다. 이번 차량은 기존 감속기 내부의 베어링을 교체하고 다시 조립했습니다. 모터는 중고 부품으로 교체하고 감속기는 내부를 수리한 서로 다른 작업입니다.",
+      "replaced_parts": "중고 구동모터, 감속기 내부 베어링",
+      "work_summary": "케이스 손상이 확인된 모터는 중고 구동모터로 교체하고, 기존 감속기는 내부 베어링을 교체해 재조립했습니다. 차량에 장착하고 냉각수를 주입해 작업을 마무리했습니다.",
+      "detailed_content": "40km대에서 소음이 커진 아이오닉 EV\n\n현대 아이오닉 EV가 특정 속도에서 심한 소음으로 입고됐습니다. 가속할 때와 감속할 때 모두 시속 40km대에 들어서면 소리가 커졌습니다. 구동부를 탈거해 확인한 뒤 모터 교체와 감속기 내부 수리를 각각 진행했습니다.\n\n모터 분해에서 확인한 손상 범위\n\n전용 장비에서 모터를 분해하고 회전자를 꺼냈습니다. 내부 베어링 손상과 함께 모터 케이스 안쪽이 파인 상태가 확인됐습니다. 손상 범위를 고려해 이번 차량의 모터는 베어링만 바꾸는 방식 대신 중고 구동모터로 교체했습니다.\n\n기존 감속기의 내부 베어링 교체\n\n모터와 분리한 감속기는 케이스를 열어 기어와 축을 분해했습니다. 이번 차량은 기존 감속기 내부의 베어링을 교체하고 다시 조립했습니다. 모터는 중고 부품으로 교체하고 감속기는 내부를 수리한 서로 다른 작업입니다.\n\n재장착과 냉각수 주입\n\n중고 구동모터와 베어링을 교체한 감속기를 차량에 장착하고 냉각수를 주입했습니다. 소음으로 상담하실 때는 발생 속도와 가속·감속 여부를 함께 알려주세요. 손상 범위에 따라 수리 또는 교체 여부가 달라지므로 점검 후 작업 방법과 비용을 안내합니다.",
+      "content_html": "<h2>40km대에서 소음이 커진 아이오닉 EV</h2><p>현대 아이오닉 EV가 특정 속도에서 심한 소음으로 입고됐습니다. 가속할 때와 감속할 때 모두 시속 40km대에 들어서면 소리가 커졌습니다. 구동부를 탈거해 확인한 뒤 모터 교체와 감속기 내부 수리를 각각 진행했습니다.</p><figure><img src=\"/blog-imports/224520046381/03.jpg\" alt=\"아이오닉 EV에서 탈거한 모터와 감속기\" loading=\"lazy\" /><figcaption>아이오닉 EV에서 탈거한 모터와 감속기</figcaption></figure><figure><img src=\"/blog-imports/224520046381/04.jpg\" alt=\"구동부를 탈거한 차량 하부\" loading=\"lazy\" /><figcaption>구동부를 탈거한 차량 하부</figcaption></figure><h2>모터 분해에서 확인한 손상 범위</h2><p>전용 장비에서 모터를 분해하고 회전자를 꺼냈습니다. 내부 베어링 손상과 함께 모터 케이스 안쪽이 파인 상태가 확인됐습니다. 손상 범위를 고려해 이번 차량의 모터는 베어링만 바꾸는 방식 대신 중고 구동모터로 교체했습니다.</p><figure><img src=\"/blog-imports/224520046381/06.jpg\" alt=\"전용 장비에서 모터 회전자를 분리하는 과정\" loading=\"lazy\" /><figcaption>전용 장비에서 모터 회전자를 분리하는 과정</figcaption></figure><figure><img src=\"/blog-imports/224520046381/08.jpg\" alt=\"분해해 꺼낸 모터 회전자\" loading=\"lazy\" /><figcaption>분해해 꺼낸 모터 회전자</figcaption></figure><h2>기존 감속기의 내부 베어링 교체</h2><p>모터와 분리한 감속기는 케이스를 열어 기어와 축을 분해했습니다. 이번 차량은 기존 감속기 내부의 베어링을 교체하고 다시 조립했습니다. 모터는 중고 부품으로 교체하고 감속기는 내부를 수리한 서로 다른 작업입니다.</p><figure><img src=\"/blog-imports/224520046381/09.jpg\" alt=\"분리한 구동부 내부 부품과 베어링\" loading=\"lazy\" /><figcaption>분리한 구동부 내부 부품과 베어링</figcaption></figure><figure><img src=\"/blog-imports/224520046381/12.jpg\" alt=\"분해한 감속기 케이스와 기어\" loading=\"lazy\" /><figcaption>분해한 감속기 케이스와 기어</figcaption></figure><h2>재장착과 냉각수 주입</h2><p>중고 구동모터와 베어링을 교체한 감속기를 차량에 장착하고 냉각수를 주입했습니다. 소음으로 상담하실 때는 발생 속도와 가속·감속 여부를 함께 알려주세요. 손상 범위에 따라 수리 또는 교체 여부가 달라지므로 점검 후 작업 방법과 비용을 안내합니다.</p><figure><img src=\"/blog-imports/224520046381/13.jpg\" alt=\"구동모터와 감속기 조립 과정\" loading=\"lazy\" /><figcaption>구동모터와 감속기 조립 과정</figcaption></figure><p><a href=\"https://blog.naver.com/koreaautolife/224520046381\" target=\"_blank\" rel=\"noopener noreferrer\">코리아오토미션 네이버 블로그 원문 보기</a></p>",
+      "content_json": null,
+      "representative_image_path": "/blog-imports/224520046381/01.jpg",
+      "gallery_image_paths": [],
+      "before_images": [],
+      "after_images": [],
+      "video_urls": [],
+      "vehicle_tags": [
+        "현대",
+        "아이오닉 EV"
+      ],
+      "symptom_tags": [
+        "주행 소음",
+        "모터 소음",
+        "감속기 소음"
+      ],
+      "general_tags": [
+        "전기차 수리",
+        "블로그 정비 기록",
+        "아이오닉 EV"
+      ],
+      "naver_blog_url": "https://blog.naver.com/koreaautolife/224520046381",
+      "created_at": "2026-12-17T11:52:29+09:00",
+      "published_at": null,
+      "status": "draft",
+      "is_published": false,
+      "is_featured": false,
+      "display_order": 0,
+      "seo_title": "아이오닉 EV 40km대 소음·중고 모터 교체와 감속기 베어링 수리",
+      "seo_description": "현대 아이오닉 EV가 특정 속도에서 심한 소음으로 입고됐습니다. 가속할 때와 감속할 때 모두 시속 40km대에 들어서면 소리가 커졌습니다. 구동부를 탈거해 확인한 뒤 모터 교체와 감속기 내부 수리를 각각 진행했습니다.",
+      "noindex": false,
+      "view_count": 0,
+      "repair_duration": "",
+      "warranty_info": ""
+    }
   }
 ]
