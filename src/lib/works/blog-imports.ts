@@ -12,11 +12,9 @@ export function getPreparedBlogImports() {
 
 /** Source-verified new cases for the current publication batch. */
 const currentImportPostIds = new Set([
-  "224530578947",
-  "224527205833",
-  "224524751390",
-  "224521624035",
-  "224520046381",
+  "224531391421",
+  "224487350723",
+  "224205173731",
 ]);
 export function getCurrentBlogImports() {
   return getPreparedBlogImports().filter(({ source, work }) =>
